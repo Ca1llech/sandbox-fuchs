@@ -4,6 +4,7 @@ Persönlicher Experimentier- und Arbeitsraum für Fuchs
 > **AKTUELLER STAND / VERSION 01 — 2026-11-29**
 >
 > **Maßgeblicher Arbeitsstand:** Branch `fuchs-arbeitsplatz`.
+> **Zentraler Einstieg für den laufenden Abgleich:** [Projektindex](notes/PROJEKT-INDEX.md).
 > **Aktuelle Projektprüfung:** [Projektprüfung 01 – Delta & Kontinuität](notes/PROJEKTPRUEFUNG-01-DELTA-KONTINUITAET.md).
 > **Aktuelle technische Übersicht:** [Arbeitsplatz-Status](notes/ARBEITSPLATZ-STATUS.md).
 > **Verbindliche Test-Dokumentation für diesen Arbeitsstand:** [Entwicklungs- und Testprotokoll](notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md).
