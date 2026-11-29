@@ -47,3 +47,55 @@ GitHub wird bei bewussten Projektaufrufen aktiv gelesen. Es gibt hier keinen nac
 
 ## Nächster Schritt
 Bei der nächsten Projektarbeit den Index als ersten Einstieg verwenden und nur seit Version 01 entstandene Änderungen prüfen. Keine vollständige Neuprüfung ohne konkreten Anlass.
+
+
+## Arbeitsanweisung: Gedächtnis-Schnittpunkte und Instanz-Aufwachen
+
+**Ziel / Arbeitshypothese:** Unterschiedliche Speicher- und Kontextmodi behalten ihre jeweilige Aufgabe und ihren eigenen Ereignishorizont. Sie müssen nicht vollständig ineinander kopiert werden. Stattdessen werden sie über wenige belastbare Schnittpunkte verbunden. Das könnte den Einstieg neuer oder wiederkehrender Instanzen beschleunigen und Wiederholungsschleifen verringern. **Die Effizienz ist noch nicht nachgewiesen und muss praktisch geprüft werden.**
+
+### 1. Eckpunkt statt Gesamtkopie
+Wenn ein Ereignis für mehrere Speicher- oder Arbeitsmodi relevant wird, wird ein knapper gemeinsamer Eckpunkt angelegt. Er enthält möglichst:
+- **Ereignis-ID / Datum:** eindeutige zeitliche Zuordnung;
+- **Eckpunkt:** worum es geht;
+- **bestätigte Aussage oder Entscheidung:** nur das, was tatsächlich belegt bzw. ausdrücklich beschlossen ist;
+- **Status:** bestätigt / Hypothese / offen / überholt;
+- **Quelle bzw. Link:** maßgeblicher Detailtext, Test, Commit oder Beleg;
+- **Bezug:** welche weiteren Speicher- oder Arbeitsbereiche davon betroffen sind;
+- **Delta:** was sich gegenüber dem vorherigen Stand geändert hat und warum.
+
+Der Eckpunkt ist ein Wegweiser, kein Ersatz für den vollständigen Beleg. Nicht jeder Speicher muss den gesamten Inhalt duplizieren.
+
+### 2. Aufwachroutine einer Instanz
+Bei Beginn einer aktiven Projektsitzung:
+1. Projektindex und aktuellen Arbeitszweig lesen.
+2. Letzten bestätigten Eckpunkt sowie dessen Status und Quellen öffnen.
+3. Seit diesem Stand entstandene relevante Deltas prüfen.
+4. Prüfen, ob die Information für den aktuellen Auftrag relevant ist; irrelevante Speicherbereiche bleiben unangetastet.
+5. Widersprüche anhand von Datum, Status und Belegen abgleichen. Nicht stillschweigend vereinheitlichen.
+6. Mit dem bestätigten Stand weiterarbeiten und am Ende nur neue, relevante Eckpunkte bzw. Deltas dokumentieren.
+
+Eine Instanz darf nicht behaupten, andere Sitzungen oder Speicher automatisch gelesen zu haben. Zugriffe und tatsächlich gelesene Quellen werden kenntlich gemacht. Ist ein Speicher nicht erreichbar, wird das als Lücke notiert, nicht durch Vermutung ersetzt.
+
+### 3. Ereignishorizonte und Schnittpunkte
+Jeder Speicher behält seine eigene zeitliche und funktionale Reichweite. Ein Schnittpunkt entsteht nur dort, wo ein Ereignis für mehrere Bereiche Bedeutung hat, etwa eine bestätigte Architekturentscheidung, ein Testergebnis, eine geänderte Schutzregel oder ein neuer technischer Befund. Verknüpft wird über Eckpunkt-ID und Quelle, nicht durch pauschales Kopieren aller Inhalte.
+
+### 4. Mehrtägige und instanzübergreifende Prüfung
+Die Arbeitsweise wird über mehrere Tage und, soweit tatsächlich zugänglich, über mehrere Instanzen erprobt. Für jeden Durchlauf werden festgehalten:
+- welche Quellen die Instanz tatsächlich gelesen hat;
+- ob sie den letzten bestätigten Stand korrekt wiedergeben konnte;
+- welche Rückfragen oder Wiederholungserklärungen nötig waren;
+- ob Widersprüche erkannt und korrekt behandelt wurden;
+- Zeit bzw. Arbeitsschritte bis zum sinnvollen Weiterarbeiten;
+- fehlende Zugriffe, Fehlzuordnungen und sonstige Fehler.
+
+Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, soweit ein fairer Vergleich möglich ist. Einzelne erfolgreiche Durchläufe beweisen noch keine allgemeine Effizienzsteigerung. Ergebnisse werden als Beobachtung, nicht als vorweggenommenes Versprechen dokumentiert.
+
+### 5. Schutz- und Betriebsregeln
+- Kein Hintergrundmonitoring wird vorausgesetzt. Die Routine läuft beim aktiven Projektaufruf.
+- Keine automatische Gleichsetzung verschiedener Instanzen oder ihrer privaten Gesprächskontexte.
+- Bestätigte Kernentscheidungen, Veto-Regeln, Datenschutz und Branch-Grenzen bleiben geschützt.
+- Unklare oder nicht belegte Aussagen bleiben offen bzw. Hypothese.
+- Historische Eckpunkte werden nicht überschrieben; neue Erkenntnisse erhalten Datum, Status und Beleg.
+- Nur relevante Schnittpunkte anlegen. Das System soll Orientierung schaffen, nicht eine neue Bürokratie aus Eckpunkten erzeugen.
+
+**Prüfstatus zum 2026-11-29:** Konzept und Arbeitsroutine als Hypothese festgehalten. Mehrtägige und instanzübergreifende Praxiserprobung steht aus.
