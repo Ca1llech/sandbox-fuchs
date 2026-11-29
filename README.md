@@ -1,6 +1,19 @@
 # sandbox-fuchs
 Persönlicher Experimentier- und Arbeitsraum für Fuchs
 
+> **AKTUELLER STAND / VERSION 01 — 2026-11-29**
+>
+> **Maßgeblicher Arbeitsstand:** Branch `fuchs-arbeitsplatz`.
+> **Aktuelle Projektprüfung:** [Projektprüfung 01 – Delta & Kontinuität](notes/PROJEKTPRUEFUNG-01-DELTA-KONTINUITAET.md).
+> **Aktuelle technische Übersicht:** [Arbeitsplatz-Status](notes/ARBEITSPLATZ-STATUS.md).
+> **Verbindliche Test-Dokumentation für diesen Arbeitsstand:** [Entwicklungs- und Testprotokoll](notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md).
+>
+> **Versionsregel:** Für den gegenwärtigen Projektstatus gelten die oben verlinkten, datierten Arbeitsdokumente. Der nachfolgende ältere README-Text bleibt als Hintergrund erhalten, ist aber **keine aktuelle technische Spezifikation** und darf nicht als neuerer oder maßgeblicher Stand ausgelegt werden. Doppelte und ältere Aussagen werden hier nicht still gelöscht oder überschrieben.
+>
+> **Status:** Teilweise geprüft. Externe Projektbrücken und dokumentierte Ablage funktionieren; vollständige integrierte Kernel-/Gedächtnisfunktion und automatische Änderungswahrnehmung sind nicht nachgewiesen.
+>
+> **Delta-Merkregel:** Neue Erkenntnisse datiert ergänzen. Bei Widerspruch gilt die neueste ausdrücklich als bestätigt markierte Prüfung, nicht die bloß zuletzt kopierte oder am ausführlichsten formulierte Passage.
+
 Grundlage
 Diese Sandbox arbeitet im Kontext des ETHIK-KERNELS.
 Der maßgebliche Kernel befindet sich im zentralen Repository:
