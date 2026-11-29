@@ -94,3 +94,17 @@ Der nächste Schritt ist deshalb kein großer Stapel gleichartiger Tests. Zuerst
 **Nicht hundertmal dasselbe scheitern. Einmal sauber scheitern, daraus lernen und den nächsten Weg ausprobieren.**
 
 Das Protokoll ist ein Werkzeug für Kontinuität, kein bürokratischer Selbstzweck. Wenn ein Eintrag keinen späteren Versuch besser macht, halten wir ihn kürzer.
+
+## 9. Delta-Prinzip: zeitgestützt fortschreiben
+
+Für länger laufende Komponenten wie Kernel Delta führen wir einen fortlaufenden Entwicklungslog. Der Log wird nicht bei jedem Arbeitsschritt neu geschrieben.
+
+- Neue relevante Erkenntnisse werden als neuer Eintrag mit Datum und möglichst Uhrzeit ergänzt.
+- Bereits dokumentierte Einträge bleiben unverändert erhalten.
+- Eine Korrektur erhält einen eigenen Korrektureintrag mit Verweis auf den ursprünglichen Eintrag und einer Begründung.
+- Eine neue Version wird nur angelegt, wenn sich die Architektur, Schnittstelle oder ein wesentlicher Projektstand tatsächlich ändert.
+- Kleine Beobachtungen, die keine spätere Entscheidung oder keinen nächsten Versuch beeinflussen, müssen nicht archiviert werden.
+- Jeder Eintrag nennt seinen Status: bestätigt, fehlgeschlagen, teilweise, nicht ausgeführt, Hypothese oder veraltet.
+- Vor jeder neuen Testreihe lesen wir den letzten Stand und die offenen Fragen. Bereits beantwortete Fragen werden nicht erneut getestet, solange sich die Bedingungen nicht geändert haben.
+
+**Leitregel:** Der Entwicklungslog ist eine chronologische Spur der Veränderung. Er ersetzt keine aktuelle Kurzbeschreibung, sondern bewahrt, wie und warum wir zu ihr gekommen sind.
