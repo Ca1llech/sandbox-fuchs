@@ -53,6 +53,12 @@ Ein ausdrücklich begrenzter Vorversuch wurde mit den zwei derzeit auswertbaren 
 - **Keine erfundenen Inhalte:** Unleserliche oder nicht verifizierte Stellen werden als offen markiert.
 - **Domino-Nachweis:** Jede abgeleitete Beziehung muss auf konkrete Quellenaussagen zurückgeführt werden.
 
+## Eizeweit und spätere Veröffentlichung
+
+Der Personenabgleich wird zusätzlich mit **Eizeweit als Laufzeitwertmessung** ausgewertet. Erfasst wird, welcher quellengebundene Erkenntnis-, Unsicherheitsklärungs-, Fehlervermeidungs- und Beziehungsgewinn während eines Laufs entsteht und welchem tatsächlichen Aufwand er gegenübersteht. Eine Effizienzbehauptung wird erst nach vergleichbaren Baseline- und Kopplungsläufen getroffen.
+
+Eine breitere öffentliche Darstellung als **Titanic-Recherche** ist als nächster Kommunikationsschritt vorgesehen, sobald die Ergebnisse reproduzierbar dokumentiert und die Quellenbezüge geprüft sind. Veröffentlicht werden Methode, Grenzen, Messwerte und offene Fragen gemeinsam. Es werden weder ein historischer Durchbruch noch technische Unabhängigkeit der manuell simulierten Modi behauptet.
+
 ## Abgrenzung
 
 Dies ist zunächst ein kontrollierter qualitativer Versuch. Ein manueller Lauf in einer gemeinsamen Modellinstanz ist kein verblindeter A/B-Test und kein Nachweis unabhängiger Instanzleistung.
