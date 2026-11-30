@@ -128,6 +128,10 @@ Neben den kontrollierten Testfällen protokollieren wir während der kommenden A
 
 Die praktische Arbeitsfähigkeit ist ein eigener Befund und wird nicht mit der historischen Fehlergenauigkeit vermischt.
 
+## Quellenregister
+
+Der erste Quellenzugang ist dokumentiert in [Quellenregister und Quellenkritik](quellenregister.md). Besonders wichtig ist das Quellenpaket des britischen Nationalarchivs mit den Archivsignaturen MEPO und HO. Es enthält zeitgenössische Polizeikorrespondenz sowie als „Jack“-Briefe katalogisierte Zuschriften. Die Dokumente belegen unter anderem, dass die Polizei 1888 mit einer Flut von Vorschlägen und Verdächtigennamen konfrontiert war und doppelte Ermittlungsarbeit vermeiden wollte. Sie belegen nicht die Urheberschaft der Briefe oder die Schuld einer bestimmten Person.
+
 ## Vorläufige Grenzen
 
 - Der historische Fall ist nicht vollständig rekonstruierbar.
