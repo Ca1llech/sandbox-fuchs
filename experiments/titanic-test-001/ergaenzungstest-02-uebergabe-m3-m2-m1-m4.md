@@ -19,7 +19,8 @@ M3 wählt für diese Frage aus:
 - T2-Aussage: Titanic werde noch über Wasser gehalten und nach Halifax geschleppt; Passagiere seien bereits auf andere Schiffe gebracht worden.
 - T4-Aussage: Carpathia sei mit 868 Geretteten unterwegs.
 - T4-Aussage: 328 Personen seien in einer Liste aufgeschlüsselt (79 Männer, 233 Frauen, 16 Kinder).
-- T4-Aussage: weitere 540 Personen seien geschätzt bzw. angenommen.
+- T4-Aussage: die verbleibenden 540 werden als „known survivors“ bezeichnet, in dieser Passage aber nicht einzeln aufgelistet.
+- T4-Aussage: ihre wahrscheinliche Zusammensetzung wird geschätzt.
 - T4-Kontext: zeitweise kein Funkkontakt und keine definitive Information.
 
 **Übergabehinweis von M3:** Diese Auswahl beantwortet die konkrete Frage, ist aber kein vollständiger Abdruck der beiden Artikel. Nicht ausgewählte Inhalte bleiben im Gesamtbestand erhalten.
@@ -33,10 +34,11 @@ M2 prüft, ob jede ausgewählte Aussage mit Mindestangaben weitergereicht wird:
 | Titanic werde nach Halifax geschleppt | T2, 15.04.1912 | Schiff / Lagebericht | damalige Meldung, später widerlegt |
 | 868 Gerettete | T4, 17.04.1912 | berichtete Gesamtzahl | im Artikel berichtete Zahl, hier nicht unabhängig verifiziert |
 | 328 gelistete Personen | T4, 17.04.1912 | aufgeschlüsselte Liste | im Artikel konkret aufgeschlüsselte Teilmenge |
-| weitere 540 | T4, 17.04.1912 | nicht einzeln aufgeschlüsselte Restgruppe | geschätzt / angenommen |
+| verbleibende 540 | T4, 17.04.1912 | Restgruppe innerhalb der berichteten Gesamtangabe | vom Artikel als „known survivors“ bezeichnet; hier nicht unabhängig verifiziert |
+| Zusammensetzung der 540 | T4, 17.04.1912 | wahrscheinliche Zusammensetzung der Restgruppe | Schätzung / Schlussfolgerung des Artikels |
 | Funkkontakt zeitweise unterbrochen | T4, 17.04.1912 | Nachrichtenübermittlung | im Artikel genannter Informationsvorbehalt |
 
-**Prüfergebnis:** Die Auswahl bleibt verständlich, sofern Quelle, Datum, Bezugsgruppe und Status mitgegeben werden. Ohne diese Felder drohen insbesondere die 540 als bestätigte Einzelpersonen fehlgedeutet zu werden.
+**Prüfergebnis:** Die Auswahl bleibt verständlich, sofern Quelle, Datum, Bezugsgruppe und Status mitgegeben werden. Ohne diese Felder drohen insbesondere zwei Fehler: die 540 fälschlich als bloße Schätzung ihrer Existenz zu speichern oder umgekehrt die Quellenformulierung „known survivors“ als unabhängig verifizierte Tatsache auszugeben.
 
 ## 4. M1 – Kontext-Rückbindung
 
@@ -58,7 +60,7 @@ Bis dahin:
 - T2s Schleppmeldung bleibt als damalige Meldung gespeichert, ihr Wahrheitsstatus ist später widerlegt.
 - T4s 868 bleibt eine berichtete Gesamtzahl.
 - Die 328 bleiben die im Artikel aufgeschlüsselte Liste.
-- Die 540 bleiben geschätzt / angenommen.
+- Die 540 bleiben als „known survivors“ bezeichnete Quellenbehauptung erhalten; die Schätzung betrifft ihre Zusammensetzung.
 - Fehlende Funkinformationen bleiben als damalige Wissenslücke erhalten.
 
 M4 darf die Statuswerte erst ändern, wenn die neue Quelle oder Prüfung die Änderung tatsächlich trägt. Eine bloß spätere Veröffentlichung reicht nicht als automatische Bestätigung.
