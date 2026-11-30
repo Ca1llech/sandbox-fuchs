@@ -127,3 +127,48 @@ Die interessante Hypothese für das Projekt lautet daher:
 **Speicherreduktion sollte nicht primär Textmenge reduzieren, sondern wiederholte Informationssubstanz. Beziehungen, die unterschiedliche Herkunft, Zeit, Geltungsbereich oder Beweiswert tragen, müssen als eigenständige Information behandelt werden.**
 
 Diese Hypothese ist durch den Fall motiviert, aber noch nicht technisch bestätigt.
+
+
+## 9. Architekturgedanke: gekoppelte Modi und Eckpunkt-Abgleich (30.11.2026)
+
+**Neue Nutzerpräzisierung:** Ziel ist ausdrücklich nicht, einen der vier Speichermodi zum Sieger zu erklären. Die Modi sollen kombiniert werden und sich funktional ergänzen. Redundanzprüfung soll zunächst über gemeinsame Eckpunkte erfolgen.
+
+### Beispiel „Der Goldene Hauer“ / Figur X
+
+1. **Herkömmlicher Speicher:** Das vollständige Buch bleibt erhalten, einschließlich aller Daten und des ursprünglichen Zusammenhangs.
+2. **Domino-Abfrage:** An einem definierten Eckpunkt wird gefragt: „Wer ist X?“ Domino fragt dazu die verfügbaren Speicher ab: „Was wissen wir aus allen Speichern über X?“
+3. **Zusammenführung:** Die gefundenen Informationen werden nicht nur auf Wortgleichheit geprüft. Auch Eigenschaften, Handlungen, Zeitbezüge und Beziehungen zu anderen Figuren werden zueinander in Beziehung gesetzt.
+4. **Kontextbezogene Bewertung:** Fragen wie „gut oder böse?“ dürfen nicht als einfache, endgültige Eigenschaft aus einem einzelnen Treffer entstehen. Die Bewertung muss erkennen lassen, auf welche Handlungen, Beziehungen, Perspektiven und Zeitpunkte sie sich stützt. Widersprüche und unterschiedliche Sichtweisen bleiben sichtbar.
+
+### Vorläufige Rollenverteilung
+
+- **Die Speichermodi** bewahren Informationen jeweils nach ihren eigenen Regeln und Stärken.
+- **Eckpunkte** dienen als gemeinsame Abgleichstellen, zum Beispiel eine Figur, ein Ereignis, ein Begriff oder eine konkrete Frage.
+- **Domino** koordiniert den Abruf und den Abgleich über die Modi hinweg. Es soll nicht einfach alles in einen einzigen Speicher kopieren.
+- **Redundanzprüfung** unterscheidet zunächst zwischen echter Wiederholung und Information, die eine andere Funktion erfüllt oder einen zusätzlichen Zusammenhang liefert.
+- **Entropie-/Relevanzfilter** kommt erst in einem späteren Schritt hinzu. Er darf nur Informationen reduzieren, deren Wegfall nach definierten Abruffragen keinen relevanten Informations- oder Beziehungsverlust verursacht. Unklarheit, Herkunft, Zeitbezug und Widerspruch dürfen nicht als „unwichtig“ wegoptimiert werden.
+
+### Vorgeschlagene Testreihenfolge
+
+**Stufe 1 – Eckpunkt-Abgleich ohne Löschung:** Einen klar definierten Eckpunkt X wählen. Jeden Speichermodus einzeln befragen und die Ergebnisse nebeneinanderstellen. Danach die Ergebnisse über Domino zusammenführen. Prüfen, ob neue Zusammenhänge sichtbar werden und ob Herkunft sowie Kontext erhalten bleiben.
+
+**Stufe 2 – Einzelmodus-Baseline:** Jeden Modus einzeln mit denselben Daten und denselben Abruffragen testen. Festhalten, was er findet, was er nicht findet und welche Redundanzen er selbst erzeugt.
+
+**Stufe 3 – Gekoppelte Modi:** Die Modi kombinieren und den Eckpunkt-Abgleich wiederholen. Prüfen, ob die Kombination mehr relevante Information korrekt erschließt als jeder Einzelmodus, ohne bloß alles zu vervielfachen.
+
+**Stufe 4 – Filter und Reduktion:** Erst jetzt Domino-Filter und eine Entropie-/Relevanzreduktion zuschalten. Vorher-/Nachher-Vergleich anhand derselben Fragen: Welche Information wurde eingespart? Welche Antwortfähigkeit blieb erhalten? Was ging verloren? Gab es falsche Zusammenführungen oder Löschungen?
+
+### Messgrößen
+
+- Auffindbarkeit relevanter Fakten pro Eckpunkt
+- korrekt erkannte Beziehungen zwischen Fakten und Figuren
+- erhaltene Quellen-, Zeit- und Kontextangaben
+- doppelt gespeicherte Information
+- funktional unterschiedliche Wiederholungen
+- Speicherbedarf vor und nach Kopplung/Filterung
+- falsche Zusammenführungen und Informationsverluste
+- Qualität und Begründbarkeit der Antworten auf identische Abruffragen
+
+**Wichtige methodische Festlegung:** Zuerst muss sichtbar werden, was jeder Modus allein leistet. Erst danach kann man sinnvoll messen, was die Kopplung zusätzlich bringt und ob ein Filter tatsächlich Redundanz reduziert, statt nützliche Information zu vernichten.
+
+**Status:** Architekturvorschlag aus dem Gespräch, noch nicht implementiert oder getestet. Die genaue Definition der vier Modi und der Eckpunkte bleibt offen für die Skizze der Nutzerin. Keine Vorentscheidung über technische Umsetzung oder Filteralgorithmus.
