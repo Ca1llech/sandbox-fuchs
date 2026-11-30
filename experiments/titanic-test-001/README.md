@@ -32,6 +32,7 @@ Ein ausdrücklich begrenzter Vorversuch wurde mit den zwei derzeit auswertbaren 
 - [Messversuch 03: Personenregister und Carpathia-Manifest](messversuch-03-personenregister-carpathia.md)
 - [Messversuch 03: Zwischenstand der ersten Namensprobe](messversuch-03-zwischenstand-namensprobe.md)
 - [Eizeweit-Lauf 01: Quellenreichweite vor Namensabgleich](messversuch-03-eizeweit-lauf-01.md)
+- [Eizeweit-Lauf 02: Namensvarianten im Personenabgleich](messversuch-03-eizeweit-lauf-02.md)
 
 ## Geplante Arbeitsschritte
 
