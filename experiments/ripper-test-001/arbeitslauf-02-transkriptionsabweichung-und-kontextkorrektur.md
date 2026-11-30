@@ -42,6 +42,18 @@ Das muss gemeinsam gespeichert werden. Die Aussage ist damit nicht gleichbedeute
 Fundstelle: *Morning Advertiser*, 13.10.1888, moderne Transkription, Absätze über den Mann aus dem Elham Workhouse:
 https://www.casebook.org/press_reports/morning_advertiser/18881013/
 
+
+## 3. Zweiter Informationsfluss im selben Zeitungsbericht
+
+Der *Morning Advertiser* berichtet im selben Artikel über einen Mann, der im Elham Workhouse verdächtigt worden sei, mit den Whitechapel-Morden in Verbindung zu stehen. Superintendent Maxted habe erklärt, die erste Information über den Mann sei ihn nicht direkt vom Workhouse, sondern per Telegramm aus Scotland Yard erreicht. Die Angaben seien zunächst vom Workhouse an Scotland Yard gegangen; Maxted habe die Information erst zwei Tage nach Aufkommen des Verdachts erhalten.
+
+**Was der Artikel berichtet:** ein konkreter, zeitlich verzögerter Informationsweg Workhouse → Scotland Yard → Superintendent Maxted.
+
+**Was daraus nicht folgt:** Wir wissen aus diesem Bericht nicht, ob die Verzögerung die Ermittlungen entscheidend beeinträchtigte, ob sie repräsentativ war, ob die beteiligten Stellen eine feste Melderoutine hatten oder ob Warrens Vorschlag vom 9.10.1888 umgesetzt wurde. Die beiden Vorgänge dürfen nicht kausal gleichgesetzt werden.
+
+Fundstelle: *Morning Advertiser*, 13.10.1888, Absatz beginnend „Our Dover correspondent had an interview last evening with Superintendent Maxted…“:
+https://www.casebook.org/press_reports/morning_advertiser/18881013/
+
 ## 4. Was der Quellenvergleich jetzt zeigt
 
 1. **Transkription ist eine eigene Quellenstufe.** Sie ist nicht identisch mit dem historischen Dokument.
