@@ -122,3 +122,11 @@ Der *Morning Advertiser* vom 13.10.1888 berichtet über einen Mann, der unter de
 Fundstelle: https://www.casebook.org/press_reports/morning_advertiser/18881013/
 
 Details und Statusabgrenzung: [Arbeitslauf 01](arbeitslauf-01-informationsueberlastung-und-identitaetsabgleich.md).
+
+## H. Nachprüfung vom 30.11.2026: Bild-/Transkriptionsabweichung und Informationsweg
+
+Beim direkten Vergleich von TNA-Dokument 2 (MEPO 1/48) auf PDF-Seite 7 (Manuskriptabbildung) und PDF-Seite 8 (gedruckte Transkription) wurde eine Abweichung im letzten Satz festgestellt. Die Transkription lautet „We are inundated with suggestions and names of suspects.“ Die sichtbare Manuskriptlesung lautet vorläufig „We are inundated with suggestions & rumours of conflict.“ Die Handschrift im eingebetteten Bild ist nicht hochauflösend; die endgültige Lesung muss an einer besseren Archivvorlage geprüft werden. Der gemeinsame Kern des Schreibens zur vorgeschlagenen engeren Kommunikation und Vermeidung doppelter Arbeit bleibt davon unberührt.
+
+Der *Morning Advertiser* vom 13.10.1888 berichtet im selben Artikel außerdem, dass Informationen über einen Mann im Elham Workhouse zunächst an Scotland Yard gegangen seien und Superintendent Maxted erst zwei Tage nach Aufkommen des Verdachts per Telegramm erreicht hätten. Dies ist ein journalistisch überlieferter Informationsweg, kein unabhängig geprüfter Verwaltungsablauf und kein Beweis, dass Warrens Vorschlag umgesetzt oder verfehlt wurde.
+
+Details und Auswirkungen auf den Pilot: [Arbeitslauf 02](arbeitslauf-02-transkriptionsabweichung-und-kontextkorrektur.md), [Präregistrierungsänderung 1.1](pilot-praeregistrierung-aenderung-1-1.md) und [Präregistrierungsänderung 1.2](pilot-praeregistrierung-aenderung-1-2.md).
