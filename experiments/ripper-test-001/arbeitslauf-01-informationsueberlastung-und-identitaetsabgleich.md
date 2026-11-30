@@ -4,6 +4,8 @@
 **Status:** Quellenbasierter Vorlauf; noch kein kontrollierter A/B/C-Vergleich  
 **Quellenumfang:** TNA-Lernpaket (Transkription/Abbildungen) und eine zeitgenössische Zeitungsmeldung in moderner Webtranskription
 
+> **Korrekturhinweis, 30.11.2026:** Die im Abschnitt zu Warren wiedergegebene Formulierung „We are inundated with suggestions and names of suspects“ stammt aus der gedruckten TNA-Transkription. Beim späteren direkten Vergleich mit der Manuskriptabbildung zeigte sich eine abweichende sichtbare Lesung des letzten Satzes („… suggestions & rumours of conflict“). Die Manuskriptlesung ist noch vorläufig und muss anhand eines höher aufgelösten Scans geprüft werden. Beide Fassungen sind getrennt zu führen. Siehe [Arbeitslauf 02](arbeitslauf-02-transkriptionsabweichung-und-kontextkorrektur.md) und [Präregistrierungsänderung 1.1](pilot-praeregistrierung-aenderung-1-1.md). Der übrige Koordinationsvorschlag zur Vermeidung doppelter Arbeit ist in beiden Fassungen enthalten.
+
 ## 1. Fragestellung dieses Arbeitslaufs
 
 Welche Fehler- und Koordinationsrisiken sind in der zeitgenössischen Informationslage direkt erkennbar, und welche Datenstruktur würde helfen, sie nicht zu verstärken?
