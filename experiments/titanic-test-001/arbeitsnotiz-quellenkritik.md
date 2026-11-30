@@ -7,6 +7,8 @@
 - Die LOC weist darauf hin, dass viele Zeitungen ab dem 17. April genauere Berichte veröffentlichten, als zusätzliche Informationen eintrafen.
 - Der vollständige OCR-Text der *Washington Times* vom 15. April zeigt konkret die falsche Darstellung, die Titanic werde von der Virginian nach Halifax geschleppt und Passagiere seien bereits auf andere Schiffe gebracht worden.
 - Der OCR-Text der *San Francisco Call* vom 17. April zeigt bereits eine differenziertere Berichterstattung: Carpathia, vorläufige Überlebendenzahlen, fehlende Funkantworten und weiter unsichere Schlussfolgerungen.
+- Für T1, T3 und T5 liegen in diesem Abrufdurchgang nur die bibliografischen Nachweise aus dem LOC-Archivführer vor; die vollständigen Artikeltexte sind noch nicht gesichert.
+- Ein gesondertes Quellenprüfungsprotokoll hält für jede Quelle fest, ob nur der Katalogeintrag, OCR oder bereits eine Prüfung am Seitenbild vorliegt.
 
 ## Was noch nicht behauptet werden darf
 
@@ -18,6 +20,12 @@
 ## Besondere Prüfgefahr
 
 Die Auswahl enthält zwei Artikel desselben Tages und zwei Ausgaben derselben Zeitung (*The San Francisco Call*, 17. und 18. April). Das ist kein Fehler: Es ermöglicht, zeitliche Aktualisierung innerhalb einer Zeitung zu beobachten. Es darf aber bei der Bewertung nicht als fünf unabhängige journalistische Quellen ausgegeben werden.
+
+## Arbeitsstand und Konsequenz
+
+Die Quellenprüfung ist noch nicht abgeschlossen. T2 und T4 besitzen abrufbare OCR-Texte, deren Seitenbilder noch systematisch gegengeprüft werden müssen. T1, T3 und T5 benötigen zunächst den vollständigen Artikeltext. Der gemeinsame Faktenkatalog und die Speicher A/B bleiben deshalb gesperrt, bis alle fünf Quellen ausreichend geprüft sind.
+
+Siehe [Quellenprüfung – Zwischenstand](quellenpruefung-zwischenstand.md).
 
 ## Quellen
 
