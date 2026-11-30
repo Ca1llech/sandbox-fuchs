@@ -27,6 +27,7 @@ Ein ausdrücklich begrenzter Vorversuch wurde mit den zwei derzeit auswertbaren 
 - [Domino-Vorversuch T2/T4](domino-vorversuch-t2-t4.md)
 - [Versuchsdesign: Ergänzung statt Wettbewerb](versuchsdesign-ergaenzung-statt-wettbewerb.md)
 - [Ergänzungstest 01: Vier Modi im Zusammenspiel](ergaenzungstest-01-vier-modi-t2-t4.md)
+- [Ergänzungstest 02: Übergabe M3 → M2 → M1 → M4](ergaenzungstest-02-uebergabe-m3-m2-m1-m4.md)
 
 ## Geplante Arbeitsschritte
 
