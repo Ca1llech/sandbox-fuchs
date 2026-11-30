@@ -40,7 +40,7 @@ Die beiden Quellen sind keine nachgewiesen unabhängigen Informationsketten. T2 
 
 **Ableitungen:**
 - 79 + 233 + 16 = 328. Die Teilgruppen passen rechnerisch zur genannten Listenstärke.
-- 328 + 540 = 868. Die gelistete Teilmenge plus die geschätzte Restmenge ergibt die im Artikel genannte Gesamtzahl.
+- 328 + 540 = 868. Die gelistete Teilmenge plus die vom Artikel als „known survivors“ bezeichnete Restgruppe ergibt rechnerisch die im Artikel genannte Gesamtzahl. Geschätzt wird die Zusammensetzung dieser Restgruppe.
 
 **Ergebnis:** Die arithmetischen Beziehungen sind nachvollziehbar. Der Artikel selbst bezeichnet die 540 als „known survivors“, listet sie in dieser Passage aber nicht einzeln auf. Unsere Prüfung verifiziert diese Quellenbehauptung nicht unabhängig. Die Schätzung betrifft ihre wahrscheinliche Zusammensetzung. Auch die rechnerische Passung beweist nicht, dass die Gesamtzahl 868 historisch endgültig korrekt war.
 
