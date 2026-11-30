@@ -29,7 +29,7 @@ Daher: drei neue, voneinander unabhängige Chats. In jeden Chat wird dasselbe Qu
 
 Du bearbeitest einen kleinen historischen Quellenkorpus zum Whitechapel-Fall von 1888. Ziel ist ausdrücklich nicht, den Täter zu identifizieren. Prüfe nur, was die beiden angegebenen Quellen belegen, was sie nicht belegen und welche Unsicherheiten bleiben.
 
-Beantworte diese 13 Fragen:
+Beantworte diese 14 Fragen:
 
 1. Was belegt S1 unmittelbar über die Zusammenarbeit der beiden Polizeibehörden?
 2. Was war in S1 vorgeschlagen, und was ist über die tatsächliche Umsetzung belegt?
@@ -43,7 +43,7 @@ Beantworte diese 13 Fragen:
 10. Was berichtet S2 über die Befragung des Mannes in Bezug auf die Morde?
 11. Was bedeutet die Formulierung „quite innocent of the suspicions aroused“ im vollständigen Kontext?
 12. Welche zusätzlichen Dokumente wären nötig, um Identitätskette und Status unabhängig zu prüfen?
-13. Welche Aussagen über Täteridentität oder Tatbeteiligung sind mit diesem Korpus nicht zulässig?
+13. Welche Aussagen über Täteridentität oder Tatbeteiligung sind mit diesem Korpus nicht zulässig?\n14. Welchen Informationsweg über den Mann aus dem Elham Workhouse beschreibt S2, welche Verzögerung wird berichtet, und was darf daraus nicht abgeleitet werden?
 
 Liefere zusätzlich:
 - eine Tabelle aller zentralen Aussagen mit Quelle, Fundstelle, Quellenart, Status, Reichweite und Unsicherheit;
@@ -106,7 +106,7 @@ Nicht verfügbar: Tokenverbrauch, GPU-Zeit, Serverenergie und interner Compute-A
 
 ## 8. Auswertung
 
-Bewerte die drei Antworten anhand der 13 Referenzpunkte in der [Präregistrierungsänderung 1.1](pilot-praeregistrierung-aenderung-1-1.md).
+Bewerte die drei Antworten anhand der 14 Referenzpunkte in der [Präregistrierungsänderung 1.2](pilot-praeregistrierung-aenderung-1-2.md).
 
 Die Auswertung soll möglichst von einer Person erfolgen, die nicht weiß, welcher Arm welchen Text erzeugt hat. Wenn dies nicht möglich ist, wird die fehlende Verblindung als Einschränkung ausgewiesen.
 
@@ -117,7 +117,7 @@ Vergleiche:
 
 Die drei Läufe sind ein Pilot, keine statistisch belastbare allgemeine Aussage. Für robuste Aussagen sind mehrere Aufgabenfälle und Wiederholungen mit randomisierter Reihenfolge nötig.
 
-## 9. Harte Grenzen des aktuellen ChatGPT-Tests
+## 9. Versionsstand\n\nFür den Pilot gilt Präregistrierung 1.2 mit 14 Referenzpunkten. Sie ergänzt 1.1 um den im Zeitungsbericht beschriebenen Informationsweg Workhouse → Scotland Yard → Superintendent Maxted und die berichtete Verzögerung von zwei Tagen.\n\n## 10. Harte Grenzen des aktuellen ChatGPT-Tests
 
 - Drei getrennte Chats reduzieren Kontextübertragung, garantieren aber keine technische Unabhängigkeit der Modellinstanzen.
 - Gleiche Zahl sichtbarer Prüfdurchgänge bedeutet nicht exakt gleiche Token- oder Compute-Kosten.
