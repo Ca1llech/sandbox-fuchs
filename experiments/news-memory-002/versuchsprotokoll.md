@@ -154,3 +154,38 @@ Die nächste Instanz soll:
 8. keine Architekturänderung vornehmen, bevor die Ergebnisse vorliegen.
 
 **Status beim Übergang:** Versuchsaufbau und Testmaterial vorbereitet. Es liegen noch keine Ergebnisse dieses Zwei-Speicher-Versuchs vor.
+
+
+## 9. Ergänzung vom 30.11.2026: Domino als eigene Funktionsebene
+
+**Neue Arbeitshypothese:** Domino ist nicht nur ein zusätzlicher Filter oder eine weitere Abrufstation. Domino könnte eine eigenständige Funktionsebene sein, die unterschiedliche Speicherstrukturen aufeinander bezieht und dadurch einen überprüfbaren, erweiterten Wissensabruf ermöglicht.
+
+Zu prüfen sind drei getrennte Leistungen:
+
+1. **Prüfen:** Widersprüche, doppelte Belege, unterschiedliche Zeitstände, Bezugsgruppen und Quellenabhängigkeiten erkennen.
+2. **Ergänzen:** Informationen aus beiden Speicherformen verbinden, wenn eine Darstellung einen Zusammenhang erzählerisch und die andere ihn strukturell ausdrückt.
+3. **Ableiten:** neue, nachvollziehbare Beziehungen aus vorhandenen Informationen erschließen. Abgeleitete Beziehungen müssen als Ableitung gekennzeichnet bleiben und dürfen nicht als neue belegte Tatsache ausgegeben werden.
+
+### Zusatzkriterien für Domino
+
+- **Kontrollnutzen:** Verhindert Domino eine falsche Zusammenführung oder eine unzulässige Schlussfolgerung?
+- **Ergänzungsnutzen:** Verbindet Domino relevante Informationen, die in den Einzelergebnissen getrennt blieben?
+- **Ableitungsnutzen:** Entsteht eine neue, quellengebundene Beziehung, die in A oder B nicht ausdrücklich gespeichert war?
+- **Mehrwert gegenüber Aufwand:** Ist der zusätzliche Erkenntnis- und Kontrollgewinn größer als der zusätzliche Abruf- und Rechenaufwand?
+- **Herkunft:** Für jede neue Beziehung wird angegeben, aus welchen Fakten und Quellen sie abgeleitet wurde.
+- **Status:** Jede Ausgabe wird als direkt belegt, explizit gespeichert, abgeleitet oder offen markiert.
+
+### Erste manuelle Domino-Prüfung am 30.11.2026
+
+Aus dem vorhandenen A/B-Pilotmaterial wurde eine zusätzliche Vergleichsprüfung vorgenommen. Dabei wurde besonders auf gleiche Zahlen mit unterschiedlicher Bedeutung geachtet:
+
+- F07: drei **Betreiber** kritischer Infrastruktur unter fünf Fällen laut SRF.
+- F10: drei **Angriffe** auf kritische Infrastruktur laut SWI/Keystone-SDA.
+- Beide Aussagen enthalten die Zahl drei, bezeichnen aber unterschiedliche Einheiten. Sie dürfen nicht zu einer einzigen Aussage „drei kritische Infrastruktur-Fälle“ verschmolzen werden.
+- Die Unterscheidung ist aus den Inhalten beider Speicher jeweils erschließbar. B markiert die unterschiedlichen Bezugsgruppen deutlicher; A enthält beide Angaben im Fließtext.
+- Domino kann die semantische Nicht-Gleichheit als explizite Prüfbeziehung festhalten: **gleiche Zahl ≠ gleiche Bezugsgröße**.
+
+Vorläufige Einordnung: Das ist ein sinnvoller Kontroll- und Strukturierungsgewinn, aber in diesem Durchlauf noch kein exklusiver Erkenntnisgewinn der Kopplung, weil die Unterscheidung bereits aus A allein und B allein ableitbar ist.
+
+**Methodische Grenze:** Diese Prüfung erfolgte weiterhin durch dieselbe Modellinstanz im gemeinsamen Gesprächskontext. Sie ist weder verblindet noch unabhängig. Sie belegt keine Leistungssteigerung durch getrennte Instanzen und keine messbare Kosteneffizienz.
+
