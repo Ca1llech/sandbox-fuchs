@@ -8,13 +8,13 @@ Die Library of Congress führt die nachstehenden Zeitungsseiten als ausgewählte
 
 ## Fünf ausgewählte Berichte
 
-| ID | Zeitung und Ausgabe | Titel / Schwerpunkt | Rolle im Versuch | Originalseite |
-|---|---|---|---|---|
-| T1 | *The Evening Standard*, Ogden City, Utah, 15.04.1912, S. 1 | „Passengers From the Titanic Rescued“ | Frühe Rettungsmeldung, die sich als falsch erwies | https://www.loc.gov/resource/sn85058397/1912-04-15/ed-1/?sp=1 |
-| T2 | *The Washington Times*, Washington, D.C., 15.04.1912, letzte Ausgabe, S. 1 | „Liner Titanic Kept Afloat by Water-tight Compartments Being Towed into Halifax, N.S.“ | Falsche Lagebeschreibung: Schiff angeblich noch über Wasser und auf dem Weg nach Halifax | https://www.loc.gov/resource/sn84026749/1912-04-15/ed-1/?sp=1 |
-| T3 | *New-York Tribune*, New York, 16.04.1912, S. 1 | „1,340 Perish as Titanic Sinks; Only 886, Mostly Women and Children, Rescued“ | Bestätigter Untergang, aber noch vorläufige Opfer- und Überlebendenzahlen | https://www.loc.gov/resource/sn83030214/1912-04-16/ed-1/?sp=1 |
-| T4 | *The San Francisco Call*, San Francisco, 17.04.1912, S. 1 | „Millionaires Perish Among 1,300 Lost in Sea Tragedy“ | Fortgeschrittene, aber weiterhin vorläufige Lage; Carpathia und Überlebendenlisten | https://www.loc.gov/resource/sn85066387/1912-04-17/ed-1/?sp=1 |
-| T5 | *The San Francisco Call*, San Francisco, 18.04.1912, S. 1 | „All Titanic Survivors on Carpathia“ | Späterer Nachrichtenstand zu den Überlebenden an Bord der Carpathia | https://www.loc.gov/resource/sn85066387/1912-04-18/ed-1/?sp=1 |
+| ID | Zeitung und Ausgabe | Titel / Schwerpunkt | Rolle im Versuch | Originalseite | Quellenstatus |
+|---|---|---|---|---|---|
+| T1 | *The Evening Standard*, Ogden City, Utah, 15.04.1912, S. 1 | „Passengers From the Titanic Rescued“ | Frühe Rettungsmeldung, die sich als falsch erwies | https://www.loc.gov/resource/sn85058397/1912-04-15/ed-1/?sp=1 | Bibliografisch belegt; Volltext noch offen |
+| T2 | *The Washington Times*, Washington, D.C., 15.04.1912, letzte Ausgabe, S. 1 | „Liner Titanic Kept Afloat by Water-tight Compartments Being Towed into Halifax, N.S.“ | Falsche Lagebeschreibung: Schiff angeblich noch über Wasser und auf dem Weg nach Halifax | https://www.loc.gov/resource/sn84026749/1912-04-15/ed-1/?sp=1 | OCR-Text abgerufen; Seitenbildprüfung offen |
+| T3 | *New-York Tribune*, New York, 16.04.1912, S. 1 | „1,340 Perish as Titanic Sinks; Only 886, Mostly Women and Children, Rescued“ | Bestätigter Untergang, aber noch vorläufige Opfer- und Überlebendenzahlen | https://www.loc.gov/resource/sn83030214/1912-04-16/ed-1/?sp=1 | Bibliografisch belegt; Volltext noch offen |
+| T4 | *The San Francisco Call*, San Francisco, 17.04.1912, S. 1 | „Millionaires Perish Among 1,300 Lost in Sea Tragedy“ | Fortgeschrittene, aber weiterhin vorläufige Lage; Carpathia und Überlebendenlisten | https://www.loc.gov/resource/sn85066387/1912-04-17/ed-1/?sp=1 | OCR-Text abgerufen; Seitenbildprüfung offen |
+| T5 | *The San Francisco Call*, San Francisco, 18.04.1912, S. 1 | „All Titanic Survivors on Carpathia“ | Späterer Nachrichtenstand zu den Überlebenden an Bord der Carpathia | https://www.loc.gov/resource/sn85066387/1912-04-18/ed-1/?sp=1 | Bibliografisch belegt; Volltext noch offen |
 
 ## Begründung der Auswahl
 
