@@ -140,7 +140,7 @@ Das übergeordnete Messprotokoll prüft die Forschungsfrage, ob eine andere Orga
 
 Der erste Quellenzugang ist dokumentiert in [Quellenregister und Quellenkritik](quellenregister.md). Besonders wichtig ist das Quellenpaket des britischen Nationalarchivs mit den Archivsignaturen MEPO und HO. Es enthält zeitgenössische Polizeikorrespondenz sowie als „Jack“-Briefe katalogisierte Zuschriften. Die Dokumente belegen unter anderem, dass die Polizei 1888 mit einer Flut von Vorschlägen und Verdächtigennamen konfrontiert war und doppelte Ermittlungsarbeit vermeiden wollte. Sie belegen nicht die Urheberschaft der Briefe oder die Schuld einer bestimmten Person.
 
-## Vorläufige Grenzen
+## Explorative Funktionsprobe\n\n[Arbeitslauf 03](arbeitslauf-03-explorative-funktionsprobe.md) ordnet die neuen Quellenbefunde probeweise den Rollen M1–M4 und Domino zu. Er zeigt die funktionale Arbeitsteilung, ist aber ausdrücklich kein unabhängiger A/B/C-Vergleich.\n\n## Vorläufige Grenzen
 
 - Der historische Fall ist nicht vollständig rekonstruierbar.
 - Überlieferte Quellen sind ungleich verteilt und nicht unabhängig voneinander.
