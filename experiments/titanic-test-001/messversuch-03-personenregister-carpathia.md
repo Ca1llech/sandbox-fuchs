@@ -122,6 +122,43 @@ Die Modi werden zunächst als getrennte Funktionsaufträge manuell simuliert. Da
 
 Tokenverbrauch wird nur dann als Messwert angegeben, wenn er im jeweiligen Lauf tatsächlich zuverlässig verfügbar ist. Dateigröße oder Wortzahl sind kein Ersatz für Tokenmessung, sondern lediglich grobe Aufwand-Proxys.
 
+## 7. Eizeweit – Laufzeitwertmessung
+
+Eizeweit wird als eigenständige Messdimension geführt. Es bezeichnet hier den **während eines konkreten Verarbeitungslaufs erzeugten Erkenntnis- und Nutzwert**. Es ist kein Synonym für Geschwindigkeit, Tokenverbrauch oder Speicherersparnis.
+
+Die Messung erfolgt pro Lauf und getrennt für Baseline und gekoppelte Verarbeitung.
+
+### Eizeweit-Komponenten
+
+Für jede Komponente werden Ausgangszustand, Ergebnis, Beleg und Veränderung protokolliert:
+
+1. **Erkenntniszuwachs:** Welche neue, quellengebundene Information wurde gefunden?
+2. **Unsicherheitsklärung:** Welche offene Frage wurde eingegrenzt oder präziser beschrieben, ohne Gewissheit vorzutäuschen?
+3. **Fehlervermeidung:** Welche falsche Zuordnung, unzulässige Schlussfolgerung oder Statusverschiebung wurde verhindert?
+4. **Beziehungsgewinn:** Welche belegte Verbindung zwischen Personen, Aussagen, Quellen oder Zeitständen wurde sichtbar?
+5. **Anschlusswert:** Welche Ergebnisse können andere Modi ohne erneute Vollsuche korrekt weiterverwenden?
+6. **Wiederherstellbarkeit:** Lässt sich jede wichtige Aussage bis zur Originalfundstelle zurückverfolgen und im Kontext rekonstruieren?
+
+### Laufzeit- und Ressourcenkosten
+
+Parallel dazu werden, soweit tatsächlich verfügbar, erfasst:
+
+- Laufzeit bzw. gemessene Bearbeitungszeit,
+- Zahl der Such-, Prüf-, Übergabe- und Korrekturschritte,
+- tatsächlich ausgewiesener Tokenverbrauch,
+- zusätzlich erzeugte und dauerhaft gespeicherte Datenmenge,
+- erneute Such- oder Rekonstruktionsarbeit.
+
+Nicht verfügbare Werte werden als „nicht gemessen“ markiert. Dateigröße, Wortzahl und Schrittzahl dürfen nicht als Token- oder Zeitmessung ausgegeben werden.
+
+### Auswertung
+
+Wir weisen zunächst ein **Eizeweit-Profil** aus: Welche der sechs Komponenten hat sich verändert, wodurch, mit welchem Beleg und zu welchem Aufwand?
+
+Erst wenn die Kriterien auf mehreren vergleichbaren Läufen stabil anwendbar sind, prüfen wir eine zusammenfassende Kennzahl oder ein Verhältnis von erzeugtem Eizeweit zu eingesetztem Aufwand. Bis dahin wird kein willkürlicher Gesamtpunktwert und keine scheinpräzise Effizienzquote gebildet.
+
+Ein Lauf kann mehr Ressourcen benötigen und dennoch mehr Eizeweit erzeugen. Umgekehrt ist ein schneller Lauf kein Erfolg, wenn er relevante Beziehungen, Herkunft oder Unsicherheit verliert. Erkenntniswert und Aufwand werden deshalb gemeinsam betrachtet, aber nicht miteinander verwechselt.
+
 ## 7. Auswertungsregeln
 
 - Erstaufbaukosten und Kosten einer wiederholten Abfrage getrennt ausweisen.
