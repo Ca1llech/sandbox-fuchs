@@ -150,7 +150,7 @@ Der erste Quellenzugang ist dokumentiert in [Quellenregister und Quellenkritik](
 
 ## Präregistrierung des ersten Piloten
 
-Die ursprüngliche Präregistrierung 1.0 steht in [Pilot-Präregistrierung und Referenzraster](pilot-praeregistrierung-und-referenzraster.md). Vor dem ersten Vergleich wurde bei direktem Bild-Text-Abgleich eine Abweichung im Warren-Brief entdeckt. Deshalb gilt für alle künftigen Pilotläufe die dokumentierte [Präregistrierungsänderung 1.1](pilot-praeregistrierung-aenderung-1-1.md) mit 13 Referenzpunkten. Der neue Quellenbefund ist in [Arbeitslauf 02](arbeitslauf-02-transkriptionsabweichung-und-kontextkorrektur.md) dokumentiert.
+Die ursprüngliche Präregistrierung 1.0 steht in [Pilot-Präregistrierung und Referenzraster](pilot-praeregistrierung-und-referenzraster.md). Vor dem ersten Vergleich wurden bei direktem Quellenabgleich eine Abweichung zwischen Manuskriptbild und Transkription des Warren-Briefes sowie ein weiterer Informationsfluss im Zeitungsbericht erkannt. Deshalb gilt für alle künftigen Pilotläufe die [Präregistrierungsänderung 1.2](pilot-praeregistrierung-aenderung-1-2.md) mit 14 Referenzpunkten. Die Zwischenschritte stehen in [Änderung 1.1](pilot-praeregistrierung-aenderung-1-1.md) und [Arbeitslauf 02](arbeitslauf-02-transkriptionsabweichung-und-kontextkorrektur.md).
 
 Das [Durchführungspaket für getrennte Pilotläufe](durchfuehrungspaket-getrennte-pilotlaeufe.md) enthält die identische Aufgabenstellung und die drei Arm-Anweisungen zum Kopieren in frische Sitzungen.
 
