@@ -99,3 +99,15 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - Nur relevante Schnittpunkte anlegen. Das System soll Orientierung schaffen, nicht eine neue Bürokratie aus Eckpunkten erzeugen.
 
 **Prüfstatus zum 2026-11-29:** Konzept und Arbeitsroutine als Hypothese festgehalten. Mehrtägige und instanzübergreifende Praxiserprobung steht aus.
+
+
+## Neues Experiment: TITANIC-TEST-001
+
+**Stand 2026-11-30:** Eigenständiger Quellenkorpus mit fünf zeitgenössischen Zeitungsberichten vom 15. bis 18. April 1912 angelegt. Ziel ist der Vergleich von herkömmlichem Speicher, Kern-Delta und Domino anhand einer sich rasch verändernden historischen Nachrichtenlage.
+
+- [Projektübersicht und Status](../experiments/titanic-test-001/README.md)
+- [Quellenregister](../experiments/titanic-test-001/quellenregister.md)
+- [Versuchsprotokoll](../experiments/titanic-test-001/versuchsprotokoll.md)
+- [Quellenkritik und offene Prüfungen](../experiments/titanic-test-001/arbeitsnotiz-quellenkritik.md)
+
+**Status:** Quellen bibliografisch ausgewählt; OCR-Transkription und Faktenkatalog noch offen. Speicher A und B werden erst aus dem geprüften gemeinsamen Korpus erstellt.
