@@ -150,7 +150,9 @@ Der erste Quellenzugang ist dokumentiert in [Quellenregister und Quellenkritik](
 
 ## Präregistrierung des ersten Piloten
 
-Die zwölf eingefrorenen Fragen, das 12-Punkte-Referenzraster, die einheitliche Ausgabeform, Fehlerklassen und Aufwandserfassung stehen in [Pilot-Präregistrierung und Referenzraster](pilot-praeregistrierung-und-referenzraster.md). Wichtig: Die aktuellen Gesprächsinhalte kontaminieren unabhängige Vergleichsläufe. A/B/C muss deshalb in getrennten frischen Sitzungen oder einem reproduzierbaren Harness ausgeführt werden. Bis dahin gibt es keine kontrollierten Vergleichsergebnisse.
+Die ursprüngliche Präregistrierung 1.0 steht in [Pilot-Präregistrierung und Referenzraster](pilot-praeregistrierung-und-referenzraster.md). Vor dem ersten Vergleich wurde bei direktem Bild-Text-Abgleich eine Abweichung im Warren-Brief entdeckt. Deshalb gilt für alle künftigen Pilotläufe die dokumentierte [Präregistrierungsänderung 1.1](pilot-praeregistrierung-aenderung-1-1.md) mit 13 Referenzpunkten. Der neue Quellenbefund ist in [Arbeitslauf 02](arbeitslauf-02-transkriptionsabweichung-und-kontextkorrektur.md) dokumentiert.
+
+Wichtig: Die aktuellen Gesprächsinhalte kontaminieren unabhängige Vergleichsläufe. A/B/C muss deshalb in getrennten frischen Sitzungen oder einem reproduzierbaren Harness ausgeführt werden. Bis dahin gibt es keine kontrollierten Vergleichsergebnisse.
 
 ## Nächster Schritt
 
