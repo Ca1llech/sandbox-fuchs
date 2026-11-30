@@ -84,7 +84,7 @@ Beispiel:
 Für die gemeinsame Frage wählt der adaptive Filter unterschiedliche Ausschnitte:
 - Für „Was wurde am 15. April gemeldet?“: T2 und dessen damaliger Status.
 - Für „Was war am 17. April bekannt?“: T4, die Carpathia-Meldung und die ausdrücklich offenen Angaben.
-- Für „Wie belastbar sind die Zahlen?“: Trennung von 868 Gesamtangabe, 328 gelisteten Personen und 540 geschätzten Personen.
+- Für „Wie belastbar sind die Zahlen?“: Trennung von 868 Gesamtangabe, 328 gelisteten Personen und 540 vom Artikel als „known survivors“ bezeichneten Personen; zusätzlich Kennzeichnung der geschätzten Zusammensetzung.
 - Für „Was hat sich verändert?“: zeitlicher Vergleich T2/T4, ohne die frühere Meldung umzuschreiben.
 
 **Ergebnisbeitrag:** Dieselbe Datenbasis kann je nach Frage anders zusammengestellt werden. Der adaptive Ausschnitt muss jedoch auf M1/M2 zurückverweisen, damit Auswahl nicht mit Vollständigkeit verwechselt wird.
