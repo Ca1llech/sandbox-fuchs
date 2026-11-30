@@ -81,7 +81,7 @@ Der ursprüngliche Pilot-Fragenkatalog beruhte auf der Transkription und hatte d
 - Der Referenzpunkt darf nicht verlangen, dass eine Variante ohne Vorbehalt eine der beiden Lesungen als endgültig richtig auswählt.
 - Die Kontextangabe zum fehlenden direkten Befragen über die Morde wird in die Referenzpunkte zu „quite innocent“ aufgenommen.
 
-Bis diese Ergänzung vorliegt, werden keine A/B/C-Ergebnisse ausgewertet.
+Die Ergänzungen sind inzwischen vor dem ersten Vergleich dokumentiert: [Änderung 1.1](pilot-praeregistrierung-aenderung-1-1.md) nimmt R13 zur Abweichung zwischen Bild und Transkription auf; [Änderung 1.2](pilot-praeregistrierung-aenderung-1-2.md) ergänzt R14 zum berichteten Informationsweg und zur Verzögerung von zwei Tagen. Für den Pilot gilt damit Version 1.2 mit 14 Referenzpunkten. Bislang wurden keine A/B/C-Läufe durchgeführt.
 
 ## 7. Aufwand und Messstatus
 
