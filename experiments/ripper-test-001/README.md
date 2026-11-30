@@ -1,7 +1,7 @@
 # RIPPER-TEST-001 – Quellenkritik unter hoher Unsicherheit
 
 **Start:** 30.11.2026  
-**Status:** Versuchsrahmen angelegt; Quellenkorpus und Testfälle noch nicht eingefroren  
+**Status:** Pilotkorpus und Referenzraster versioniert; A/B/C-Läufe noch nicht durchgeführt  
 **Arbeitszweig:** `fuchs-arbeitsplatz`
 
 ## Warum dieser Prüfstand?
@@ -152,7 +152,7 @@ Der erste Quellenzugang ist dokumentiert in [Quellenregister und Quellenkritik](
 
 Die ursprüngliche Präregistrierung 1.0 steht in [Pilot-Präregistrierung und Referenzraster](pilot-praeregistrierung-und-referenzraster.md). Vor dem ersten Vergleich wurden bei direktem Quellenabgleich eine Abweichung zwischen Manuskriptbild und Transkription des Warren-Briefes sowie ein weiterer Informationsfluss im Zeitungsbericht erkannt. Deshalb gilt für alle künftigen Pilotläufe die [Präregistrierungsänderung 1.2](pilot-praeregistrierung-aenderung-1-2.md) mit 14 Referenzpunkten. Die Zwischenschritte stehen in [Änderung 1.1](pilot-praeregistrierung-aenderung-1-1.md) und [Arbeitslauf 02](arbeitslauf-02-transkriptionsabweichung-und-kontextkorrektur.md).
 
-Das [Durchführungspaket für getrennte Pilotläufe](durchfuehrungspaket-getrennte-pilotlaeufe.md) enthält die identische Aufgabenstellung und die drei Arm-Anweisungen zum Kopieren in frische Sitzungen.
+Das [Durchführungspaket für getrennte Pilotläufe](durchfuehrungspaket-getrennte-pilotlaeufe.md) enthält die identische Aufgabenstellung und die drei Arm-Anweisungen zum Kopieren in frische Sitzungen. Warum Kontextisolation, Prüfbudget-Kontrolle und unabhängige Bewertung logisch notwendig sind, erklärt [Logik der Versuchsbedingungen](logik-der-versuchsbedingungen.md).
 
 Wichtig: Die aktuellen Gesprächsinhalte kontaminieren unabhängige Vergleichsläufe. A/B/C muss deshalb in getrennten frischen Sitzungen oder einem reproduzierbaren Harness ausgeführt werden. Bis dahin gibt es keine kontrollierten Vergleichsergebnisse.
 
