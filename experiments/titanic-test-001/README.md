@@ -26,6 +26,7 @@ Ein ausdrücklich begrenzter Vorversuch wurde mit den zwei derzeit auswertbaren 
 - [Vorversuchsauswertung Speicher A/B](vorversuch-auswertung-t2-t4.md)
 - [Domino-Vorversuch T2/T4](domino-vorversuch-t2-t4.md)
 - [Versuchsdesign: Ergänzung statt Wettbewerb](versuchsdesign-ergaenzung-statt-wettbewerb.md)
+- [Ergänzungstest 01: Vier Modi im Zusammenspiel](ergaenzungstest-01-vier-modi-t2-t4.md)
 
 ## Geplante Arbeitsschritte
 
