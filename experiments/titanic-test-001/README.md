@@ -1,7 +1,7 @@
 # TITANIC-TEST-001 – Zeitgenössische Nachrichtenlage zum Untergang der Titanic
 
 **Stand:** 30.11.2026  
-**Status:** Quellenkorpus ausgewählt; Transkription und Speicheraufbau folgen  
+**Status:** Fünf Quellen bibliografisch ausgewählt; zwei OCR-Texte abgerufen; drei Volltexte und die Seitenbildprüfung offen  
 **Arbeitszweig:** `fuchs-arbeitsplatz`
 
 ## Ziel
@@ -14,7 +14,7 @@ Der Versuch baut auf NEWS-MEMORY-002 auf, ist aber ein eigenständiger Korpus. D
 
 Ausgewählt wurden fünf Einträge aus der kuratierten Sammlung „Sinking of the Titanic“ der Library of Congress, Chronicling America. Die Sammlung weist ausdrücklich darauf hin, dass frühe Meldungen vom 15. April widersprüchlich und teils falsch waren und dass genauere Berichte ab dem 17. April erschienen.
 
-Siehe [Quellenregister](quellenregister.md).
+Siehe [Quellenregister](quellenregister.md) und [Quellenprüfung – Zwischenstand](quellenpruefung-zwischenstand.md).
 
 ## Geplante Arbeitsschritte
 
