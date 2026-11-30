@@ -1,7 +1,7 @@
 # TITANIC-TEST-001 – Messversuch 03: Zwischenstand der ersten Namensprobe
 
 **Stand:** 30.11.2026  
-**Status:** kleine Quellenprobe abgeschlossen; kein vollständiger Personenabgleich und noch kein Kostenvergleich  
+**Status:** erste Namensprobe korrigiert; Abgleichreichweite des NARA-Manifests präzisiert; noch kein vollständiger Personenabgleich  
 **Bezug:** [Messplan 03](messversuch-03-personenregister-carpathia.md)
 
 ## 1. Abgegrenzte Probe
@@ -20,8 +20,8 @@ https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_calipatria_
 | Person | T4 | Manifest-/Zusatzbeleg | Vorläufiger Befund |
 |---|---|---|---|
 | J. Bruce Ismay | als gerettet aufgeführt | ISTG-Transkription des Carpathia-Manifests, Seite 1, Eintrag 11: „Ismay, J. Bruce“ | Namensübereinstimmung in beiden Beständen |
-| John Jacob Astor | als gerettet aufgeführt | *New York American*, 16.04.1912, meldet ihn als verloren; die online geprüfte Manifestseite 1 führt ihn nicht auf | Widerspruch; Manifest-Gesamtbestand noch nicht vollständig geprüft |
-| Benjamin Guggenheim | als gerettet aufgeführt | *New York Times*, 17.04.1912, berichtet, sein Name sei in keiner der eingegangenen Überlebendenlisten enthalten; auf der online geprüften Manifestseite 1 kein Eintrag | Widerspruch; Manifest-Gesamtbestand noch nicht vollständig geprüft |
+| John Jacob Astor | als gerettet aufgeführt | *New York American*, 16.04.1912, meldet ihn als verloren; US-amerikanischer Passagier, daher nicht als erwartbarer Eintrag in einer Liste für **Alien Passengers** zu behandeln | Zeitgenössischer Nachrichtenwiderspruch; NARA-Manifest ist hierfür kein negativer Gegenbeleg |
+| Benjamin Guggenheim | als gerettet aufgeführt | *New York Times*, 17.04.1912, berichtet, sein Name sei in keiner der eingegangenen Überlebendenlisten enthalten; US-amerikanischer Passagier, daher nicht als erwartbarer Eintrag in einer Liste für **Alien Passengers** zu behandeln | Zeitgenössischer Nachrichtenwiderspruch; NARA-Manifest ist hierfür kein negativer Gegenbeleg |
 
 Belege:
 - ISTG, Transkription von NARA T715, Roll 1883, Volume 4183, Seite 1: https://immigrantships.net/v6/1900v6/titanic19120418_01.html
@@ -32,14 +32,15 @@ Belege:
 
 1. **Ein klarer positiver Abgleich:** Ismay steht sowohl in T4 als auch im transkribierten Carpathia-Manifest. Das ist ein personenbezogener Quellenanschluss, nicht bloß eine ähnliche Gesamtzahl.
 2. **Zwei auffällige Konflikte:** T4 führt Astor und Guggenheim in der als Überlebendenliste bezeichneten Passage auf. Zeitgenössische Gegenmeldungen vom 16. bzw. 17. April widersprechen dem.
-3. **Die entscheidende Schutzregel:** Dass Astor und Guggenheim auf der bisher geprüften Manifestseite 1 fehlen, beweist nicht, dass sie im gesamten Manifest fehlen. Die Seite ist nur ein Ausschnitt. Die Fälle bleiben deshalb offen, bis alle einschlägigen Manifestseiten und Korrekturvermerke geprüft sind.
+3. **Wichtige Korrektur des Quellenumfangs:** Die NARA-Seite bezeichnet den Bestand nicht nur als Teilliste, sondern die abgebildeten Formulare ausdrücklich als „List or Manifest of Alien Passengers“. Astor und Guggenheim waren in den USA geborene US-Passagiere. Ihre Abwesenheit aus diesem Einwanderungsregister wäre daher kein überraschender Negativbefund und darf nicht als Hinweis auf Nichtrettung gewertet werden. Für Ismay ist der Eintrag als britischer Passagier dagegen ein passender positiver Abgleich. Die Reichweite des Registers ist damit wichtiger als die bloße Suche nach Namen.
 4. **Der mögliche Domino-Nutzen:** Ein reiner Namensabgleich würde „Astor“ oder „Guggenheim“ möglicherweise als Treffer behandeln. Ein gekoppelter Abgleich muss zusätzlich Rolle, vollständigen Namen, Quelle, Datum, Eintragsstatus und Gegenbelege berücksichtigen. Genau diese Art von Konfliktverknüpfung ist hier prüfbar.
 
 ## 4. Vorläufige Zählung dieser Probe
 
 - Personen in der Probe: 3
 - Namensübereinstimmung T4 ↔ geprüfte Manifesttranskription: 1
-- Widersprüchliche T4-Nennung mit zeitgenössischem Gegenbeleg: 2
+- T4-Nennungen mit zeitgenössischem Nachrichtenwiderspruch: 2
+- Personen, für die das NARA-Register ein geeigneter negativer Test wäre: 0 (beide US-Passagiere fallen nicht in den ausgewiesenen Registertyp)
 - Fälle abschließend anhand des vollständigen Manifestbestands geklärt: 0
 - Fälle, bei denen bloßes Fehlen auf einer einzelnen Manifestseite als Beweis gewertet werden darf: 0
 
@@ -57,6 +58,6 @@ Die NARA-Seite bezeichnet die online dargestellte Namensliste ausdrücklich als 
 
 ## 6. Vorläufige Schlussfolgerung
 
-Die Probe zeigt bereits einen konkreten Grund für die Kopplung: Eine Namensübereinstimmung ist einfach, aber zwei andere Namen erzeugen Konflikte, die nur mit Quellen-, Zeit- und Statusbezug sauber offen gehalten werden können. Der Nutzen ist damit als **Prüfbedarf und Konfliktsichtbarkeit** sichtbar, aber noch nicht als gemessene Effizienzsteigerung.
+Die Probe zeigt einen konkreten Grund für die Kopplung: Ein bloßer Namensabgleich reicht nicht. Erst die Verbindung von Person, Nationalität, Dokumenttyp, Quellenzeitpunkt und Aussagezweck verhindert einen Kategorienfehler. Der NARA-Bestand bestätigt Ismay positiv; er ist für Astor und Guggenheim als negatives Suchinstrument ungeeignet. Die zeitgenössischen Meldungen zu Astor und Guggenheim bleiben eigenständige Nachrichtenwidersprüche, die mit anderen Quellen geprüft werden müssen. Der Nutzen ist damit als **Fehlervermeidung und präzisere Abgrenzung der Belegreichweite** sichtbar, aber noch nicht als gemessene Effizienzsteigerung.
 
-Der nächste Schritt ist die vollständige Prüfung der relevanten Manifestseiten für diese drei Personen. Erst danach wird das Sample eingefroren und der eigentliche Baseline-/Kopplungsvergleich durchgeführt.
+Der nächste Schritt ist der dokumentierte Baseline-/Kopplungsvergleich mit identischer Fragestellung. Für Astor und Guggenheim ist parallel ein passender Quellenbestand zu suchen; die NARA-Liste der Alien Passengers wird nicht länger als Negativkontrolle verwendet.
