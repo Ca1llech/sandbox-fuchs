@@ -1,6 +1,8 @@
 # TITANIC-TEST-001 – Versuchsprotokoll
 
-**Status:** vorbereitet; Ausführung beginnt erst nach Prüfung des Quellenkorpus.
+**Status:** Hauptversuch vorbereitet; begrenzter Vorversuch T2/T4 separat dokumentiert. Der Hauptversuch beginnt erst nach Prüfung des vollständigen Quellenkorpus.
+
+Der Vorversuch ist in [README](README.md) und [Vorversuchsauswertung T2/T4](vorversuch-auswertung-t2-t4.md) dokumentiert. Seine Ergebnisse dürfen nicht als Ergebnis des Fünf-Quellen-Hauptversuchs ausgegeben werden.
 
 ## 1. Forschungsfrage
 
