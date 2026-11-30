@@ -23,11 +23,12 @@ Original-PDF/OCR: https://tile.loc.gov/storage-services/service/ndnp/curiv/batch
 Im OCR-Auszug wird berichtet:
 - Die *Carpathia* sei mit 868 Geretteten auf dem Weg nach New York.
 - Eine Liste erfasse 328 Überlebende: 79 Männer, 233 Frauen und 16 Kinder.
-- Für weitere 540 Personen würden Schätzungen bzw. Annahmen verwendet.
+- Der Artikel bezeichnet die weiteren 540 ausdrücklich als „remaining 540 known survivors“ (die verbleibenden 540 bekannten Überlebenden). Sie werden in dieser Passage nicht einzeln aufgelistet.
+- Geschätzt wird anschließend ihre wahrscheinliche Zusammensetzung: Der Artikel vermutet, dass höchstens 10 Prozent dieser 540 zum Bemannen der Boote benötigt worden seien, und leitet daraus weitere Annahmen zur Zusammensetzung ab.
 - Die Funkverbindung zur *Carpathia* sei zeitweise nicht erreichbar gewesen.
 - Der Artikel räume ein, dass definitive Nachrichten fehlten und Schlussfolgerungen unsicher blieben.
 
-**Status:** zeitgenössische Meldung vom 17. April. Die 868 werden als damalige Gesamtangabe des Berichts geführt; die 328 sind eine darin genannte aufgeschlüsselte Liste; die 540 sind als Schätzung/Annahme markiert. Diese Angaben dürfen nicht ohne weitere Prüfung als endgültige historische Zahlen behandelt werden.
+**Status:** zeitgenössische Meldung vom 17. April. Der Artikel nennt 868 Gerettete an Bord der *Carpathia*, führt eine aufgeschlüsselte Liste von 328 Personen auf und bezeichnet die verbleibenden 540 ausdrücklich als „known survivors“. Diese 540 werden in der betreffenden Passage nicht einzeln aufgelistet. Geschätzt wird ihre wahrscheinliche Zusammensetzung, nicht ausdrücklich ihre Existenz als Restgruppe. Die Rechnung 328 + 540 = 868 zeigt die interne arithmetische Passung der Angaben, verifiziert aber keine der Zahlen unabhängig. Die Zusammensetzungsschätzung bleibt eine Schätzung.
 
 ## Gemeinsame Einschränkungen
 
