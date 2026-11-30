@@ -186,3 +186,15 @@ Domino fragt zunächst jeden Speicher einzeln und anschließend beide gemeinsam 
 **Ziel:** Prüfen, ob die gemeinsame Abfrage beider Speicherformen einen korrekten Informations- oder Beziehungsgewinn erzeugt.
 
 **Status:** Dateien angelegt und per GitHub-Lesezugriff verifiziert. Versuch noch nicht ausgeführt; es gibt noch keine Messergebnisse.
+
+
+### Ergebnis des ersten manuellen Pilotlinaufs (30.11.2026)
+
+Die beiden bereinigten Speicherdateien wurden manuell einzeln und gemeinsam ausgewertet. Beide konnten die acht festgelegten Fragen inhaltlich beantworten. Kern-Delta machte Beziehungen, Bezugsgruppen und offene Abweichungen expliziter; der klassische Speicher lieferte eine zusammenhängende Erzählung. Im gemeinsamen Abgleich wurde keine neue unabhängige Tatsache erzeugt.
+
+**Einschränkung:** gleicher Modellkontext, keine isolierten Instanzen, kein verblindeter oder automatisierter Retrieval-Test. Daher nur qualitative Pilotbeobachtung, kein Nachweis eines unabhängigen Instanzgewinns.
+
+- [Versuchsprotokoll](../news-memory-002/versuchsprotokoll.md)
+- [Ergebnisprotokoll des manuellen Pilotlinaufs](../news-memory-002/ergebnisprotokoll-pilotlauf-2026-11-30.md)
+- [Speicher A – herkömmlich](../news-memory-002/speicher-A-herkoemmlich.md)
+- [Speicher B – Kern-Delta](../news-memory-002/speicher-B-kern-delta.md)
