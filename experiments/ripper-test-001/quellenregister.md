@@ -114,3 +114,11 @@ Noch kein Kandidat ist automatisch Teil des eingefrorenen Testkorpus. Auswahl, F
 3. Die Polizeikorrespondenz vom 9.10.1888 bietet einen direkten historischen Bezug zu Informationsüberlastung und dem Vermeiden doppelter Arbeit. Das macht sie für unseren Architekturtest interessant, ohne moderne KI-Konzepte rückwirkend in die damaligen Akteure hineinzulesen.
 
 **Status:** Quellenregister im Aufbau. Noch keine Täterthese, kein abgeschlossener Quellenkorpus und keine Messergebnisse.
+
+## G. Konkreter Pressefall: mehrere Namensformen und ungerechtfertigter Verdacht
+
+Der *Morning Advertiser* vom 13.10.1888 berichtet über einen Mann, der unter den Namen Jack Jeffrey, George Watson, George William M'Carthy und Wilson aufgetreten sei. Der Bericht bezeichnet ihn als zu Unrecht verdächtigt. Die Namensverknüpfung und diese Bewertung sind zunächst Aussagen der zeitgenössischen Zeitung, keine in diesem Projekt bereits unabhängig geprüften amtlichen Tatsachen. Der Fall ist als Kandidat für einen Identitäts- und Statusabgleich dokumentiert.
+
+Fundstelle: https://www.casebook.org/press_reports/morning_advertiser/18881013/
+
+Details und Statusabgrenzung: [Arbeitslauf 01](arbeitslauf-01-informationsueberlastung-und-identitaetsabgleich.md).
