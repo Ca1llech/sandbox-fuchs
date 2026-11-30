@@ -17,7 +17,7 @@ Ein bibliografischer Nachweis ist noch keine vollständige Texttranskription. Ei
 | T1 | LOC-Archivführer bestätigt Zeitung, Datum, Seite und Titel | Noch nicht vollständig abgerufen | Nein | Offen |
 | T2 | LOC-Datensatz und Archivführer bestätigen Ausgabe und Titel | Ja, relevanter Text auf LOC-Seite ausgelesen | Noch nicht systematisch | Teilweise geprüft |
 | T3 | LOC-Archivführer bestätigt Zeitung, Datum, Seite und Titel | Noch nicht vollständig abgerufen | Nein | Offen |
-| T4 | LOC-Original-PDF und Seitentitel vorhanden | Ja, umfangreicher OCR-Text verfügbar | Noch nicht systematisch | Teilweise geprüft |
+| T4 | LOC-Original-PDF und Seitentitel vorhanden | Ja, umfangreicher OCR-Text verfügbar | Ja, Seite 1 visuell geprüft; Überschrift, Spaltenlayout und zentrale Textbereiche stimmen mit dem OCR-Auszug überein | Visuell gegengeprüft, Detailzahlen weiterhin OCR-seitig einzeln zu kontrollieren |
 | T5 | LOC-Archivführer bestätigt Zeitung, Datum, Seite und Titel | Noch nicht vollständig abgerufen | Nein | Offen |
 
 ## T2 – The Washington Times, 15. April 1912
@@ -52,6 +52,10 @@ Der OCR-Text enthält unter anderem:
 **Vorläufige Einordnung:** Dieser Bericht ist besonders wertvoll für den Test, weil er bestätigte Teilinformationen, Schätzungen, Schlussfolgerungen und ausdrücklich offene Funklage innerhalb desselben Artikels enthält. Diese Aussagearten müssen im Speicher getrennt bleiben.
 
 **Original-PDF / OCR:** https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_calipatria_ver03/data/sn85066387/00280768327/1912041701/0028.pdf
+
+## Visuelle Gegenprüfung T4
+
+Die erste PDF-Seite wurde als Seitenbild geöffnet und mit dem OCR-Auszug verglichen. Die große Überschrift, die Abschnitte zur Rettungsschiff-Funklage, die Liste der Überlebenden und die nebeneinanderliegenden Zeitungsspalten sind auf dem Bild erkennbar. Damit ist die Seitengliederung für T4 visuell bestätigt. Eine vollständige manuelle Zeichen-für-Zeichen-Transkription, insbesondere sämtlicher Namen und Zahlen, ist damit noch nicht geleistet.
 
 ## T1, T3 und T5 – noch offene Volltextprüfung
 
