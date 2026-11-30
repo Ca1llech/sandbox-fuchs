@@ -132,6 +132,10 @@ Die praktische Arbeitsfähigkeit ist ein eigener Befund und wird nicht mit der h
 
 [Arbeitslauf 01: Informationsüberlastung und Identitätsabgleich](arbeitslauf-01-informationsueberlastung-und-identitaetsabgleich.md) dokumentiert Warrens Schreiben vom 9.10.1888 (MEPO 1/48) und einen zeitgenössischen Pressebericht vom 13.10.1888. Daraus entsteht ein konkreter Kandidatentest zu Behördenkoordination, Hinweisflut, falschen Verdächtigungen und mehreren Namensformen einer Person. Der Lauf ist ausdrücklich noch kein kontrollierter Leistungsvergleich.
 
+## Übergreifender Effizienz-Prüfstand
+
+Das übergeordnete Messprotokoll prüft die Forschungsfrage, ob eine andere Organisation des Denkens mit weniger Aufwand zu zuverlässigeren Ergebnissen führt: [ARCHITECTURE-EFFICIENCY-001 – Organisationsgewinn gegen Aufwand](../architecture-efficiency-001/README.md). Der Ripper-Korpus dient dort als erster Pilot. Ein echter A/B/C-Vergleich wird erst als durchgeführt bezeichnet, wenn getrennte Läufe mit identischem Korpus und Prüfbudget vorliegen.
+
 ## Quellenregister
 
 Der erste Quellenzugang ist dokumentiert in [Quellenregister und Quellenkritik](quellenregister.md). Besonders wichtig ist das Quellenpaket des britischen Nationalarchivs mit den Archivsignaturen MEPO und HO. Es enthält zeitgenössische Polizeikorrespondenz sowie als „Jack“-Briefe katalogisierte Zuschriften. Die Dokumente belegen unter anderem, dass die Polizei 1888 mit einer Flut von Vorschlägen und Verdächtigennamen konfrontiert war und doppelte Ermittlungsarbeit vermeiden wollte. Sie belegen nicht die Urheberschaft der Briefe oder die Schuld einer bestimmten Person.
