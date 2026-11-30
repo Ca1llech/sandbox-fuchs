@@ -61,6 +61,10 @@ Der Personenabgleich wird zusätzlich mit **Eizeweit als Laufzeitwertmessung** a
 
 Eine breitere öffentliche Darstellung als **Titanic-Recherche** ist als nächster Kommunikationsschritt vorgesehen, sobald die Ergebnisse reproduzierbar dokumentiert und die Quellenbezüge geprüft sind. Veröffentlicht werden Methode, Grenzen, Messwerte und offene Fragen gemeinsam. Es werden weder ein historischer Durchbruch noch technische Unabhängigkeit der manuell simulierten Modi behauptet.
 
+## Transfer-Prüfstand: Jack the Ripper
+
+Als unabhängiger Belastungstest für dieselbe Architektur wurde ein zweiter Prüfstand angelegt: [RIPPER-TEST-001 – Quellenkritik unter hoher Unsicherheit](../ripper-test-001/README.md). Dort geht es ausdrücklich nicht um die Identifizierung des Täters, sondern um Fehlergenauigkeit, Quellenreichweite, Unsicherheitsbewahrung, Korrekturfähigkeit und Eizeweit. Der Vergleich enthält zusätzlich eine Kontrollvariante mit gleichem Prüfbudget ohne explizite Modusrollen, damit ein möglicher Vorteil der Kopplung von bloß zusätzlicher Prüfarbeit unterschieden werden kann.
+
 ## Abgrenzung
 
 Dies ist zunächst ein kontrollierter qualitativer Versuch. Ein manueller Lauf in einer gemeinsamen Modellinstanz ist kein verblindeter A/B-Test und kein Nachweis unabhängiger Instanzleistung.
