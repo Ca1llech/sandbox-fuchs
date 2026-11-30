@@ -30,6 +30,7 @@ Ein ausdrücklich begrenzter Vorversuch wurde mit den zwei derzeit auswertbaren 
 - [Ergänzungstest 02: Übergabe M3 → M2 → M1 → M4](ergaenzungstest-02-uebergabe-m3-m2-m1-m4.md)
 - [Korrekturvermerk T4: 540 bekannte Überlebende und geschätzte Zusammensetzung](t4-korrektur-status-540.md)
 - [Messversuch 03: Personenregister und Carpathia-Manifest](messversuch-03-personenregister-carpathia.md)
+- [Messversuch 03: Zwischenstand der ersten Namensprobe](messversuch-03-zwischenstand-namensprobe.md)
 
 ## Geplante Arbeitsschritte
 
