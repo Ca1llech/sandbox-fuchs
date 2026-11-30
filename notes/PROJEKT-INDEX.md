@@ -109,5 +109,6 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [Quellenregister](../experiments/titanic-test-001/quellenregister.md)
 - [Versuchsprotokoll](../experiments/titanic-test-001/versuchsprotokoll.md)
 - [Quellenkritik und offene Prüfungen](../experiments/titanic-test-001/arbeitsnotiz-quellenkritik.md)
+- [Quellenprüfung – Zwischenstand](../experiments/titanic-test-001/quellenpruefung-zwischenstand.md)
 
 **Status:** Quellen bibliografisch ausgewählt; OCR-Transkription und Faktenkatalog noch offen. Speicher A und B werden erst aus dem geprüften gemeinsamen Korpus erstellt.
