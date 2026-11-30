@@ -6,7 +6,7 @@
 
 ## Ziel
 
-Mit fünf zeitgenössischen Zeitungsberichten wird untersucht, wie zwei unterschiedliche Speicherformen dieselbe historische Nachrichtenlage abbilden und wie Domino ihre Aussagen, Zeitstände, Quellenbezüge und Widersprüche zusammenführt.
+Mit fünf zeitgenössischen Zeitungsberichten wird untersucht, wie unterschiedliche Speicher- und Verarbeitungsmodi ihre jeweiligen Stärken einbringen, einander ergänzen und mit Domino einen nachvollziehbaren gemeinsamen Wissensstand bilden. Es gibt keinen Sieger und keinen vorab festgelegten Hauptmodus.
 
 Der Versuch baut auf NEWS-MEMORY-002 auf, ist aber ein eigenständiger Korpus. Die fünf Zeitungsberichte bleiben als historische Primärquellen erhalten. Falsche oder unvollständige Meldungen werden nicht nachträglich aus dem historischen Informationsstand herauskorrigiert.
 
@@ -25,6 +25,7 @@ Ein ausdrücklich begrenzter Vorversuch wurde mit den zwei derzeit auswertbaren 
 - [Speicher B – Kern-Delta](speicher-B-vorversuch.md)
 - [Vorversuchsauswertung Speicher A/B](vorversuch-auswertung-t2-t4.md)
 - [Domino-Vorversuch T2/T4](domino-vorversuch-t2-t4.md)
+- [Versuchsdesign: Ergänzung statt Wettbewerb](versuchsdesign-ergaenzung-statt-wettbewerb.md)
 
 ## Geplante Arbeitsschritte
 
@@ -32,13 +33,15 @@ Ein ausdrücklich begrenzter Vorversuch wurde mit den zwei derzeit auswertbaren 
 2. Gemeinsamen Fakten- und Quellenbestand erstellen, ohne die Berichte zu harmonisieren.
 3. Speicher A als zusammenhängende historische Darstellung aufbauen.
 4. Speicher B mit atomaren Aussagen, Zeitstempeln, Quellen- und Beziehungsangaben aufbauen.
-5. Beide Speicher getrennt mit identischen Fragen prüfen.
-6. Domino erst danach beide Abrufantworten und Speicher vergleichen lassen.
-7. Ergebnisse samt Unsicherheiten und zusätzlichem Aufwand dokumentieren.
+5. Die Beiträge der verfügbaren Modi zunächst als Profile und Ergänzungsbedarfe erfassen.
+6. Gezielte Kopplungen erproben: Übergabe, Ergänzung, Überschneidung, Widerspruch und gemeinsame Ableitung.
+7. Prüfen, welcher zusätzliche Erkenntniswert durch das Zusammenspiel entsteht und welche Kosten oder Verluste auftreten.
+8. Ergebnisse samt Unsicherheiten und zusätzlichem Aufwand dokumentieren.
 
 ## Methodische Leitplanken
 
-- **Gleiche Datenbasis:** A und B erhalten denselben vollständigen Informationsbestand.
+- **Gleiche Ausgangsbasis:** Die Modi erhalten dieselben relevanten Ausgangsinformationen; ihre eigenen Verarbeitungsweisen bleiben erhalten.
+- **Ergänzung statt Wettbewerb:** Kein Modus gewinnt. Untersucht wird, welche Funktion durch Zusammenarbeit entsteht.
 - **Historische Zeitperspektive:** Was am 15., 16., 17. oder 18. April bekannt war, wird nicht mit späterem Wissen vermischt.
 - **Quellenkritik:** Fünf Zeitungen sind nicht automatisch fünf unabhängige Bestätigungen.
 - **Fehlererhalt:** Falschmeldungen sind als Falschmeldungen der damaligen Berichterstattung zu speichern, nicht als Tatsachen.
