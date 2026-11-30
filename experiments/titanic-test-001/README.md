@@ -16,6 +16,15 @@ Ausgewählt wurden fünf Einträge aus der kuratierten Sammlung „Sinking of th
 
 Siehe [Quellenregister](quellenregister.md) und [Quellenprüfung – Zwischenstand](quellenpruefung-zwischenstand.md).
 
+## Vorversuch T2/T4
+
+Ein ausdrücklich begrenzter Vorversuch wurde mit den zwei derzeit auswertbaren Quellen T2 und T4 angelegt. Er umfasst einen gemeinsamen Mini-Datenbestand sowie vorläufige Speicher A und B und eine qualitative Auswertung. Er ersetzt nicht den Fünf-Quellen-Test.
+
+- [Gemeinsame Mini-Datenbasis T2/T4](vorversuch-datenbasis-t2-t4.md)
+- [Speicher A – narrativ](speicher-A-vorversuch.md)
+- [Speicher B – Kern-Delta](speicher-B-vorversuch.md)
+- [Vorversuchsauswertung](vorversuch-auswertung-t2-t4.md)
+
 ## Geplante Arbeitsschritte
 
 1. Originalseiten und OCR-Text der fünf Berichte sichern und bibliografisch prüfen.
