@@ -172,3 +172,17 @@ Diese Hypothese ist durch den Fall motiviert, aber noch nicht technisch bestäti
 **Wichtige methodische Festlegung:** Zuerst muss sichtbar werden, was jeder Modus allein leistet. Erst danach kann man sinnvoll messen, was die Kopplung zusätzlich bringt und ob ein Filter tatsächlich Redundanz reduziert, statt nützliche Information zu vernichten.
 
 **Status:** Architekturvorschlag aus dem Gespräch, noch nicht implementiert oder getestet. Die genaue Definition der vier Modi und der Eckpunkte bleibt offen für die Skizze der Nutzerin. Keine Vorentscheidung über technische Umsetzung oder Filteralgorithmus.
+
+
+## 10. Folgeversuch NEWS-MEMORY-002: klassischer Speicher + Kern-Delta (30.11.2026)
+
+Der nächste Versuch ist bewusst kleiner als die zuvor skizzierte Mehrfachkopplung. Derselbe Nachrichtenkorpus S1–S5 und derselbe Faktenbestand F01–F14 werden in zwei Dateien unterschiedlich organisiert:
+
+- [Speicher A – herkömmliche Wissensdatei](../news-memory-002/speicher-A-herkoemmlich.md)
+- [Speicher B – Kern-Delta](../news-memory-002/speicher-B-kern-delta.md)
+
+Domino fragt zunächst jeden Speicher einzeln und anschließend beide gemeinsam ab. Acht feste Fragen, ein Auswertungsraster und Übergaberegeln sind in beiden Dateien enthalten. Es wird nichts gelöscht oder gefiltert.
+
+**Ziel:** Prüfen, ob die gemeinsame Abfrage beider Speicherformen einen korrekten Informations- oder Beziehungsgewinn erzeugt.
+
+**Status:** Dateien angelegt und per GitHub-Lesezugriff verifiziert. Versuch noch nicht ausgeführt; es gibt noch keine Messergebnisse.
