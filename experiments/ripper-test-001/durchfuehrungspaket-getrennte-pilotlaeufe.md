@@ -1,6 +1,6 @@
 # RIPPER-TEST-001 – Durchführungspaket für getrennte Pilotläufe
 
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** vorbereitet, noch nicht ausgeführt  
 **Ziel:** A, B und C mit identischem Material und identischen Fragen in getrennten frischen Sitzungen durchführen.
 
