@@ -7,7 +7,7 @@
 ## 1. Eingaben
 
 - T2, *The Washington Times*, 15.04.1912: Meldung, die Titanic sei noch schwimmfähig und werde nach Halifax geschleppt; Passagiere seien bereits auf andere Schiffe gebracht worden.
-- T4, *The San Francisco Call*, 17.04.1912: Meldung, die *Carpathia* sei mit insgesamt 868 Geretteten unterwegs. Eine Liste erfasse 328 Personen (79 Männer, 233 Frauen, 16 Kinder); weitere 540 Personen würden geschätzt bzw. angenommen. Der Artikel benennt fehlende definitive Nachrichten und zeitweise unterbrochenen Funkkontakt.
+- T4, *The San Francisco Call*, 17.04.1912: Meldung, die *Carpathia* sei mit insgesamt 868 Geretteten unterwegs. Eine Liste erfasse 328 Personen (79 Männer, 233 Frauen, 16 Kinder); die verbleibenden 540 bezeichnet der Artikel ausdrücklich als „known survivors“. Geschätzt wird anschließend ihre wahrscheinliche Zusammensetzung. Der Artikel benennt fehlende definitive Nachrichten und zeitweise unterbrochenen Funkkontakt.
 
 Die beiden Quellen sind keine nachgewiesen unabhängigen Informationsketten. T2 und T4 sind jeweils intern zusammengehörige Artikel, keine Sammlung voneinander unabhängiger Einzelbestätigungen.
 
@@ -35,21 +35,22 @@ Die beiden Quellen sind keine nachgewiesen unabhängigen Informationsketten. T2 
 - Gesamtangabe: 868 Gerettete.
 - Aufgeschlüsselte Liste: 328 Personen.
 - Teilgruppen: 79 Männer + 233 Frauen + 16 Kinder.
-- Weitere 540: geschätzt/angenommen.
+- Verbleibende 540: vom Artikel als „known survivors“ bezeichnet, in dieser Passage nicht einzeln aufgelistet.
+- Zusammensetzung der 540: vom Artikel geschätzt (unter anderem die Annahme, höchstens 10 Prozent hätten zum Bemannen der Boote benötigt werden müssen).
 
 **Ableitungen:**
 - 79 + 233 + 16 = 328. Die Teilgruppen passen rechnerisch zur genannten Listenstärke.
 - 328 + 540 = 868. Die gelistete Teilmenge plus die geschätzte Restmenge ergibt die im Artikel genannte Gesamtzahl.
 
-**Ergebnis:** Die arithmetischen Beziehungen sind nachvollziehbar. Sie verwandeln die 540 jedoch nicht in eine bestätigte oder namentlich erfasste Gruppe. Auch die rechnerische Passung beweist nicht, dass die Gesamtzahl 868 historisch endgültig korrekt war.
+**Ergebnis:** Die arithmetischen Beziehungen sind nachvollziehbar. Der Artikel selbst bezeichnet die 540 als „known survivors“, listet sie in dieser Passage aber nicht einzeln auf. Unsere Prüfung verifiziert diese Quellenbehauptung nicht unabhängig. Die Schätzung betrifft ihre wahrscheinliche Zusammensetzung. Auch die rechnerische Passung beweist nicht, dass die Gesamtzahl 868 historisch endgültig korrekt war.
 
-**Domino-Regel:** Eine abgeleitete Zahl übernimmt nicht automatisch den höchsten Sicherheitsstatus ihrer Bestandteile. Die Ableitung muss als berechnet markiert werden; die 540 bleiben geschätzt, die 868 bleiben hier eine damalige Zeitungsangabe mit ungeprüftem endgültigem Zahlenstatus.
+**Domino-Regel:** Quellenbehauptung, rechnerische Ableitung und Schätzung müssen getrennte Status tragen. Die 540 sind im Artikel als „known survivors“ bezeichnet; die Schätzung ihrer Zusammensetzung bleibt eine Schätzung. 328 + 540 = 868 ist eine berechnete interne Beziehung. Die 868 bleiben hier eine damalige Zeitungsangabe mit ungeprüftem endgültigem Zahlenstatus.
 
 ### D-04 – Bezugsgruppen auseinanderhalten
 
 **Eingabe:** T4-A1 bis T4-A4.
 
-**Ergebnis:** „868 Gerettete“ bezeichnet die im Artikel genannte Gesamtzahl. „328 Überlebende“ bezeichnet die erfasste Liste. „540 weitere“ bezeichnet die geschätzte Restmenge. Diese drei Angaben sind miteinander verbunden, aber nicht austauschbar.
+**Ergebnis:** „868 Gerettete“ bezeichnet die im Artikel genannte Gesamtzahl. „328 Überlebende“ bezeichnet die erfasste Liste. „540 weitere“ bezeichnet die vom Artikel als bekannte Überlebende bezeichnete Restgruppe, die in dieser Passage nicht einzeln aufgelistet wird. Diese drei Angaben sind miteinander verbunden, aber nicht austauschbar.
 
 **Domino-Regel:** Jede Zahl braucht eine explizite Bezugsgruppe und einen Mengenstatus (Gesamtangabe, gelistete Teilmenge, geschätzte Restmenge).
 
@@ -77,7 +78,7 @@ Die beiden Quellen sind keine nachgewiesen unabhängigen Informationsketten. T2 
 | Wird sie von der späteren Lagebehauptung zeitlich getrennt? | Ja |
 | Werden 868, 328 und 540 unterschieden? | Ja |
 | Wird die Rechenbeziehung 328 + 540 = 868 erkannt? | Ja |
-| Bleibt 540 als Schätzung markiert? | Ja |
+| Wird die Quellenformulierung „known survivors“ für die 540 erhalten und von der Zusammensetzungsschätzung getrennt? | Ja, nach Korrektur |
 | Werden Zahlen und Bezugsgruppen getrennt? | Ja |
 | Wird Quellenunabhängigkeit nicht unterstellt? | Ja |
 | Bleiben fehlende Informationen sichtbar? | Ja |
@@ -95,5 +96,6 @@ Das ist ein positives Funktionsbeispiel für die hier formulierten Domino-Regeln
 - Die Auswertung wurde manuell in derselben Modell- und Arbeitsumgebung vorgenommen. Sie war nicht verblindet und nicht unabhängig wiederholt.
 - Die beiden Artikel erlauben keine Rekonstruktion der tatsächlichen Informationswege.
 - Die 868 bleiben im Rahmen dieses Vorversuchs eine berichtete Zahl, deren endgültige historische Richtigkeit hier nicht unabhängig geprüft wurde.
+- Die 540 werden von T4 als „known survivors“ bezeichnet; ihre Zusammensetzung wird geschätzt. Die Quellenbehauptung selbst wurde hier nicht unabhängig verifiziert.
 
 **Nächster Schritt:** T1, T3 und T5 als Volltexte sichern, OCR gegen die Seitenbilder prüfen und anschließend denselben Domino-Prüfkatalog erneut auf den vollständigen Fünf-Quellen-Korpus anwenden. Erst danach lässt sich untersuchen, ob zusätzliche Quellen frühere Unsicherheiten auflösen oder neue Widersprüche sichtbar machen.
