@@ -148,6 +148,10 @@ Der erste Quellenzugang ist dokumentiert in [Quellenregister und Quellenkritik](
 - Manuell simulierte Modi sind keine unabhängigen technischen Agenten.
 - Ein kleiner Korpus erlaubt keine allgemeine Aussage über alle KI-Aufgaben.
 
+## Präregistrierung des ersten Piloten
+
+Die zwölf eingefrorenen Fragen, das 12-Punkte-Referenzraster, die einheitliche Ausgabeform, Fehlerklassen und Aufwandserfassung stehen in [Pilot-Präregistrierung und Referenzraster](pilot-praeregistrierung-und-referenzraster.md). Wichtig: Die aktuellen Gesprächsinhalte kontaminieren unabhängige Vergleichsläufe. A/B/C muss deshalb in getrennten frischen Sitzungen oder einem reproduzierbaren Harness ausgeführt werden. Bis dahin gibt es keine kontrollierten Vergleichsergebnisse.
+
 ## Nächster Schritt
 
 Zuerst ein belastbares Quellenregister mit erreichbaren Primärquellen und klarer Dokumentidentität erstellen. Danach einen kleinen, eingefrorenen Testkorpus und konkrete Prüffragen festlegen. Erst dann beginnt der eigentliche Vergleich.
