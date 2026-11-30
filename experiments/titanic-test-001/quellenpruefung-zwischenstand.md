@@ -45,11 +45,12 @@ Der OCR-Text enthält unter anderem:
 - Die *Carpathia* befinde sich mit 868 Geretteten auf dem Weg nach New York.
 - Die Zeitung erklärt, die Funkverbindung zur *Carpathia* sei zeitweise nicht mehr erreichbar gewesen.
 - Ein Teil der Überlebenden sei bereits namentlich erfasst; im Text werden 328 Personen in einer aufgeschlüsselten Liste genannt: 79 Männer, 233 Frauen und 16 Kinder.
-- Für weitere 540 Überlebende werden Schätzungen und Annahmen angestellt.
+- Der Artikel bezeichnet die verbleibenden 540 ausdrücklich als „remaining 540 known survivors“; sie werden in dieser Passage nicht einzeln aufgelistet.
+- Geschätzt wird ihre wahrscheinliche Zusammensetzung: Der Artikel vermutet, dass höchstens 10 Prozent der 540 zum Bemannen der Boote benötigt worden seien, und leitet daraus ungefähr 440 sowie weitere demografische Annahmen ab.
 - Der Artikel räumt ein, dass definitive Nachrichten fehlen und dass Funkmeldungen nicht zuverlässig eintreffen.
 - Die Zeitung berichtet von widersprüchlichen Hoffnungen, ob weitere Schiffe Überlebende aufgenommen haben könnten.
 
-**Vorläufige Einordnung:** Dieser Bericht ist besonders wertvoll für den Test, weil er bestätigte Teilinformationen, Schätzungen, Schlussfolgerungen und ausdrücklich offene Funklage innerhalb desselben Artikels enthält. Diese Aussagearten müssen im Speicher getrennt bleiben.
+**Vorläufige Einordnung:** Dieser Bericht ist besonders wertvoll für den Test, weil er Quellenbehauptungen über Gesamt- und Teilzahlen, eine konkrete aufgeschlüsselte Liste, eine als „known survivors“ bezeichnete Restgruppe, Schätzungen zu deren Zusammensetzung, Schlussfolgerungen und eine ausdrücklich offene Funklage innerhalb desselben Artikels enthält. Diese Aussagearten müssen im Speicher getrennt bleiben. Siehe [Korrekturvermerk T4](t4-korrektur-status-540.md).
 
 **Original-PDF / OCR:** https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_calipatria_ver03/data/sn85066387/00280768327/1912041701/0028.pdf
 
@@ -65,7 +66,7 @@ Die LOC-Auswahlseite bestätigt die bibliografischen Angaben und Schlagzeilen:
 - T3: *New-York Tribune*, 16.04.1912, S. 1, “1,340 Perish as Titanic Sinks; Only 886, Mostly Women and Children, Rescued”.
 - T5: *The San Francisco Call*, 18.04.1912, S. 1, “All Titanic Survivors on Carpathia”.
 
-Die vollständigen Artikeltexte konnten in diesem Abrufdurchgang nicht zuverlässig ausgelesen werden. Deshalb werden hier keine Detailaussagen aus diesen Artikeln ergänzt oder rekonstruiert.
+Die vollständigen Artikeltexte konnten in diesem Abrufdurchgang nicht zuverlässig ausgelesen werden. Für T5 ist der LOC-Titel- und Datumsnachweis vorhanden; der direkte LOC-Seitenabruf lieferte in diesem Durchgang jedoch HTTP 403. Deshalb werden keine Detailaussagen aus T1, T3 oder T5 ergänzt oder rekonstruiert.
 
 **Archivführer mit den fünf Einträgen:** https://guides.loc.gov/chronicling-america-sinking-titanic/selected-articles
 
