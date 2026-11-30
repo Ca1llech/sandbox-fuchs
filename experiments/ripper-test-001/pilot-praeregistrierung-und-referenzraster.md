@@ -4,6 +4,8 @@
 **Status:** Präregistrierung für den ersten kontrollierten Pilot; noch keine A/B/C-Ergebnisse  
 **Zweck:** Fragen, Referenzpunkte, Auswertungsregeln und Gleichheit der Bedingungen vor den Vergleichsläufen festhalten.
 
+> **Versionshinweis:** Dies ist die ursprüngliche Präregistrierung 1.0 mit 12 Referenzpunkten. Vor Beginn der A/B/C-Läufe wurde sie aufgrund eines entdeckten Unterschieds zwischen Manuskriptabbildung und Transkription ergänzt. Für den Pilot gilt Version 1.1: [Präregistrierungsänderung 1.1](pilot-praeregistrierung-aenderung-1-1.md). Version 1.0 bleibt aus Gründen der Änderungshistorie unverändert im Inhalt erhalten.
+
 ## 1. Pilotumfang
 
 Der Pilot verwendet ausschließlich die zwei bereits dokumentierten Quellen:
