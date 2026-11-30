@@ -38,7 +38,7 @@ Lässt vorläufige Einordnungen offen und prüft sie erneut, wenn neue Informati
 
 Alle vier Modi erhalten dieselbe Mini-Datenbasis:
 - T2, *The Washington Times*, 15.04.1912: frühe Meldung, Titanic sei noch schwimmfähig und werde nach Halifax geschleppt; Passagiere seien bereits auf andere Schiffe gebracht worden.
-- T4, *The San Francisco Call*, 17.04.1912: Meldung über 868 Gerettete an Bord der *Carpathia*; eine Liste mit 328 Personen (79 Männer, 233 Frauen, 16 Kinder); weitere 540 Personen geschätzt bzw. angenommen; fehlende definitive Nachrichten und zeitweise unterbrochener Funkkontakt.
+- T4, *The San Francisco Call*, 17.04.1912: Meldung über 868 Gerettete an Bord der *Carpathia*; eine Liste mit 328 Personen (79 Männer, 233 Frauen, 16 Kinder); verbleibende 540, die der Artikel als „known survivors“ bezeichnet; geschätzt wird ihre wahrscheinliche Zusammensetzung; fehlende definitive Nachrichten und zeitweise unterbrochener Funkkontakt.
 
 Die Datenbasis ist ein begrenzter OCR-Arbeitsbestand, keine vollständige Transkription. Die Einzelheiten und Grenzen stehen in [der gemeinsamen Datenbasis](vorversuch-datenbasis-t2-t4.md).
 
@@ -74,7 +74,8 @@ Beispiel:
 - T2: „Titanic werde nach Halifax geschleppt“ – damalige Meldung, später widerlegt.
 - T4: „868 Gerettete“ – berichtete Gesamtangabe, endgültiger Zahlenstatus hier nicht geprüft.
 - T4: „328 gelistete Personen“ – konkret aufgeschlüsselte Teilmenge laut Artikel.
-- T4: „540 weitere“ – geschätzt/angenommen, nicht als bestätigte Liste behandeln.
+- T4: „540 verbleibende“ – vom Artikel als „known survivors“ bezeichnet, in dieser Passage nicht einzeln aufgelistet.
+- T4: Zusammensetzung der 540 – vom Artikel geschätzt; diese Schätzung darf nicht auf die Existenz der Gruppe übertragen werden.
 
 **Ergebnisbeitrag:** Einzelangaben können gezielt gefunden und mit ihrem Status weitergegeben werden, ohne den Zusammenhang als einzige Darstellungsform zu benötigen.
 
@@ -94,7 +95,7 @@ Für die gemeinsame Frage wählt der adaptive Filter unterschiedliche Ausschnitt
 - Mit Eingang von T4 wird geprüft, ob die frühere Lagebeschreibung weiter haltbar ist.
 - Die zentrale Schlepp- und Schwimmfähigkeitsbehauptung aus T2 wird als später widerlegt markiert.
 - Die Zahlen aus T4 werden nicht endgültig bestätigt, nur weil sie später datiert sind.
-- Die 540 bleiben geschätzt; die 868 bleiben in diesem Versuch eine berichtete Gesamtangabe.
+- Die 540 bleiben als Quellenbehauptung „known survivors“ erhalten; geschätzt wird ihre wahrscheinliche Zusammensetzung. Die 868 bleiben in diesem Versuch eine berichtete Gesamtangabe.
 - Offene Fragen werden nicht automatisch geschlossen. Sie bleiben für spätere Quellen T1, T3 und T5 prüfbar.
 
 **Ergebnisbeitrag:** Der Wissensstand kann sich ändern, ohne dass historische Aussagen oder frühere Unsicherheiten gelöscht werden.
