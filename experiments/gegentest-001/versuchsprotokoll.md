@@ -1,6 +1,6 @@
 # GEGENTEST-001 – Versuchsprotokoll und Fairnessprüfung
 
-**Status:** Korpus geprüft und methodisch präzisiert; noch kein Arm ausgeführt  
+**Status:** Korpus geprüft; manueller Struktur-/Informationserhalt-Pilot am 01.12.2026 dokumentiert; unabhängige Arme noch offen  
 **Arbeitszweig:** `fuchs-arbeitsplatz`  
 **Zweck:** Kontrollierter Test für Quellenbindung, Widerspruchserhalt, Zeitbezug, Abhängigkeit von Quellen und ergänzende Zusammenarbeit unterschiedlicher Verarbeitungsmodi.
 
@@ -125,9 +125,9 @@ Vor dem ersten Lauf werden protokolliert:
 ## 7. Status
 
 **Korpus-Fairnessprüfung:** durchgeführt, mit Präzisierungen zu F1, F2, F3 und F5.  
-**Speicher-/Domino-Läufe A–C:** noch nicht durchgeführt.  
+**Manueller Pilot:** Struktur-/Informationserhalt B/C durchgeführt; siehe [Pilotlauf](pilotlauf-2026-12-01.md). **Unabhängige Speicher-/Domino-Läufe A–C:** noch nicht durchgeführt.  
 **Modusprofile M1–M4 und Kopplung:** noch nicht durchgeführt.  
-**Ergebnis:** Es liegt noch kein empirischer Leistungs- oder Effizienznachweis vor.
+**Ergebnis:** Der manuelle Pilot zeigt Informationserhalt in B und C; kein nachgewiesener Zuverlässigkeits- oder Effizienzgewinn. Unabhängige empirische Leistungs- oder Effizienznachweise liegen noch nicht vor.
 
 ## 8. Gültige Ergebnisse
 
