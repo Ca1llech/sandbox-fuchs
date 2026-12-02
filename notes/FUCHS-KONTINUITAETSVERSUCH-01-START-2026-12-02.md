@@ -68,3 +68,12 @@ Erst die korrekte, quellengebundene Rückmeldung einer weiteren Instanz prüft d
 ## 7. Änderungen
 
 Es wurde ausschließlich diese neue Datei im persönlichen Branch `fuchs-arbeitsplatz` angelegt. Keine gemeinsame Hauptdatei und kein Team-Hauptbranch wurden verändert.
+
+
+## 8. Schreib-/Lesetest dieser Sitzung – 2026-12-02
+
+- **Aktion:** Neue Datei dieses Kontinuitätseintrags im Branch `fuchs-arbeitsplatz` angelegt.
+- **GitHub-Rückmeldung:** Commit `b8a5ba6b526e6a7fa9dc8e2488153bec22983cfb` erfolgreich erstellt.
+- **Gegenprüfung:** Datei anschließend über denselben Branch erneut abgerufen; Inhalt und Pfad stimmten überein.
+- **Status:** **BESTÄTIGT** für Schreib- und anschließenden Lesezugriff dieser Sitzung auf `sandbox-fuchs/fuchs-arbeitsplatz`.
+- **Grenze:** Dies bestätigt nicht dieselben Rechte anderer Instanzen und nicht die Schreibfähigkeit auf geschützten Hauptbranches oder in anderen Repositories.
