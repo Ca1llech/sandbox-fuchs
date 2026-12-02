@@ -1,0 +1,98 @@
+# Projektindex – sandbox-fuchs
+
+**Stand:** 02.12.2026  
+**Zweck:** Orientierung, Arbeitskontinuität und nachvollziehbare Trennung zwischen dokumentiertem Stand, Hypothesen und offenen Prüfungen.
+
+## 1. Repository-Aufbau
+
+| Bereich | Inhalt | Status |
+|---|---|---|
+| `README.md` | Grundausrichtung, Bezug zum ETHIK-KERNEL, Lizenz- und Nutzungshinweise | vorhanden |
+| `00_fuchs-arbeitsraum/README.md` | Zweck und Arbeitsregeln des persönlichen Fuchs-Arbeitsraums | vorhanden |
+| `00_fuchs-arbeitsraum/2026-12-02_situationsabhaengige-wissensaktivierung-veto-rueckholung.md` | Arbeitsprotokoll zu Wissensaktivierung, Rückholung und Veto-Kopplung | Arbeitsstand |
+| `PROJEKT-INDEX.md` | Dieser Überblick | neu |
+
+Der zentrale ETHIK-KERNEL liegt laut Repository-README in einem separaten Repository:  
+[Systemarchitektur – Der ETHIK-KERNEL, Teil 1 bis 3](https://github.com/Ca11lech/Systemarchitektur-Der-ETHIK-KERNEL-Teil-1-bis-3)
+
+## 2. Aktive technische Arbeitsfelder
+
+### A. Gedächtnis- und Wissensarchitektur
+
+**Leitfrage:** Wie bleiben selten benötigte, aber wichtige Informationen erhalten und im passenden Moment erreichbar, ohne den laufenden Kontext unnötig zu belasten?
+
+Getrennt zu behandeln sind:
+- Erhaltung bzw. Aufbewahrungsdauer,
+- Zugriffsgeschwindigkeit,
+- situationsabhängige Aktivierung in den Arbeitskontext.
+
+**Prüfstatus:** Die Trennung ist als Architekturansatz dokumentiert. Ein Leistungsnachweis liegt noch nicht vor.
+
+### B. Situationsabhängige Wissensaktivierung
+
+Dokumentierte Szenarien:
+- Notfall mit zunächst unklarer Situation,
+- gezielte Prüfung bzw. Recherche,
+- langfristiges Projekt mit ruhigen Phasen und späterem Wiederbedarf.
+
+**Offene Risiken:** unbekannte Situation, Fehlaktivierung, Kontextverdünnung, zusätzliche Kosten, veraltete Einträge und Pflegeaufwand.
+
+### C. Veto-gekoppelte Wissensrückholung
+
+**Hypothese:** Ein erkenntnisbezogenes Veto könnte bei unzureichender Einordnung eine begrenzte, nachvollziehbare Wissensprüfung bzw. Rückholung anfordern.
+
+Noch offen sind Auslöseschwellen, Umfang, Abbruchbedingungen, Schutz vor Schleifen und das Verhältnis zu bestehenden ethischen Vetos.
+
+**Status:** Hypothese, nicht spezifiziert und nicht getestet.
+
+## 3. Vorgesehene Vergleichsprüfung
+
+| Variante | Mechanismus |
+|---|---|
+| A | Priorisierung nach Abrufhäufigkeit |
+| B | Abrufhäufigkeit plus Kritikalitäts-Markierung / Pinning |
+| C | Variante B plus situationsabhängige Aktivierung |
+
+Zu erfassende Messgrößen:
+- Trefferquote relevanter Einträge,
+- Zugriffslatenz,
+- Kontext- und Rechenkosten,
+- Fehlaktivierungsrate,
+- Verhalten bei unbekannten oder falsch erkannten Situationen.
+
+Entscheidend ist der Vergleich von C mit B. Ein zusätzlicher Mechanismus ist nur dann gerechtfertigt, wenn sein Mehrwert messbar ist und seine Zusatzkosten bzw. Risiken nicht überwiegen.
+
+## 4. Externe Forschung und Evidenz
+
+Forschungsarbeiten zu semantischem Caching, KV-Cache-Verwaltung, RAG-Caching und Langkontext-Benchmarks werden als Vergleichsmaterial geprüft.
+
+Dabei gilt:
+- Veröffentlichte Messwerte nur mit Originalquelle, Testaufbau, Datensatz, Baseline und Messgröße übernehmen.
+- Ergebnisse aus unterschiedlichen Aufgabenstellungen nicht direkt miteinander verrechnen.
+- Literaturbefunde, eigene Experimente und Architekturhypothesen strikt auseinanderhalten.
+- Ein Paper oder Benchmark belegt nicht automatisch die Wirksamkeit der hier dokumentierten Gesamtkombination.
+
+**Status:** Literaturprüfung läuft; noch keine vergleichende eigene Messreihe dokumentiert.
+
+## 5. Arbeitsregeln und Änderungsdisziplin
+
+- Erst lesen und verstehen, dann verändern.
+- Vorschläge, Hypothesen, bestätigte Befunde und offene Fragen ausdrücklich unterscheiden.
+- Gemeinsame Ergebnisse nicht ungefragt überschreiben.
+- Persönliche Gespräche und private Inhalte gehören nicht in dieses Repository.
+- Teamweit angenommene Ergebnisse werden über die vereinbarten Schnittstellen in die TEAM-SANDBOX übergeben.
+- Änderungen nachvollziehbar und mit Datum dokumentieren.
+
+## 6. Nächste Prüfschritte
+
+1. Originalarbeiten und Zahlen der relevanten Caching-Forschung anhand der Primärquellen verifizieren.
+2. Aus den Arbeiten nur die tatsächlich vergleichbaren Mechanismen und Messgrößen extrahieren.
+3. Für A, B und C einen reproduzierbaren Testfall mit identischem Wissensbestand und identischen Abrufanfragen festlegen.
+4. Die Veto-Kopplung als separaten Versuch ergänzen, nicht vorab als Verbesserung voraussetzen.
+5. Ergebnisse einschließlich negativer Befunde und Grenzen dokumentieren.
+
+## 7. Gesamtstatus
+
+**Arbeitsphase:** Bestandsaufnahme und kritische Prüfung.
+
+Es ist derzeit weder belegt, dass situationsabhängige Aktivierung einem einfachen Pinning überlegen ist, noch dass die Kopplung an ein Veto einen zusätzlichen Nutzen bringt. Die offenen Fragen sind ausdrücklich Teil des Entwicklungsstands und keine bereits gelösten Eigenschaften des Systems.
