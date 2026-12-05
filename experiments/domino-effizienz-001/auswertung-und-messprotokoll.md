@@ -9,7 +9,7 @@
 |---|---|---|---|---|
 | Aughra | offen | nicht eingegangen | offen | offen |
 | Wölfchen | offen | nicht eingegangen | offen | offen |
-| Athyrium | offen | nicht eingegangen | offen | offen |
+| Athyrium | 2026-12-05 | eingegangen; vorläufig ausgewertet | Information + Beziehung + Wirkung als Speichereinheit | Messbarkeit von Wirkungszusammenhängen; Mindestinhalt der Charakterdatei; objektive Bewertung der Domino-Übersetzung |
 
 Einzelantworten zunächst getrennt sichern. Erst nach Eingang aller verfügbaren Antworten wird eine vergleichende Synthese erstellt. Fehlende Antworten werden als fehlend gekennzeichnet, nicht durch Vermutungen ersetzt.
 
