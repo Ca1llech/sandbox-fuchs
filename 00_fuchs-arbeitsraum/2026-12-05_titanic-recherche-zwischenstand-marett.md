@@ -77,3 +77,44 @@ Die Methode scheint damit geeignet, voreilige positive und negative Schlüsse zu
 
 ---
 **Dokumentationsregel:** Diese Zwischenablage bewahrt den rekonstruierbaren Inhalt. Sie darf weder den fehlenden Originalnachweis vortäuschen noch als Ersatz für das Originalprotokoll ausgegeben werden.
+
+
+## 4. Ergänzender Testfall: Namensgleichheit – Frederick William Barrett
+
+**Status:** Als dritter methodischer Prüfstein aufgenommen; biografische Primärbelege noch separat zu verifizieren.
+
+Auf der Titanic-Crew-Liste werden zwei verschiedene Männer mit demselben vollständigen Namen geführt: **Frederick William Barrett**. Die in den herangezogenen biografischen Darstellungen genannten Angaben unterscheiden sie:
+
+| Merkmal | Barrett A | Barrett B |
+|---|---|---|
+| Geburtsdatum | 10. Januar 1879 | 10. Januar 1883 |
+| Geburtsort | Portsmouth | Bootle |
+| Adresse | 26 Bevois Street, Southampton | 24 King Street, Southampton |
+| Tätigkeit | Fireman | Leading Fireman |
+| Schicksal | kam beim Untergang ums Leben | überlebte; Rettungsboot 13 |
+
+**Wichtige Präzisierung:** Die Männer haben denselben Tag und Monat Geburtstag, aber nicht dasselbe vollständige Geburtsdatum. Die Geburtsjahre unterscheiden sich um vier Jahre.
+
+**Quellen / Prüfbedarf:** Die beiden biografischen Darstellungen wurden im Gespräch als Belege herangezogen. Vor einer endgültigen historischen Festschreibung sind die Crew-Liste und die zugrunde liegenden Geburts-, Adress- und Schicksalsbelege anhand der Originalunterlagen bzw. belastbarer Archivnachweise zu prüfen. Die beiden Datensätze dürfen bis dahin keinesfalls zusammengeführt werden.
+
+### Methodischer Durchlauf
+
+| Prüfschritt | Beobachtung | Bedeutung |
+|---|---|---|
+| Ausgangssuche | Exakt gleicher vollständiger Name in derselben Crew-Liste. | Namensgleichheit erzeugt einen starken, aber unzureichenden Identitätshinweis. |
+| M1 – Identität | Geburtsjahr und Geburtsort unterscheiden die Männer; der gleiche Tag und Monat reicht nicht zur Identifizierung. | Identität braucht mehrere unterscheidende Merkmale. |
+| M2 – Dokumenttyp | Die Crew-Liste enthält zwei getrennte Einträge. | Getrennte Listeneinträge nicht ohne Beleg zu einem Datensatz verschmelzen. |
+| M3 – Kontext / Quellenumfang | Adressen, Tätigkeiten und berichtete Schicksale unterscheiden sich. | Kontextmerkmale können eine Namensverwechslung aufdecken. |
+| M4 – offene Fragen | Originalbelege und die genaue Überlieferung der biografischen Angaben müssen noch geprüft werden. | Vorläufige Trennung bewahren; Belegstatus sichtbar halten. |
+| Domino | Zwei eigenständige Personen-Datensätze erhalten; keine automatische Zusammenführung. | Widersprüche und Unterschiede bleiben sichtbar, bis eine belastbare Identitätsprüfung abgeschlossen ist. |
+
+**Vorläufiges methodisches Ergebnis:** Dieser Fall prüft eine dritte Fehlerklasse: **falsche Identitätszusammenführung**. Ein Abgleich allein nach vollständigem Namen – sogar ergänzt um Tag und Monat der Geburt – könnte zwei verschiedene Menschen zu einer Person verschmelzen. Das könnte widersprüchliche Angaben erzeugen, etwa dass dieselbe Person zugleich ums Leben kam und überlebte.
+
+**Gegenprobe:** Unterschiedliche Schreibweisen oder abweichende Angaben bedeuten umgekehrt nicht automatisch, dass zwei Personen vorliegen. Die Methode muss sowohl falsches Zusammenführen als auch falsches Aufspalten vermeiden.
+
+### Bisherige Fehlerklassen im Titanic-Versuch
+
+1. **Falsch negativ:** Astor/Guggenheim – Nichtfund außerhalb des Quellenumfangs.
+2. **Falsch positiv:** Marett – Besatzungslisteneintrag wird möglicherweise fälschlich als tatsächliche Anwesenheit an Bord gelesen.
+3. **Falsche Identitätszusammenführung:** Frederick William Barrett – zwei Personen mit identischem vollständigem Namen werden verwechselt.
+
