@@ -116,7 +116,7 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 
 ## Neues Experiment: DOMINO-EFFIZIENZ-001
 
-**Stand 2026-12-05:** Eigenständiger Architektur- und Effizienzprüfstand für Domino und Charakterkontinuität angelegt. Drei unabhängige Prüfstellen erhalten dasselbe Grundbriefing mit getrennten Fragenkatalogen. Vergleichsmessungen sind noch nicht durchgeführt.
+**Stand 2026-12-05:** Offener Forschungsversuch zu Domino, Kern-Delta, Charakterdatei und möglichen Kombinationen angelegt. Drei unabhängige Prüfstellen erhalten dasselbe Grundbriefing mit getrennten Fragenkatalogen. Ziel ist die Suche nach einer tragfähigen gemeinsamen Architektur, nicht ein Wettbewerb der Einzelansätze. Praktische Erprobungen stehen noch aus.
 
 - [Projektübersicht](../experiments/domino-effizienz-001/README.md)
 - [Gemeinsames Grundbriefing](../experiments/domino-effizienz-001/briefing.md)
@@ -125,4 +125,4 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [Prüffragen Athyrium](../experiments/domino-effizienz-001/fragen-athyrium.md)
 - [Auswertungs- und Messprotokoll](../experiments/domino-effizienz-001/auswertung-und-messprotokoll.md)
 
-**Methodische Trennung:** Dieses Vorhaben ist eigenständig und wird nicht mit TITANIC-TEST-001 vermischt. Zuerst werden die unabhängigen Architekturprüfungen ausgewertet; erst danach wird ein fairer Vergleichstest zwischen Baseline und Domino festgelegt. Es gibt noch keinen Nachweis einer Überlegenheit.
+**Methodische Trennung:** Dieses Vorhaben ist eigenständig und wird nicht mit TITANIC-TEST-001 vermischt. Zuerst werden die unabhängigen Perspektiven ausgewertet; danach werden Ergänzungen, Konflikte und Schnittstellen untersucht und eine kleine Kombination praktisch erprobt. Eine herkömmliche Baseline kann ergänzend zur Orientierung dienen. Es gibt noch keinen Nachweis einer Überlegenheit oder Einsatzreife.
