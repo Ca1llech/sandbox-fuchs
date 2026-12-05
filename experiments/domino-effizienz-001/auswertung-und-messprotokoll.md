@@ -131,3 +131,29 @@ Jede Eingangs-ID muss nach jedem Durchlauf in genau einer der drei Kategorien re
 **Vorgeschlagener erster praktischer Schritt:** Bilanzprobe mit eindeutig identifizierten Eingangseinträgen. Sie ist noch nicht durchgeführt.
 
 **Offen:** Muss die Wiedervorlage bei jedem Durchlauf erfolgen oder genügt sie bei relevantem Kontextwechsel?
+
+
+## I. Eingang 02 – Athyrium: Identität, Beziehungen und Wirkungen
+
+**Eingang:** 2026-12-05  
+**Einzelbericht:** [Eingang 02 – Athyrium](eingang-02-athyrium.md)
+
+### Kernaussage
+
+Athyrium schlägt vor, die architektonische Speichereinheit nicht nur als Information, sondern als **Information + Beziehung + Wirkung** zu betrachten. Informationen können aus dem aktiven Kontext verschwinden, während ihre Wirkungen auf Entscheidungen, Beziehungen, Prioritäten oder Identitätsmerkmale fortbestehen.
+
+### Vorgeschlagene Kombinationen
+
+- Charakterdatei + Stammdatei + Delta-System: stabile Identität bei nachvollziehbarer Entwicklung.
+- Stammdatei + Domino: Verdichtung bei Erhalt von Wirkungszusammenhängen.
+- Filter + Domino: nicht nur Speichern oder Löschen, sondern auch Verdichten und Transformieren.
+
+### Auswertung
+
+Die Leitidee ergänzt die bisherige Sicherheitsbetrachtung um eine explizite Beziehung zwischen Information und ihren Folgewirkungen. Besonders relevant ist die Frage, welche Beziehungen beim Verdichten zwingend erhalten bleiben müssen.
+
+Das vorgeschlagene Erfolgskriterium „vergleichbare Schlussfolgerungen“ reicht allein nicht aus: Gleiche Ergebnisse können zufällig entstehen, obwohl Informationen oder Begründungswege verloren gingen. Der Pilot sollte deshalb zusätzlich Belegtreue, Beziehungstreue, Status-/Unsicherheitstreue, Entscheidungsrekonstruktion und das Erkennen nicht rekonstruierbarer Informationen prüfen.
+
+Zehn Veränderungen sind ein sinnvoller explorativer Anfang, aber kein statistischer Zuverlässigkeitsnachweis. Die Ausgangsdaten und erwarteten Beziehungen müssen vor der Verdichtung festgehalten werden; der unverdichtete Originalanker bleibt für die spätere Prüfung verfügbar.
+
+**Status:** Vorläufige Analyse; keine praktische Validierung. Die Vorschläge werden in der späteren Kombinationssuche mit den übrigen Einzelanalysen abgeglichen.
