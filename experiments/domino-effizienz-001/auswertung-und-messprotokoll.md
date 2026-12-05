@@ -77,3 +77,31 @@ Zuerst werden mögliche Schnittstellen, gegenseitige Abhängigkeiten und Konflik
 ## F. Vorläufige Entscheidung
 
 **Noch keine Entscheidung über die beste Kombination oder Einsatzreife.** Zuerst unabhängige Perspektiven einholen, danach Ergänzungen, Konflikte und Schnittstellen untersuchen. Anschließend eine kleine Kombination praktisch erproben. Vergleichswerte zur Baseline können ergänzen, ersetzen aber nicht die Kombinationsforschung.
+
+
+## G. Eingegangene Rückmeldung – Eingang 01
+
+**Datum:** 2026-12-05  
+**Zuordnung:** Urheber/System noch zu klären  
+**Dokument:** [Eingang 01 – Logik, Sicherheit und Fehleranalyse](eingang-01-logik-sicherheit.md)
+
+### Kernaussage
+Größte Einzelgefahr ist „Waschen“: Eine verdichtete Fassung wird als Original behandelt und spätere Prüfungen bestätigen nur noch diese Fassung. Vorgeschlagener Grundsatz: Domino ist eine regenerierbare, abgeleitete Sicht (Cache), nicht die Wahrheitsquelle. Maßgeblich bleibt ein unverdichteter, nur anfügbarer Anker.
+
+### Wichtigste vorgeschlagene Schutzmaßnahmen
+- Quell-ID, Hash des Originals und Kennzeichnung der Übersetzungsart.
+- Abhängigkeits- und Wirkungsbeziehungen („hängt ab von“ / „wirkt auf“).
+- Prämissen-Verweise; bei Widerruf abhängiger Prämissen Folgewirkungen auf „prüfen“ setzen.
+- Statusschutz: Verdichtung darf Beleg-/Annahme-/Hypothesenstatus nicht anheben.
+- Versions-ID, Gültigkeitszeitraum, Ersetzungsverweise, Widerspruchs- und Referenzprüfungen.
+- Diversifizierte Filter, wobei mindestens eine Prüfung auf den Originalanker zurückgreift.
+- Keine stille Löschung; stattdessen begründetes Papierkorb-Delta.
+- „Nicht rekonstruierbar“ als zulässiges Ergebnis.
+
+### Vorgeschlagene erste Belastungsproben
+Waschprobe, Kettenprobe, Widerrufsprobe, Toter-Anker-Probe, Korrelationsprobe, Injektionsprobe und Schleifenprobe.
+
+### Offener Prüfpunkt
+Wie stark Filter 2 diversifiziert werden muss, damit Fehlerkorrelation tatsächlich sinkt, ist empirisch zu untersuchen.
+
+**Wichtig:** Die eingegangenen Markierungen [B], [H] und [O] sind im Einzelbericht unverändert dokumentiert. Ihre Legende ist noch zu klären. Die Vorschläge sind noch nicht praktisch validiert.
