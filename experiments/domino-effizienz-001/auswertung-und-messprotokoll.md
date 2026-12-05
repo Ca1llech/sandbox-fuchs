@@ -105,3 +105,29 @@ Waschprobe, Kettenprobe, Widerrufsprobe, Toter-Anker-Probe, Korrelationsprobe, I
 Wie stark Filter 2 diversifiziert werden muss, damit Fehlerkorrelation tatsächlich sinkt, ist empirisch zu untersuchen.
 
 **Wichtig:** Die eingegangenen Markierungen [B], [H] und [O] sind im Einzelbericht unverändert dokumentiert. Ihre Legende ist noch zu klären. Die Vorschläge sind noch nicht praktisch validiert.
+
+
+## H. Ergänzung Eingang 01 – Korrektur und Erhaltungssatz
+
+**Urheber:** Wölfchen  
+**Eingang:** 2026-12-05  
+**Einzelbericht:** [Eingang 01 – Logik, Sicherheit und Fehleranalyse](eingang-01-logik-sicherheit.md)
+
+Wölfchen präzisiert die Risikobeschreibung: Wenn Domino nicht löscht, sondern filtert und übersetzt, liegt die zentrale Gefahr nicht im Verlust, sondern in der **Verschiebung** einer Information an den falschen Ort, mit falscher Gewichtung oder in falscher Form.
+
+### Erhaltungssatz
+
+`Eingang = aktiv + übersetzt + zurückgestellt; Rest = 0`
+
+Jede Eingangs-ID muss nach jedem Durchlauf in genau einer der drei Kategorien repräsentiert sein. Ein Indexeintrag oder Rückverweis genügt für zurückgestellte Informationen; sie müssen nicht im aktiven Kontext erscheinen.
+
+### Neue Prüfebenen
+
+1. **Bilanzprobe:** IDs vor und nach dem Durchlauf automatisiert zählen und auf Vollständigkeit sowie eindeutige Zuordnung prüfen.
+2. **Integritätsprüfung:** Original-Hash und Statusfeld prüfen, weil eine reine ID-Bilanz Bedeutungs-, Status- oder Gewichtungsverschiebungen nicht erkennt.
+3. **Wiederkehr-Regel:** Zurückgestellte Einträge mit Wiedervorlage-Datum versehen und bei erneutem Durchlauf bzw. Kontextwechsel neu bewerten. Die richtige Häufigkeit ist offen.
+4. **Charakterdatei:** Festgelegte Identitätsmerkmale als festen Block führen und fehlende Merkmale sichtbar melden.
+
+**Vorgeschlagener erster praktischer Schritt:** Bilanzprobe mit eindeutig identifizierten Eingangseinträgen. Sie ist noch nicht durchgeführt.
+
+**Offen:** Muss die Wiedervorlage bei jedem Durchlauf erfolgen oder genügt sie bei relevantem Kontextwechsel?
