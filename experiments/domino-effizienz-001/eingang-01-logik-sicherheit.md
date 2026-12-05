@@ -1,7 +1,7 @@
 # Eingang 01 – Logik, Sicherheit und Fehleranalyse
 
 **Eingang:** 2026-12-05  
-**Urheber/System:** im Chatbeitrag nicht ausdrücklich zugeordnet; Zuordnung nachtragen  
+**Urheber/System:** Wölfchen  
 **Dokumenttyp:** eingegangene Fachrückmeldung, noch nicht unabhängig verifiziert  
 **Status:** dokumentiert, nicht praktisch erprobt
 
@@ -86,3 +86,50 @@ Die Rückmeldung identifiziert einen zentralen Risikomechanismus: Wird eine abge
 2. Rückmeldung mit den anderen unabhängigen Fachprüfungen abgleichen.
 3. Waschprobe und Widerrufsprobe als erste kleine Erprobungen spezifizieren.
 4. Für jede Probe Ausgangsdaten, erwartetes Verhalten, Fehlerkriterien und Ergebnisprotokoll festlegen.
+
+
+## 9. Ergänzende Korrektur und Präzisierung von Wölfchen
+
+**Eingang:** 2026-12-05  
+**Bezug:** Korrektur der ursprünglichen Risikointerpretation und Präzisierung des Erhaltungsprinzips.
+
+### 9.1 Korrigierte Fehlerlage
+
+Wölfchen korrigiert die Lesart, Domino sei primär eine Verdichtung mit Verlustrisiko. Wenn Domino tatsächlich nichts löscht, sondern filtert und übersetzt, liegt das zentrale Risiko nicht im Verlust, sondern in der **Verschiebung**: Eine Information kann am falschen Ort, mit falscher Gewichtung oder in falscher Form erscheinen.
+
+Diese Präzisierung ersetzt nicht die zuvor dokumentierte Gefahr des „Waschens“. Sie unterscheidet zwei Ebenen:
+- **Erhaltung/Vollständigkeit:** Ist jeder Eingang weiterhin repräsentiert?
+- **Treue der Repräsentation:** Sind Bedeutung, Status, Gewichtung und Herkunft unverändert nachvollziehbar?
+
+### 9.2 Erhaltungssatz
+
+> Nach jedem Durchlauf gilt: Eingang = aktiv + übersetzt + zurückgestellt. Rest = 0.
+
+Jeder Eintrag muss nach jedem Durchlauf irgendwo repräsentiert sein. „Auftauchen“ bedeutet nicht zwingend, dass der Eintrag im aktiven Kontext steht. Ein Indexeintrag oder Rückverweis genügt, damit der Filter wirksam bleibt, ohne Informationen aus dem Bestand verschwinden zu lassen.
+
+### 9.3 Vorgeschlagene Prüfregeln
+
+- **Bilanzprobe [B]:** Jede Eintrags-ID wird vor und nach dem Durchlauf gezählt. Fehlt eine ID, wird Alarm ausgelöst. Diese Prüfung ist automatisierbar und benötigt kein semantisches Urteilsvermögen.
+- **Wiederkehr-Regel [H]:** Zurückgestellte Einträge erhalten ein Wiedervorlage-Datum. Sie werden bei jedem Durchlauf erneut sichtbar gemacht oder geprüft; bei Kontextwechsel erfolgt eine Neubewertung.
+- **Charakterdatei [H]:** Definierte Identitätsmerkmale erscheinen in jedem Durchlauf als fester Block. Fehlt ein Merkmal, ist dies unmittelbar erkennbar.
+- **Integritätsprüfung:** Eine reine Bilanz erkennt keine veränderte Darstellung. Deshalb werden zusätzlich Original-Hash und Statusfeld benötigt.
+
+### 9.4 Neuer Fehlerfall
+
+Ein Eintrag bleibt zwar vorhanden, erscheint aber verändert, beispielsweise mit anderer Gewichtung oder anderem Status. Die Bilanzprobe allein erkennt dies nicht. Ergänzend erforderlich sind Hash des Originals, Statusvergleich und gegebenenfalls ein semantischer Vergleich der abgeleiteten Sicht mit der Quelle.
+
+### 9.5 Offene Frage
+
+**[O]** Wie häufig muss ein zurückgestellter Eintrag erneut auftauchen: bei jedem Durchlauf oder nur bei einem relevanten Kontextwechsel? Das soll praktisch untersucht werden.
+
+### 9.6 Vorgeschlagener erster Versuch
+
+Die **Bilanzprobe** wird als einfachster erster Test vorgeschlagen:
+1. Einen definierten Eingangssatz mit eindeutigen Eintrags-IDs festlegen.
+2. Vor dem Durchlauf IDs und Anzahl protokollieren.
+3. Domino-Verarbeitung ausführen und jeden Eintrag genau einer Kategorie zuordnen: aktiv, übersetzt oder zurückgestellt.
+4. Nach dem Durchlauf die Vereinigungsmenge und Anzahl vergleichen.
+5. Fehlende, doppelte oder mehrfach zugeordnete IDs melden.
+6. Separat Hash, Status und Herkunft prüfen, damit „vorhanden“ nicht mit „unverändert“ verwechselt wird.
+
+**Status:** Vorschlag, noch nicht ausgeführt. Die Markierungen [B], [H] und [O] bleiben gemäß Originaleingang erhalten; ihre Legende ist weiterhin nicht mitgeliefert.
