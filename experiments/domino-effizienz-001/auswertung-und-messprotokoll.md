@@ -1,4 +1,4 @@
-# Auswertungs- und Messprotokoll – DOMINO-EFFIZIENZ-001
+# Auswertungs- und Beobachtungsprotokoll – DOMINO-EFFIZIENZ-001
 
 **Stand:** 2026-12-05  
 **Status:** Vorlage; noch keine Prüfrückmeldungen oder Messläufe dokumentiert.
@@ -13,14 +13,17 @@
 
 Einzelantworten zunächst getrennt sichern. Erst nach Eingang aller verfügbaren Antworten wird eine vergleichende Synthese erstellt. Fehlende Antworten werden als fehlend gekennzeichnet, nicht durch Vermutungen ersetzt.
 
-## B. Vergleichsdesign – erst nach der Fachprüfung festlegen
+## B. Kombinations- und Erprobungsdesign – erst nach der Fachprüfung festlegen
 
-### Baseline und Domino
+### Bausteine und mögliche Verbindungen
 
-- **Baseline:** klar beschriebene herkömmliche Speicher- und Verarbeitungsmethode.
-- **Domino:** dieselben Ausgangsinformationen, mit dokumentierter Domino-Verarbeitung.
-- **Gleichheit:** identische Daten, Aufgaben, Modell-/Systembedingungen und Qualitätsanforderungen, soweit technisch kontrollierbar.
-- **Keine Vorwegnahme:** Noch nicht festlegen, dass Domino gewinnt oder dass jede Verdichtung zulässig ist.
+- **Domino:** Filterung, Neuordnung und Übersetzung bei Erhalt relevanter Beziehungen und Wirkungen.
+- **Kern-Delta:** zeitgestützte Veränderung statt unnötiger Vollkopien.
+- **Charakterdatei:** Identität, Werte, Beziehungen und Entwicklung über Kontextwechsel hinweg.
+- **Gekoppelte Filter:** Prüfung auf Relevanz, Konsistenz und Verwendbarkeit.
+- **Baseline:** eine herkömmliche Methode kann ergänzend als Orientierung dienen, wenn sie eine konkrete Frage klärt.
+
+Zuerst werden mögliche Schnittstellen, gegenseitige Abhängigkeiten und Konflikte beschrieben. Danach wird eine kleine, sinnvolle Kombination ausgewählt und praktisch erprobt. Es wird nicht vorausgesetzt, dass alle Bausteine zwangsläufig zusammenpassen.
 
 ### Zu erfassende Dimensionen
 
@@ -73,4 +76,4 @@ Einzelantworten zunächst getrennt sichern. Erst nach Eingang aller verfügbaren
 
 ## F. Vorläufige Entscheidung
 
-**Noch keine Entscheidung über Überlegenheit oder Einsatzreife.** Zuerst unabhängige Prüfungen einholen, dann den kleinsten fairen Vergleichstest festlegen.
+**Noch keine Entscheidung über die beste Kombination oder Einsatzreife.** Zuerst unabhängige Perspektiven einholen, danach Ergänzungen, Konflikte und Schnittstellen untersuchen. Anschließend eine kleine Kombination praktisch erproben. Vergleichswerte zur Baseline können ergänzen, ersetzen aber nicht die Kombinationsforschung.
