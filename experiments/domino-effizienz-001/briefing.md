@@ -69,9 +69,11 @@ Die folgenden Größen sind Vorschläge, keine validierten Formeln:
 
 Eine Verbesserung ist nur dann sinnvoll, wenn Speichereinsparung nicht durch unverhältnismäßig hohen Rekonstruktions- oder Prüfaufwand erkauft wird.
 
-## 5. Zentrale Prüfaufgabe
+## 5. Zentrale Forschungsfrage
 
-Ist Domino gegenüber einer herkömmlichen Speicher- und Verarbeitungsmethode tatsächlich überlegen?
+Wie lassen sich Domino, Kern-Delta, Charakterdatei und gekoppelte Filter so kombinieren, dass ihre Stärken einander ergänzen und ihre Schwächen möglichst nicht verstärken?
+
+Zu untersuchen ist außerdem, ob und in welchen Teilbereichen eine herkömmliche Speicher- und Verarbeitungsmethode als Vergleich oder Orientierung hilfreich ist. Eine solche Baseline ist kein Gegner und nicht das eigentliche Forschungsziel.
 
 Zu prüfen sind:
 
@@ -90,4 +92,4 @@ Nicht nur einzelne Arbeitsschritte messen, sondern den gesamten Prozess vergleic
 
 Bitte unabhängig prüfen und ausdrücklich widersprechen, wo etwas unklar, unbelegt, widersprüchlich oder technisch nicht tragfähig ist. Gesucht werden keine Bestätigungen, sondern belastbare Kritik, alternative Erklärungen und konkrete Testvorschläge.
 
-Die Überlegenheit von Domino ist eine offene Hypothese und muss durch faire Vergleichstests belegt werden.
+Ob Domino allein oder in Kombination einen Vorteil bringt, ist offen. Entscheidend ist, welche Architektur sich im Zusammenspiel bewährt. Aussagen über Vorteile müssen durch nachvollziehbare Erprobungen gestützt werden.
