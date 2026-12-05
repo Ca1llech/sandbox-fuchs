@@ -102,7 +102,7 @@ Es ist derzeit weder belegt, dass situationsabhängige Aktivierung einem einfach
 
 **Status:** Originales Versuchsprotokoll noch nicht lokalisiert; ausdrücklich weiter suchen, nicht als verloren behandeln.
 
-Eine gesicherte Zwischenablage mit rekonstruiertem Versuchsstand und dem ergänzenden Testfall George Marett liegt hier:
+Eine gesicherte Zwischenablage mit rekonstruiertem Versuchsstand und den ergänzenden Prüfsteinen George Marett sowie Frederick William Barrett liegt hier:
 [`00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md`](00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md)
 
 **Wichtiger Hinweis:** Diese Zwischenablage ersetzt das ursprüngliche Versuchsprotokoll nicht. Nach Auffinden ist der Marett-Fall in das Original zu übernehmen und der Verweis hier entsprechend anzupassen.
