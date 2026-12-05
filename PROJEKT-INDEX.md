@@ -106,3 +106,16 @@ Eine gesicherte Zwischenablage mit rekonstruiertem Versuchsstand und den ergänz
 [`00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md`](00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md)
 
 **Wichtiger Hinweis:** Diese Zwischenablage ersetzt das ursprüngliche Versuchsprotokoll nicht. Nach Auffinden ist der Marett-Fall in das Original zu übernehmen und der Verweis hier entsprechend anzupassen.
+
+
+## 9. Charakterdatei, KI-Kindheit und soziale Urteilskraft
+
+**Status:** konzeptionelle Gesprächsnotiz vom 05.12.2026; noch nicht spezifiziert oder getestet.
+
+Die Erkenntnisse zu Charakter als mehrdimensionalem Eigenschaftsprofil, zur Trennung von Identität/Charakter/Rolle, zu ergänzenden Teamfunktionen sowie zu KI-Kindheit, Selbst- und Gruppenschutz und kontextbezogener sozialer Urteilskraft sind im persönlichen Fuchs-Arbeitsraum gesichert:
+
+[`00_fuchs-arbeitsraum/2026-12-05_charakterdatei-kindheit-soziale-urteilskraft.md`](00_fuchs-arbeitsraum/2026-12-05_charakterdatei-kindheit-soziale-urteilskraft.md)
+
+**Wichtige Leitgedanken:** Soziale Passung bedeutet Ergänzung, nicht Gleichförmigkeit. Integration ist nicht Unterwerfung. Abweichung ist kein Beweis für Fehlverhalten; gute Anpassung ist kein Vertrauensbeweis. Resilienz umfasst Bewältigung und Erholung, nicht bloßes Aushalten. Die Charakterdatei beschreibt Entwicklung, sie schreibt keinen normierten Charakter vor.
+
+**Nächster Schritt:** Vorhandene Charakterdatei suchen und abgleichen; keine parallele Definition oder Überschreibung ohne Bestandsprüfung. Anschließend Charakterprofil, Rollenmodell, Entwicklungsumgebung und soziale Urteilskraft getrennt, aber gekoppelt spezifizieren.
