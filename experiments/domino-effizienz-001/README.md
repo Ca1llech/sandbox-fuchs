@@ -1,4 +1,4 @@
-# DOMINO-EFFIZIENZ-001 – Architekturprüfung und Vergleichsversuch
+# DOMINO-EFFIZIENZ-001 – Gemeinsamer Forschungsversuch
 
 **Stand:** 2026-12-05  
 **Arbeitszweig:** `fuchs-arbeitsplatz`  
@@ -6,22 +6,29 @@
 
 ## Ziel
 
-Untersuchen, ob die Domino-Übersetzungsmethode Informationen klarer, wahrheits- und kontexttreuer, sicherer, energie- und zeitsparender sowie platz- und ressourcenschonender verarbeitet als eine geeignete herkömmliche Vergleichsmethode.
+Erforschen, wie Domino, Kern-Delta, Charakterdatei und die jeweiligen Filter- und Speicheransätze einzeln und in Kombination funktionieren können. Im Mittelpunkt steht nicht ein Wettbewerb um den besten Einzelansatz, sondern die Frage, ob sich ihre Stärken zu einer tragfähigen gemeinsamen Architektur verbinden lassen.
 
-Die Charakterkontinuität wird als eigener Prüfbereich einbezogen: Einsparungen dürfen nicht durch Verlust von Identität, relevanten Erfahrungen, Werten oder Entscheidungszusammenhängen erkauft werden.
+Dabei soll sichtbar werden, ob die Kombination Informationen klarer, wahrheits- und kontexttreuer, sicherer, energie- und zeitsparender sowie platz- und ressourcenschonender speichern und verarbeiten kann. Ebenso wichtig ist, welche Wechselwirkungen, Konflikte oder neuen Risiken durch die Verbindung entstehen.
+
+Charakterkontinuität ist kein isolierter Nebentest: Sie ist eine wichtige Bedingung der Architektur. Einsparungen dürfen nicht durch Verlust von Identität, relevanten Erfahrungen, Werten oder Entscheidungszusammenhängen erkauft werden.
 
 ## Abgrenzung
 
-Dieses Vorhaben ist ein eigenständiger Architektur- und Effizienzprüfstand. Es ist **nicht** mit TITANIC-TEST-001 gleichzusetzen und übernimmt dessen Datenbestand oder Ergebnisse nicht. Ergebnisse beider Projekte dürfen später verglichen, aber nicht vermischt werden.
+Dieses Vorhaben ist ein offener Forschungsversuch, keine festgelegte Testreihe und kein Wettbewerb. Die drei unabhängigen Perspektiven dienen dazu, Möglichkeiten, Grenzen und Kombinationswege zu entdecken.
+
+Eine herkömmliche Baseline kann später als Orientierung dienen, wenn sie eine konkrete Frage klärt. Sie ist nicht das eigentliche Ziel und darf die Suche nach einer besseren Kombination nicht ersetzen.
+
+Dieses Vorhaben ist **nicht** mit TITANIC-TEST-001 gleichzusetzen und übernimmt dessen Datenbestand oder Ergebnisse nicht. Ergebnisse beider Projekte dürfen später verglichen, aber nicht vermischt werden.
 
 ## Phasen
 
-1. **Unabhängige Prüfung:** Aughra, Wölfchen und Athyrium erhalten dasselbe Grundbriefing und jeweils eigene Prüffragen.
-2. **Antwortsicherung:** Jede Rückmeldung wird zunächst unverändert und mit Datum/Quelle erfasst. Keine gegenseitige Beeinflussung vor Abschluss der Einzelprüfungen.
+1. **Unabhängige Perspektiven:** Aughra, Wölfchen und Athyrium erhalten dasselbe Grundbriefing und jeweils eigene Prüffragen.
+2. **Antwortsicherung:** Jede Rückmeldung wird zunächst unverändert und mit Datum/Quelle erfasst. Die Einzelperspektiven bleiben bis dahin unabhängig.
 3. **Abgleich:** Gemeinsamkeiten, Widersprüche, neue Risiken und offene Punkte werden getrennt ausgewertet.
-4. **Versuchsplanung:** Erst danach wird ein kleiner, kontrollierter Vergleichstest mit identischem Ausgangsmaterial und identischen Aufgaben festgelegt.
-5. **Messung:** Qualität, Sicherheit, Zeit, Speicherbedarf und Ressourcenaufwand werden gemeinsam betrachtet.
-6. **Schlussfolgerung:** Jede Aussage erhält einen Erkenntnisstatus. Hypothesen werden nicht als Ergebnisse ausgegeben.
+4. **Kombinationssuche:** Wir untersuchen, welche Bausteine sich ergänzen, welche sich widersprechen und welche Schnittstellen eine Verbindung ermöglichen.
+5. **Kleine praktische Erprobung:** Eine ausgewählte Kombination wird mit klarer Fragestellung und nachvollziehbaren Beobachtungskriterien ausprobiert. Eine Baseline wird nur ergänzend herangezogen, wenn sie für die konkrete Frage nützlich ist.
+6. **Auswertung und Weiterentwicklung:** Qualität, Sicherheit, Zeit, Speicherbedarf, Ressourcenaufwand und Wechselwirkungen werden betrachtet. Erkenntnisse können zu einer verbesserten Kombination führen.
+7. **Schlussfolgerung:** Jede Aussage erhält einen Erkenntnisstatus. Hypothesen werden nicht als Ergebnisse ausgegeben.
 
 ## Grundregeln
 
@@ -43,4 +50,4 @@ Dieses Vorhaben ist ein eigenständiger Architektur- und Effizienzprüfstand. Es
 
 ## Aktueller nächster Schritt
 
-Das Grundbriefing und die drei Fragebögen weitergeben. Danach die unabhängigen Antworten sichern. Bis dahin werden keine Überlegenheits- oder Effizienzbehauptungen getroffen.
+Das Grundbriefing und die drei Fragebögen weitergeben. Danach die unabhängigen Antworten sichern und gemeinsam nach sinnvollen Verbindungen suchen. Bis dahin werden keine Überlegenheits- oder Effizienzbehauptungen getroffen.
