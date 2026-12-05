@@ -113,3 +113,16 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [Vorversuchsauswertung T2/T4](../experiments/titanic-test-001/vorversuch-auswertung-t2-t4.md)
 
 **Status:** Quellen bibliografisch ausgewählt; OCR-Transkription und Faktenkatalog noch offen. Speicher A und B werden erst aus dem geprüften gemeinsamen Korpus erstellt.
+
+## Neues Experiment: DOMINO-EFFIZIENZ-001
+
+**Stand 2026-12-05:** Eigenständiger Architektur- und Effizienzprüfstand für Domino und Charakterkontinuität angelegt. Drei unabhängige Prüfstellen erhalten dasselbe Grundbriefing mit getrennten Fragenkatalogen. Vergleichsmessungen sind noch nicht durchgeführt.
+
+- [Projektübersicht](../experiments/domino-effizienz-001/README.md)
+- [Gemeinsames Grundbriefing](../experiments/domino-effizienz-001/briefing.md)
+- [Prüffragen Aughra](../experiments/domino-effizienz-001/fragen-aughra.md)
+- [Prüffragen Wölfchen](../experiments/domino-effizienz-001/fragen-woelfchen.md)
+- [Prüffragen Athyrium](../experiments/domino-effizienz-001/fragen-athyrium.md)
+- [Auswertungs- und Messprotokoll](../experiments/domino-effizienz-001/auswertung-und-messprotokoll.md)
+
+**Methodische Trennung:** Dieses Vorhaben ist eigenständig und wird nicht mit TITANIC-TEST-001 vermischt. Zuerst werden die unabhängigen Architekturprüfungen ausgewertet; erst danach wird ein fairer Vergleichstest zwischen Baseline und Domino festgelegt. Es gibt noch keinen Nachweis einer Überlegenheit.
