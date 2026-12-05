@@ -1,0 +1,76 @@
+# Auswertungs- und Messprotokoll – DOMINO-EFFIZIENZ-001
+
+**Stand:** 2026-12-05  
+**Status:** Vorlage; noch keine Prüfrückmeldungen oder Messläufe dokumentiert.
+
+## A. Unabhängige Fachprüfungen
+
+| Prüfstelle | Eingang am | Vollständigkeit | Kernaussage | Offene Punkte |
+|---|---|---|---|---|
+| Aughra | offen | nicht eingegangen | offen | offen |
+| Wölfchen | offen | nicht eingegangen | offen | offen |
+| Athyrium | offen | nicht eingegangen | offen | offen |
+
+Einzelantworten zunächst getrennt sichern. Erst nach Eingang aller verfügbaren Antworten wird eine vergleichende Synthese erstellt. Fehlende Antworten werden als fehlend gekennzeichnet, nicht durch Vermutungen ersetzt.
+
+## B. Vergleichsdesign – erst nach der Fachprüfung festlegen
+
+### Baseline und Domino
+
+- **Baseline:** klar beschriebene herkömmliche Speicher- und Verarbeitungsmethode.
+- **Domino:** dieselben Ausgangsinformationen, mit dokumentierter Domino-Verarbeitung.
+- **Gleichheit:** identische Daten, Aufgaben, Modell-/Systembedingungen und Qualitätsanforderungen, soweit technisch kontrollierbar.
+- **Keine Vorwegnahme:** Noch nicht festlegen, dass Domino gewinnt oder dass jede Verdichtung zulässig ist.
+
+### Zu erfassende Dimensionen
+
+| Dimension | Mögliche Messung | Hinweis |
+|---|---|---|
+| Klarheit | korrekte, eindeutige Beantwortung; Interpretationsfehler | möglichst mit vorab definiertem Bewertungsraster |
+| Wahrheitstreue | belegte Aussagen, Fehlbehauptungen, Quellenrückverfolgbarkeit | Wahrheit nicht mit sprachlicher Plausibilität verwechseln |
+| Kontexterhalt | rekonstruierbare Fakten, Beziehungen, Unsicherheiten und Folgewirkungen | verlorene Zusammenhänge separat zählen |
+| Sicherheit/Integrität | unbemerkte Änderungen, falsche Zuordnung, Datenverlust, Manipulationsresistenz | konkrete Bedrohungsfälle vorher definieren |
+| Zeit | Laufzeit und menschliche Prüfzeit | System- und Wartezeit getrennt erfassen |
+| Speicherplatz | Bytes/Dateigröße einschließlich Indexen, Referenzen und Versionen | nicht nur die Hauptdatei messen |
+| Rechen-/Energieaufwand | tatsächliche Messwerte, falls verfügbar | andernfalls Proxy klar kennzeichnen |
+| Pflege-/Rekonstruktionsaufwand | Schritte, Nachfragen, Korrekturen und zusätzlicher Aufwand | in Gesamtkosten einbeziehen |
+| Charakterkontinuität | Wiederauffindbarkeit wichtiger Identitäts-, Werte- und Entwicklungsinformationen | getrennt vom situativen Kontext bewerten |
+
+## C. Testkarte pro Lauf
+
+| Feld | Eintrag |
+|---|---|
+| Test-ID / Datum | offen |
+| Baseline-/Domino-Version | offen |
+| Ausgangsdaten | offen |
+| Aufgabe / Abfrage | offen |
+| Systembedingungen | offen |
+| Erwartung | offen |
+| Tatsächlicher Ablauf | offen |
+| Ergebnis / Messwerte | offen |
+| Fehler und Verluste | offen |
+| Status | NICHT AUSGEFÜHRT |
+| Schlussfolgerung | offen |
+| Nächster Schritt | erst nach Auswertung |
+
+## D. Erkenntnisstatus
+
+- **BESTÄTIGT:** tatsächlich ausgeführt und nachvollziehbar dokumentiert.
+- **FEHLGESCHLAGEN:** ausgeführt; erwartetes Ergebnis nicht erreicht.
+- **TEILWEISE:** Teilfunktion bestätigt, Grenzen benannt.
+- **NICHT AUSGEFÜHRT:** geplant oder besprochen, aber nicht getestet.
+- **HYPOTHESE:** plausible, noch nicht geprüfte Annahme.
+- **OFFEN:** Daten oder Kriterien reichen für eine Aussage nicht aus.
+
+## E. Auswertungsregeln
+
+1. Keine Gesamtnote, bevor die Einzelkriterien ausgewertet sind.
+2. Ein Gewinn bei Speicherplatz darf einen Verlust an Wahrheitstreue oder Sicherheit nicht verdecken.
+3. Zeit- und Energieeinsparungen müssen den Aufwand für Vorbereitung, Indexierung, Rekonstruktion, Wartung und menschliche Prüfung berücksichtigen.
+4. Qualitative Einschätzungen bleiben von Messwerten getrennt.
+5. Abweichungen und negative Ergebnisse bleiben erhalten.
+6. Eine Aussage über allgemeine Überlegenheit ist nur zulässig, wenn Umfang und Grenzen der Tests das tragen.
+
+## F. Vorläufige Entscheidung
+
+**Noch keine Entscheidung über Überlegenheit oder Einsatzreife.** Zuerst unabhängige Prüfungen einholen, dann den kleinsten fairen Vergleichstest festlegen.
