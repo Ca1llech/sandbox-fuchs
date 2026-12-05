@@ -96,3 +96,13 @@ Dabei gilt:
 **Arbeitsphase:** Bestandsaufnahme und kritische Prüfung.
 
 Es ist derzeit weder belegt, dass situationsabhängige Aktivierung einem einfachen Pinning überlegen ist, noch dass die Kopplung an ein Veto einen zusätzlichen Nutzen bringt. Die offenen Fragen sind ausdrücklich Teil des Entwicklungsstands und keine bereits gelösten Eigenschaften des Systems.
+
+
+## 8. Historische Recherche: Titanic-Versuch
+
+**Status:** Originales Versuchsprotokoll noch nicht lokalisiert; ausdrücklich weiter suchen, nicht als verloren behandeln.
+
+Eine gesicherte Zwischenablage mit rekonstruiertem Versuchsstand und dem ergänzenden Testfall George Marett liegt hier:
+[`00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md`](00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md)
+
+**Wichtiger Hinweis:** Diese Zwischenablage ersetzt das ursprüngliche Versuchsprotokoll nicht. Nach Auffinden ist der Marett-Fall in das Original zu übernehmen und der Verweis hier entsprechend anzupassen.
