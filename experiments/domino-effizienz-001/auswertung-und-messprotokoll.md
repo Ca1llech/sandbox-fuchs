@@ -157,3 +157,25 @@ Das vorgeschlagene Erfolgskriterium „vergleichbare Schlussfolgerungen“ reich
 Zehn Veränderungen sind ein sinnvoller explorativer Anfang, aber kein statistischer Zuverlässigkeitsnachweis. Die Ausgangsdaten und erwarteten Beziehungen müssen vor der Verdichtung festgehalten werden; der unverdichtete Originalanker bleibt für die spätere Prüfung verfügbar.
 
 **Status:** Vorläufige Analyse; keine praktische Validierung. Die Vorschläge werden in der späteren Kombinationssuche mit den übrigen Einzelanalysen abgeglichen.
+
+
+## J. Athyrium – Präzisierung der Speichereinheit und Pilotkriterien
+
+Athyriums Hypothese **Information + Beziehung + Wirkung** wird als eigener Architekturvorschlag aufgenommen. Für einen Pilotdatensatz sollte daher nicht nur der Informationstext erfasst werden, sondern mindestens:
+
+- stabile Eintrags-ID und Verweis auf den unveränderten Originalanker
+- Aussage/Inhalt und Herkunft
+- Wissensstatus und Unsicherheit
+- Beziehungen zu anderen Einträgen (z. B. Voraussetzung, Widerspruch, Ableitung)
+- dokumentierte oder angenommene Wirkung auf Entscheidung, Priorität, Beziehung oder Identitätsmerkmal
+- Gültigkeitszeitraum sowie Delta-/Versionsverweis
+
+Dabei müssen beobachtete Wirkungen und nur vermutete Wirkungen unterscheidbar bleiben. Eine Wirkung darf nicht allein deshalb als Tatsache gelten, weil sie in einer Verdichtung genannt wird.
+
+### DOMINO-MINI-01 – ergänzte Prüfmatrix
+
+Neben der Frage, ob das übernehmende System zu vergleichbaren Schlussfolgerungen gelangt, werden fünf getrennte Kriterien geprüft: Belegtreue, Beziehungstreue, Wirkungstreue, Status-/Unsicherheitstreue und Rekonstruktion des Entscheidungswegs. Das System muss fehlende oder nicht rekonstruierbare Informationen ausdrücklich als solche markieren können.
+
+Vor der Verdichtung werden erwartete Beziehungen und Wirkungen unabhängig festgehalten. Nach dem Transfer werden die Ergebnisse gegen diese Referenz und den unveränderten Originalanker geprüft. Gleiche Schlussfolgerungen allein gelten nicht als ausreichender Erfolgsnachweis.
+
+**Status:** Architekturhypothese und Pilotdesign-Ergänzung; noch nicht implementiert oder ausgeführt.
