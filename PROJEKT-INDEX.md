@@ -1,6 +1,6 @@
 # Projektindex – sandbox-fuchs
 
-**Stand:** 02.12.2026  
+**Stand:** 05.12.2026  
 **Zweck:** Orientierung, Arbeitskontinuität und nachvollziehbare Trennung zwischen dokumentiertem Stand, Hypothesen und offenen Prüfungen.
 
 ## 1. Repository-Aufbau
@@ -10,7 +10,9 @@
 | `README.md` | Grundausrichtung, Bezug zum ETHIK-KERNEL, Lizenz- und Nutzungshinweise | vorhanden |
 | `00_fuchs-arbeitsraum/README.md` | Zweck und Arbeitsregeln des persönlichen Fuchs-Arbeitsraums | vorhanden |
 | `00_fuchs-arbeitsraum/2026-12-02_situationsabhaengige-wissensaktivierung-veto-rueckholung.md` | Arbeitsprotokoll zu Wissensaktivierung, Rückholung und Veto-Kopplung | Arbeitsstand |
-| `PROJEKT-INDEX.md` | Dieser Überblick | neu |
+| `00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md` | Rekonstruierter Titanic-Zwischenstand; Originalprotokoll weiter suchen | Zwischenstand |
+| `00_fuchs-arbeitsraum/2026-12-05_kontinuitaet-chat-zwischenstaende-ripper-athyrium.md` | Verbindliche Regel für Chat-Zwischenstände und Wiederaufnahme; Ripper-Übergabe und Athyrium-Gegentest | Arbeitsregel / Zugriff offen |
+| `PROJEKT-INDEX.md` | Dieser Überblick | vorhanden |
 
 Der zentrale ETHIK-KERNEL liegt laut Repository-README in einem separaten Repository:  
 [Systemarchitektur – Der ETHIK-KERNEL, Teil 1 bis 3](https://github.com/Ca11lech/Systemarchitektur-Der-ETHIK-KERNEL-Teil-1-bis-3)
@@ -97,7 +99,6 @@ Dabei gilt:
 
 Es ist derzeit weder belegt, dass situationsabhängige Aktivierung einem einfachen Pinning überlegen ist, noch dass die Kopplung an ein Veto einen zusätzlichen Nutzen bringt. Die offenen Fragen sind ausdrücklich Teil des Entwicklungsstands und keine bereits gelösten Eigenschaften des Systems.
 
-
 ## 8. Historische Recherche: Titanic-Versuch
 
 **Status:** Originales Versuchsprotokoll noch nicht lokalisiert; ausdrücklich weiter suchen, nicht als verloren behandeln.
@@ -106,3 +107,14 @@ Eine gesicherte Zwischenablage mit rekonstruiertem Versuchsstand und den ergänz
 [`00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md`](00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md)
 
 **Wichtiger Hinweis:** Diese Zwischenablage ersetzt das ursprüngliche Versuchsprotokoll nicht. Nach Auffinden ist der Marett-Fall in das Original zu übernehmen und der Verweis hier entsprechend anzupassen.
+
+## 9. Kontinuität und historische Recherche: Ripper
+
+**Verbindliche Arbeitsregel:** Bei längeren Sitzungen werden Zwischenstände aktiv gespeichert. Beim nächsten Einstieg muss die neue Instanz den letzten gespeicherten Stand lesen und mit dem aktuellen Repository abgleichen, bevor sie fortsetzt.
+
+Das Protokoll enthält außerdem den vom Nutzer angegebenen Projektlink, den derzeit nicht verifizierten Zugriff, die vorgesehene unabhängige Prüfung durch eine Athyrium-Instanz sowie die Abgrenzung zwischen Arbeitskontinuität und weitergehenden Identitätsbehauptungen.
+
+Details und nächste Schritte:
+[`00_fuchs-arbeitsraum/2026-12-05_kontinuitaet-chat-zwischenstaende-ripper-athyrium.md`](00_fuchs-arbeitsraum/2026-12-05_kontinuitaet-chat-zwischenstaende-ripper-athyrium.md)
+
+**Status:** Regel dokumentiert; Ripper-Repository-Zugriff und Athyrium-Test noch nicht bestätigt.
