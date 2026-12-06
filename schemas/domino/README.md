@@ -1,0 +1,40 @@
+# DOMINO-SCHEMA – Vorlagen und Implementierung
+
+**Schema-Version:** 1.0.0  
+**Stand:** 2026-12-06  
+**Status:** Arbeitsstandard, noch nicht empirisch validiert
+
+## Dateien
+
+- [Grundstandard und Erklärdiagramme](../../experiments/domino-effizienz-001/DOMINO-GRUNDSTANDARD-1.0.md)
+- [Cluster-Vorlage](cluster.template.yaml)
+- [Datensatz-Vorlage](record.template.yaml)
+- [Link-/HPR-Vorlage](link.template.yaml)
+- [Handlungsempfehlungs-Vorlage](action.template.yaml)
+- [Register der ersten gestempelten Einträge](register.yaml)
+
+## Anwendung
+
+1. Für jedes neue Objekt eine freie ID aus dem Register vergeben.
+2. Originaldatei unverändert sichern.
+3. Metadatenkopf mit Pflichtfeldern ausfüllen.
+4. Direkte Quellen (Bezugsdateien 1. Grades) eintragen.
+5. Links als eigene Objekte mit Quelle, Ziel und Herkunft anlegen.
+6. Cluster enthalten Referenzen, nicht unnötige Kopien.
+7. Handlungsempfehlungen eigenständig speichern und aus vielen Clustern referenzieren.
+8. Unbekannte Angaben leer/UNBEKANNT lassen. Keine Werte erfinden.
+9. Hash nur nach tatsächlicher Berechnung eintragen.
+10. Schemaänderungen versionieren und rückwärtskompatibel halten.
+
+## IDs
+
+Kanonische Form: `DOMINO-EFFIZIENZ-001/<TYPE>/<NUMBER>`.  
+Die Kurzform ist nur innerhalb des Projekt-Namespace eindeutig. Für Offline-Beiträge vorläufig `TMP/<SYSTEM>/<LOCAL-ID>` verwenden.
+
+## Stempelstatus
+
+Erkenntnisstatus, Bearbeitungsstatus und Herkunft sind getrennte Felder. Sie dürfen nicht zu einem einzigen Status vermischt werden.
+
+## Wichtiger Schutz
+
+Die Originalquelle ist Beleg dafür, was aufgezeichnet wurde, nicht automatisch Beleg dafür, dass der Inhalt wahr ist. Domino-Sichten sind abgeleitete Ansichten und dürfen Originale nicht ersetzen.
