@@ -126,3 +126,20 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [Auswertungs- und Messprotokoll](../experiments/domino-effizienz-001/auswertung-und-messprotokoll.md)
 
 **Methodische Trennung:** Dieses Vorhaben ist eigenständig und wird nicht mit TITANIC-TEST-001 vermischt. Zuerst werden die unabhängigen Perspektiven ausgewertet; danach werden Ergänzungen, Konflikte und Schnittstellen untersucht und eine kleine Kombination praktisch erprobt. Eine herkömmliche Baseline kann ergänzend zur Orientierung dienen. Es gibt noch keinen Nachweis einer Überlegenheit oder Einsatzreife.
+
+
+## Neuer Grundstandard: DOMINO-Schema und Cluster-Adressierung
+
+**Stand 2026-12-06:** DOMINO-Grundstandard 1.0.0 als vorläufiger, erweiterbarer Arbeitsstandard angelegt. Er umfasst Datensatzstempel, stabile IDs/Clusterschlüssel, Cluster als Referenzcontainer, eigenständige wiederverwendbare Handlungsempfehlungen, Herkunftsmarkierung mit Pfadrückverfolgung (HPR), Auswahlmechanismus und Erklärdiagramme.
+
+- [DOMINO-Grundstandard 1.0](../experiments/domino-effizienz-001/DOMINO-GRUNDSTANDARD-1.0.md)
+- [Schema-Erklärung und Verwendung](../schemas/domino/README.md)
+- [Cluster-Vorlage](../schemas/domino/cluster.template.yaml)
+- [Datensatz-Stempelvorlage](../schemas/domino/record.template.yaml)
+- [Link-/HPR-Vorlage](../schemas/domino/link.template.yaml)
+- [Handlungsempfehlungs-Vorlage](../schemas/domino/action.template.yaml)
+- [Erstes Register und gestempelte Eingänge](../schemas/domino/register.yaml)
+
+**Status:** Dokumente und Vorlagen im Arbeitsbranch angelegt. Erste drei DOMINO-Datensätze registriert (Wölfchen, Athyrium, Standardentwurf). Cluster CL-000001 angelegt. Keine Prüfsummen erfunden; Hashwerte bleiben offen, bis sie tatsächlich berechnet werden. Praktische Tests von ID-Vergabe, HPR, Referenzauflösung und Auswahlmechanismus stehen noch aus.
+
+**Nächster sinnvoller Schritt:** Vorhandene DOMINO-Eingänge vollständig und unverändert gegen das Register prüfen, danach einen kleinen Test mit mehreren Clustern und einer von mehreren Clustern referenzierten Handlungsempfehlung durchführen.
