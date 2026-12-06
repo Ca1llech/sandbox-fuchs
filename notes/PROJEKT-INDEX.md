@@ -16,6 +16,11 @@ Die vorhandenen Ansichten desselben Projekts werden nicht als vier getrennte Wah
 
 Bei Konflikten gilt nicht die längste oder mehrfach kopierte Passage. Vorrang hat die jüngste ausdrücklich bestätigte Prüfung mit nachvollziehbarem Beleg. Historische Aussagen bleiben als Historie erhalten und werden als veraltet markiert, nicht still gelöscht.
 
+## DOMINO-Klassifikation
+
+- [DOMINO-Merkmalscode N/R/B/O/W](../schemas/domino/DOMINO-KLASSIFIKATION-001.md) – zentrale Kennzeichnung von Nachvollziehbarkeit, Reproduzierbarkeit, Beleglage, offenen Punkten und Widersprüchen.
+- [DOMINO-Bestandsaufnahme 001](../experiments/domino-effizienz-001/DOMINO-BESTANDSAUFNAHME-001.md) – erste Quellen- und Strukturprüfung.
+
 ## Laufender Ablauf
 Bei jedem bewussten Projektaufruf:
 - zuletzt bekannten Index und Änderungsstand lesen;
