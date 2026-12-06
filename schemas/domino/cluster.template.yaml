@@ -1,0 +1,18 @@
+schema_version: "1.0.0"
+object_type: "cluster"
+
+cluster:
+  cluster_id: "DOMINO-EFFIZIENZ-001/CL/000001"
+  short_id: "CL-000001"
+  name: "BEISPIEL"
+  description: ""
+  group_refs: []
+  record_refs: []
+  data_link_refs: []
+  action_refs: []
+  cluster_link_refs: []
+  version: "1.0.0"
+  status: "ACTIVE" # ACTIVE | PAUSED | ARCHIVED
+  created_at: ""   # ISO 8601; keine unbekannte Uhrzeit ergänzen
+  updated_at: ""
+  extensions: {}
