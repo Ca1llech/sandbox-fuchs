@@ -229,7 +229,13 @@ Die Herkunftsgruppe bleibt am Link erhalten, auch wenn der Link in ein anderes C
 - Farben dürfen in anderer Darstellung oder bei Barrierefreiheit ersetzt werden, ohne die Zuordnung zu verlieren.
 - Ein Link kann mehrere Herkunftsbezüge haben, wenn er tatsächlich gemeinsam erstellt wurde; die beteiligten Gruppen werden dann explizit genannt.
 
-### 7.4 HPR-Regel
+### 7.4 Herkunft ist nicht Berechtigung
+
+Die Gruppenkennung beantwortet: **Woher stammt dieser Beitrag oder Link?** Sie beantwortet nicht: **Darf dieses System den Inhalt lesen, verändern oder ausführen?**
+
+Zugriffsrechte, Vertrauensniveau und Herkunft müssen getrennte Felder bzw. Prüfungen bleiben. Ein fremder Link kann fachlich nützlich sein, darf aber nicht allein aufgrund seiner Existenz als vertrauenswürdig oder ausführbar gelten. Rechte werden nach einer eigenen Policy geprüft.
+
+### 7.5 HPR-Regel
 
 **HPR = Herkunftsmarkierung mit Pfadrückverfolgung.**
 
@@ -260,7 +266,14 @@ Ein Cluster kann auf mehrere Handlungsempfehlungen verweisen. Die Auswahl erfolg
 - Bei widersprüchlichen oder unzureichenden Informationen darf das System `UNGEKLAERT` ausgeben, eine sichere Minimalmaßnahme wählen oder eine menschliche Prüfung verlangen.
 - Eine Empfehlung mit höherer Relevanz darf keine Sicherheitsgrenze überstimmen.
 
-### 8.3 Rolle von DOMINO
+### 8.3 Pfadschutz und Abbruch
+
+- Pfadverfolgung führt eine Liste bereits besuchter IDs, damit Zyklen nicht zu Endlosschleifen werden.
+- Jede Traversierung hat ein konfigurierbares Budget (z. B. maximale Hops oder Ressourcenbudget); der Wert ist implementationsabhängig und muss getestet werden.
+- Tote, gesperrte oder nicht vertrauenswürdige Ziele werden markiert, nicht stillschweigend übersprungen.
+- Unbekannte Linktypen dürfen erhalten bleiben, aber ein älterer Reader darf ihnen keine erfundene Semantik geben.
+
+### 8.4 Rolle von DOMINO
 
 DOMINO filtert, verknüpft, prüft und ordnet Kandidaten. Es darf Informationen zurückstellen, aber nicht still löschen. Jede Eingangs-ID bleibt nach dem Durchlauf als aktiv, übersetzt oder zurückgestellt repräsentiert:
 
