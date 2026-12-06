@@ -6,7 +6,7 @@ next_sequence:
   REC: 4
   LNK: 1
   ACT: 1
-  GRP: 1
+  GRP: 6
   CPT: 1
   PTH: 1
 
@@ -72,4 +72,29 @@ clusters:
 
 actions: []
 links: []
-groups: []
+groups:
+  - group_id: "DOMINO-EFFIZIENZ-001/GRP/000001"
+    short_id: "GRP-000001"
+    name: "Gabi Tiefenthaler"
+    group_type: "HUMAN_CONTRIBUTOR"
+    display_color: null
+  - group_id: "DOMINO-EFFIZIENZ-001/GRP/000002"
+    short_id: "GRP-000002"
+    name: "ChatGPT / Füchslein"
+    group_type: "AI_CONTRIBUTOR"
+    display_color: null
+  - group_id: "DOMINO-EFFIZIENZ-001/GRP/000003"
+    short_id: "GRP-000003"
+    name: "Wölfchen"
+    group_type: "AI_CONTRIBUTOR"
+    display_color: null
+  - group_id: "DOMINO-EFFIZIENZ-001/GRP/000004"
+    short_id: "GRP-000004"
+    name: "Athyrium"
+    group_type: "AI_CONTRIBUTOR"
+    display_color: null
+  - group_id: "DOMINO-EFFIZIENZ-001/GRP/000005"
+    short_id: "GRP-000005"
+    name: "Aughra"
+    group_type: "AI_CONTRIBUTOR"
+    display_color: null
