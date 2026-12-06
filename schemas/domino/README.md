@@ -9,6 +9,7 @@
 - [Grundstandard und Erklärdiagramme](../../experiments/domino-effizienz-001/DOMINO-GRUNDSTANDARD-1.0.md)
 - [Cluster-Vorlage](cluster.template.yaml)
 - [Datensatz-Vorlage](record.template.yaml)
+- [Merkmalscode und Klassifikationsachsen](DOMINO-KLASSIFIKATION-001.md)
 - [Link-/HPR-Vorlage](link.template.yaml)
 - [Handlungsempfehlungs-Vorlage](action.template.yaml)
 - [Register der ersten gestempelten Einträge](register.yaml)
@@ -24,7 +25,8 @@
 7. Handlungsempfehlungen eigenständig speichern und aus vielen Clustern referenzieren.
 8. Unbekannte Angaben leer/UNBEKANNT lassen. Keine Werte erfinden.
 9. Hash nur nach tatsächlicher Berechnung eintragen.
-10. Schemaänderungen versionieren und rückwärtskompatibel halten.
+10. Merkmalscode nach der zentralen Klassifikationsregel vergeben und jede Änderung historisieren.
+11. Schemaänderungen versionieren und rückwärtskompatibel halten.
 
 ## IDs
 
@@ -33,7 +35,7 @@ Die Kurzform ist nur innerhalb des Projekt-Namespace eindeutig. Für Offline-Bei
 
 ## Stempelstatus
 
-Erkenntnisstatus, Bearbeitungsstatus und Herkunft sind getrennte Felder. Sie dürfen nicht zu einem einzigen Status vermischt werden.
+Erkenntnisstatus, Bearbeitungsstatus, Herkunft und Merkmalscode sind getrennte Felder. Der Merkmalscode wird zusätzlich aus N/R/B/O/W gebildet und mit Prüfumfang und Belegreferenzen historisiert. Sie dürfen nicht zu einem einzigen Status vermischt werden.
 
 ## Wichtiger Schutz
 
