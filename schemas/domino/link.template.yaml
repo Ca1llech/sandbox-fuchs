@@ -1,0 +1,22 @@
+schema_version: "1.0.0"
+object_type: "link"
+
+link:
+  link_id: "DOMINO-EFFIZIENZ-001/LNK/000001"
+  short_id: "LNK-000001"
+  source_ref: "DOMINO-EFFIZIENZ-001/CL/000001"
+  target_ref: "DOMINO-EFFIZIENZ-001/ACT/000001"
+  relation_type: "RECOMMENDS" # kontrolliertes Vokabular wird in 1.x erweitert
+  direction: "DIRECTED" # DIRECTED | UNDIRECTED
+  origin_group_ref: "DOMINO-EFFIZIENZ-001/GRP/000001"
+  created_by: ""
+  created_at: ""
+  basis_refs: []
+  path_ref: null
+  parent_link_ref: null
+  weight: null # nur mit dokumentierter Skala verwenden
+  confidence: null # nicht mit Wahrheit gleichsetzen
+  link_status: "ACTIVE" # ACTIVE | STALE | BROKEN | REVOKED
+  display:
+    color: null # visuelle Hilfe, niemals Identität oder Berechtigung
+  extensions: {}
