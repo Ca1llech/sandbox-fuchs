@@ -10,6 +10,8 @@ created_at: "2026-12-05"
 date_precision: "DAY"
 record_class: "RESEARCH_INPUT"
 project_group: "DOMINO-EFFIZIENZ-001"
+group_refs:
+  - DOMINO-EFFIZIENZ-001/GRP/000003
 origin_type: "ORIGINAL"
 epistemic_status: "VORLAEUFIG"
 workflow_status: "GEPRUEFT"
