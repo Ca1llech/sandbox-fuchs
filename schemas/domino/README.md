@@ -1,6 +1,6 @@
 # DOMINO-SCHEMA – Vorlagen und Implementierung
 
-**Schema-Version:** 1.0.0  
+**Schema-Version:** 1.1.0  
 **Stand:** 2026-12-06  
 **Status:** Arbeitsstandard, noch nicht empirisch validiert
 
