@@ -1,0 +1,19 @@
+schema_version: "1.0.0"
+object_type: "action"
+
+action:
+  action_id: "DOMINO-EFFIZIENZ-001/ACT/000001"
+  short_id: "ACT-000001"
+  title: ""
+  general_rule: ""
+  applicability_conditions: []
+  context_specific_variants: []
+  limits: []
+  contraindications: []
+  risk_class: "UNASSESSED" # UNASSESSED | LOW | MODERATE | HIGH | CRITICAL
+  source_refs: []
+  epistemic_status: "VORLAEUFIG"
+  version: "1.0.0"
+  created_at: ""
+  updated_at: ""
+  extensions: {}
