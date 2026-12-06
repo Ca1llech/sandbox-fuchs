@@ -3,7 +3,7 @@
 
 **Dokument-ID:** DOMINO-SCHEMA-1.0  
 **Erstellt:** 2026-12-06  
-**Version:** 1.0.0  
+**Version:** 1.1.0  
 **Status:** VORLÄUFIGER GRUNDSTANDARD · für neue Einträge anzuwenden, durch Tests erweiterbar  
 **Geltungsbereich:** DOMINO-EFFIZIENZ-001, zugehöriges Forschungsarchiv und künftige Avatar-Gedächtnis-/Arbeitsarchitektur  
 **Arbeitszweig:** `fuchs-arbeitsplatz`
@@ -107,6 +107,7 @@ Jede Datei erhält einen maschinenlesbaren Metadatenkopf (YAML-Frontmatter oder 
 - `origin_type`: ORIGINAL, ABGELEITET oder ZUSAMMENGEFUEHRT
 - `epistemic_status`: BESTAETIGT, VORLAEUFIG, WIDERLEGT oder UNGEKLAERT
 - `workflow_status`: NEU, IN_BEARBEITUNG, GEPRUEFT, ABGESCHLOSSEN oder ARCHIVIERT
+- `classification`: aktueller Merkmalscode samt Revisionshistorie gemäß [DOMINO-KLASSIFIKATION-001](../../schemas/domino/DOMINO-KLASSIFIKATION-001.md)
 - `version`: Version des Datensatzinhalts
 - `source_refs[]`: unmittelbare Quellen / Bezugsdateien 1. Grades
 - `content_location`: Pfad oder URI des Inhalts
@@ -142,6 +143,10 @@ Jede Datei erhält einen maschinenlesbaren Metadatenkopf (YAML-Frontmatter oder 
 Herkunft ist eine dritte, unabhängige Achse: `ORIGINAL`, `ABGELEITET`, `ZUSAMMENGEFUEHRT`.
 
 Ein Vorgang kann abgeschlossen sein und dennoch ein vorläufiges Ergebnis haben. `ABGELEITET` ist kein Erkenntnisstatus.
+
+### 4.4 Merkmalscode als kompakte Kennzeichnung
+
+Jeder Datensatz erhält zusätzlich zur stabilen ID einen maschinenlesbaren Merkmalscode. Die Achsen N (Nachvollziehbarkeit), R (Reproduzierbarkeit), B (Beleglage), O (offene Punkte) und W (Widersprüche) werden mit `+`, `-`, `?` oder `0` bewertet. `0` bedeutet noch nicht geprüft. Die vollständige Bedeutung und der Prüfumfang stehen in den Metadaten; die Kurzform kann im Anzeigenamen erscheinen. Der Code ist veränderlich und gehört deshalb **nicht** in die kanonische ID. Jede Änderung wird historisiert. Siehe [DOMINO-KLASSIFIKATION-001](../../schemas/domino/DOMINO-KLASSIFIKATION-001.md).
 
 ## 5. Clusterstruktur
 
