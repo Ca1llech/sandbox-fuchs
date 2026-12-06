@@ -410,3 +410,10 @@ flowchart LR
 ## Changelog
 
 - **1.0.0 · 2026-12-06:** Erstfassung. Grundstruktur, IDs, Stempel, Cluster, Handlungsempfehlungen, HPR, Auswahlmechanismus, Diagramme und Erweiterungsregeln festgelegt.
+
+
+## 14. Permanente Routine: Dubletten- und Redundanzprüfung
+
+Jeder neue Eingang und jede Umstrukturierung wird auf Dubletten und inhaltliche Überschneidungen geprüft. Zusätzlich erfolgt eine turnusmäßige Bestandsprüfung. Die Prüfung unterscheidet exakte Dateidubletten, inhaltliche Dubletten, Überschneidungen, Versionen, Widersprüche und bewusst erhaltene Sicherungskopien. Ähnlichkeit allein ist kein Löschgrund. Eigenständige Quellen und unabhängige Belege bleiben erhalten. Im Trainingsraum erfolgt die Bereinigung zunächst logisch und nachvollziehbar, nicht durch physische Löschung.
+
+Die verbindliche Arbeitsroutine mit Klassifikation, Ablauf, Schutzregeln und Protokollfeldern liegt in [DOMINO-ROUTINE-001](../../schemas/domino/DOMINO-ROUTINE-001-DUBLETTENPRUEFUNG.md).
