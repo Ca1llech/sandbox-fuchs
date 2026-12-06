@@ -136,3 +136,10 @@ Sicherheit, Sparsamkeit und Einfachheit sind Prüffragen, keine vorweggenommenen
 Als nächster Schritt werden die vorhandenen Eingänge anhand dieses Ablaufs geprüft. Dabei dürfen notwendige Schemaergänzungen sichtbar werden. Änderungen am Grundstandard werden versioniert; bestehende Originale und frühere Fassungen bleiben erhalten.
 
 **Erfolg bedeutet nicht**, dass ein schöneres Archiv entstanden ist. Erfolg bedeutet, dass Informationen von Anfang an nachvollziehbar eingeordnet, miteinander verbunden, bei Bedarf neu strukturiert und sparsam als Kern-Delta bereitgestellt werden können, ohne Quellen, Unsicherheit oder Historie zu verlieren.
+
+
+## 11. Permanente Dublettenprüfung im Implementierungsversuch
+
+Die Dublettenprüfung läuft bereits bei jedem neuen Eingang und jeder Umstrukturierung mit. Sie unterscheidet echte Dubletten von Überschneidungen, Versionen, Widersprüchen und bewusster Sicherungsredundanz. Im Trainingsraum werden Treffer zunächst logisch markiert und über kanonische Verweise bereinigt; Originale werden nicht vorschnell gelöscht.
+
+Die Routine ist separat dokumentiert: [DOMINO-ROUTINE-001 – Dublettenprüfung](../../schemas/domino/DOMINO-ROUTINE-001-DUBLETTENPRUEFUNG.md).
