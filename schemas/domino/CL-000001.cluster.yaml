@@ -5,11 +5,17 @@ cluster:
   short_id: "CL-000001"
   name: "DOMINO-ARCHITEKTUR-GRUNDLAGEN"
   description: "Datensätze zu Identität, Beziehungen, Wirkungen, Herkunft, Verdichtung und Kontinuität."
-  group_refs: []
+  group_refs:
+    - "DOMINO-EFFIZIENZ-001/GRP/000001"
+    - "DOMINO-EFFIZIENZ-001/GRP/000002"
+    - "DOMINO-EFFIZIENZ-001/GRP/000003"
+    - "DOMINO-EFFIZIENZ-001/GRP/000004"
+    - "DOMINO-EFFIZIENZ-001/GRP/000005"
   record_refs:
     - "DOMINO-EFFIZIENZ-001/REC/000001"
     - "DOMINO-EFFIZIENZ-001/REC/000002"
     - "DOMINO-EFFIZIENZ-001/REC/000003"
+    - "DOMINO-EFFIZIENZ-001/REC/000004"
   data_link_refs: []
   action_refs: []
   cluster_link_refs: []
