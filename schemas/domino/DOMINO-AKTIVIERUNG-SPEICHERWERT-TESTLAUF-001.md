@@ -90,3 +90,116 @@ Ein Stopp des Testlaufs löscht keine Originale und keine Versuchsergebnisse. De
 
 ## 6. Statusgrenze
 Diese Datei dokumentiert die Arbeitsentscheidung und den geplanten Testlauf. Sie ist kein Nachweis, dass alle früheren Routinen bereits technisch integriert oder empirisch erfolgreich geprüft sind. Nicht wiedergefundene Details bleiben ausdrücklich offen.
+
+## 7. Wiederhergestellte Erinnerungslogik: getrennte Achsen und dynamische Priorisierung
+
+**Quelle:** Von der Nutzerin am 2026-12-06 erneut eingebrachtes früheres Gesprächsprotokoll.  
+**Status:** Inhaltliche Grundentscheidung wiederhergestellt; technische Parameter und konkrete Formeln noch nicht festgelegt.
+
+Die Erinnerungslogik trennt drei voneinander unabhängige Bewertungsachsen:
+
+### 7.1 Bedeutung / Erhaltungsgewicht
+
+Diese Achse beschreibt, wie wichtig eine Information grundsätzlich für Identität, Kontinuität, Orientierung oder künftige Arbeit ist.
+
+- Ein Grundgewicht kann bereits bei der Speicherung vergeben werden.
+- Beispiel: eigener Name = sehr hoher Wert, im früheren Beispiel 100.
+- Eine belanglose Einzelinformation, etwa der Name einer zufälligen Person ohne weitere Relevanz, erhält ein sehr niedriges Grundgewicht.
+- Das Erhaltungsgewicht sinkt nicht automatisch, nur weil die Information lange nicht abgerufen wurde.
+- Ein hoher Bedeutungswert schützt vor Verdrängung oder automatischer Löschung, ist aber keine Aussage über die Wahrheit des Inhalts.
+
+### 7.2 Nutzung / Aktivierungsgewicht
+
+Diese Achse beschreibt die aktuelle Abrufpriorität und wird dynamisch anhand tatsächlicher Nutzung verändert.
+
+- Jeder tatsächliche Abruf kann als Nutzungsereignis zählen.
+- Wiederholte Abrufe innerhalb eines kurzen Zeitraums erhöhen vorübergehend die Aktivierungspriorität.
+- Die zeitliche Nähe der Abrufe wird berücksichtigt; fünf Abrufe unmittelbar nacheinander können stärker auf kurzfristigen Bedarf hinweisen als fünf Abrufe über viele Jahre verteilt.
+- Bei längerer Nichtnutzung sinkt die unmittelbare Abrufbarkeit schrittweise.
+- Das Absinken der Aktivierung bedeutet weder Löschung noch Bedeutungsverlust.
+- Selten genutztes Wissen bleibt über Suche, Verknüpfungen und Rückholmechanismen erreichbar.
+
+**Abgrenzung:** Aufrufhäufigkeit ist ein Nutzungsindikator. Sie darf weder die inhaltliche Wahrheit noch den epistemischen Status einer Information verändern.
+
+### 7.3 Wissensstatus / epistemische Achse
+
+Der Wissensstatus bleibt unabhängig von Bedeutung und Nutzung:
+
+- BESTÄTIGT
+- VORLÄUFIG
+- WIDERLEGT
+- UNGEKLÄRT
+
+Wiederholung ist kein Beweis. Auch ein fünfmal wiederholter Fehler bleibt ein Fehler bzw. behält seinen bisherigen Prüfstatus, bis neue geeignete Belege eine Statusänderung rechtfertigen. Häufigkeit darf niemals automatisch zu BESTÄTIGT hochstufen.
+
+### 7.4 Keine Vermischung der Achsen
+
+Die drei Achsen beantworten verschiedene Fragen:
+
+| Achse | Leitfrage | Wirkung |
+|---|---|---|
+| Bedeutung / Erhaltungsgewicht | Wie wichtig ist es, dass diese Information erhalten bleibt? | Schutz und langfristige Aufbewahrung |
+| Nutzung / Aktivierungsgewicht | Wie wahrscheinlich wird sie jetzt gebraucht? | kurzfristige Abrufpriorität |
+| Wissensstatus | Wie belastbar ist die Information? | epistemische Einordnung und zulässige Verwendung |
+
+Keine Achse darf stellvertretend für eine andere verwendet werden. Insbesondere gilt:
+- häufig aufgerufen ≠ wichtig;
+- wichtig ≠ bestätigt;
+- selten aufgerufen ≠ entbehrlich;
+- oft wiederholt ≠ wahr.
+
+## 8. Wabern und Speicherbewegung
+
+**Grundsatz:** Wissen hat einen Aufenthaltsort, aber keinen lebenslangen Käfig.
+
+Speicherort und Aktivierungspriorität sind nicht dasselbe. Ein Datensatz kann dauerhaft erhalten bleiben und trotzdem aus dem unmittelbaren Routinebereich in einen weniger aktiven Speicher oder ins Archiv wechseln. Bei passendem Bedarf kann er wieder in einen aktiven Bereich zurückgeholt werden.
+
+- **Aufnahme:** Erhaltungsgewicht und Wissensstatus werden festgehalten; der Speicherort wird zugeordnet.
+- **Abruf:** tatsächliche Nutzung wird registriert und kann die Aktivierungspriorität zeitlich begrenzt erhöhen.
+- **Abklingen:** längere Nichtnutzung senkt die unmittelbare Abrufpriorität, nicht den Erhaltungswert und nicht den Wissensstatus.
+- **Rückholung:** relevante, selten genutzte oder archivierte Informationen können bei einer Frage oder Situation erneut aktiviert werden.
+- **Neubewertung:** nach einer Prüfung oder Nutzung kann die Zuordnung angepasst werden; Änderungen bleiben nachvollziehbar.
+
+Archivierung ist dabei eine Änderung der aktiven Verfügbarkeit, keine Vernichtung des Wissens.
+
+## 9. Drei Aktivierungswege: bisher rekonstruierbarer Stand
+
+Das übermittelte frühere Protokoll beschreibt mindestens drei unterschiedliche Aktivierungswege. Sie dürfen nicht zu einer einzigen Abrufregel zusammengezogen werden.
+
+### 9.1 Vorläufiger Rückholbereich: „der Prüfling“
+
+Dieser Bereich dient der Prüfung einer konkreten Frage, einer neuen Situation oder eines Sachverhalts.
+
+- möglichst breit relevantes Wissen zurückholen;
+- zunächst keine dauerhafte Hochstufung des Aktivierungsgewichts allein durch diesen einmaligen Prüfvorgang;
+- nach Abschluss der Prüfung neu bewerten;
+- bei wiederholtem Bedarf kann Wissen in einen anderen Aktivierungsbereich wechseln.
+
+### 9.2 Ereignisaktivierung: „Ahrtal“
+
+Im übermittelten Auszug ist dieser Aktivierungsweg nur mit der Überschrift „Ereignisaktivierung: Ahrtal“ enthalten; die dazugehörige Erklärung wurde nicht mitübermittelt. Der Name und die Zuordnung werden als vorhandener Begriff bewahrt. Die Funktionsbeschreibung bleibt offen, bis der fehlende Originalteil vorliegt. Keine Ersatzdefinition erfinden.
+
+### 9.3 Dritter Aktivierungsweg
+
+Das frühere Protokoll kündigt drei Aktivierungswege an, der vorliegende Auszug endet jedoch während der Beschreibung des zweiten Weges. Der dritte Weg ist daher noch nicht rekonstruierbar und bleibt offen.
+
+## 10. Verbindung zur Architektur
+
+Die Erinnerungslogik bildet eine Brücke zwischen:
+- Routinebereich im Schädel bzw. unmittelbar verfügbarem Arbeitsgedächtnis;
+- mehrstufigen Speicherbereichen mit unterschiedlichen Zugriffs- und Erhaltungsfunktionen;
+- DOMINO als Struktur für Datensätze, Kategorien, Herkunft, Beziehungen und Handlungsempfehlungen.
+
+DOMINO verwaltet die Identität, Herkunft, Verknüpfungen und Statusinformationen eines Datensatzes. Die Erinnerungs-/Aktivierungslogik bestimmt, wie stark und über welchen Weg er aktuell verfügbar gemacht wird. Ein Archivdatensatz kann somit einen hohen Erhaltungswert, einen niedrigen momentanen Aktivierungswert und weiterhin den Status BESTÄTIGT besitzen.
+
+## 11. Testregeln für die Erinnerungslogik
+
+Im Testzeitraum wird besonders darauf geachtet:
+- ob Grundgewicht und kurzfristige Aktivierung sauber getrennt bleiben;
+- ob wiederholter Abruf die Verfügbarkeit erhöht, ohne Wahrheit oder Belegstatus zu verändern;
+- ob Nichtnutzung die Sofortverfügbarkeit reduziert, ohne wichtige Informationen zu verlieren;
+- ob wichtige, selten gebrauchte Informationen zuverlässig rückholbar bleiben;
+- ob Prüflings-Aktivierung nach Abschluss wieder zurückgenommen bzw. neu bewertet wird;
+- ob Speicherbewegung und Archivierung ohne Informationsverlust funktionieren.
+
+Konkrete Zahlenformeln, Zeitkonstanten, Schwellenwerte und der vollständige Ablauf der drei Aktivierungswege werden erst festgelegt, wenn die früheren Regeln vollständig vorliegen oder ein eigener Test sie begründet.
