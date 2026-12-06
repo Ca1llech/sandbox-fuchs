@@ -1,0 +1,39 @@
+schema_version: "1.0.0"
+object_type: "file_address_and_lifecycle"
+
+object_id: "DOMINO-EFFIZIENZ-001/REC/000001"
+object_type_code: "REC" # REC | CL | LNK | ACT | SRC | TASK | NOTE
+filename: "" # generated from address + dates + classification + lifecycle + note
+
+address:
+  orbit_id: "" # e.g. ORB-C
+  cluster_id: "" # e.g. CL-ZAHN
+  subcategory_id: "" # e.g. UK-BACKENZAHN
+  path: [] # complete ordered category path; deeper levels may be added
+  additional_cluster_refs: [] # cross-links, not duplicate primary addresses
+
+dates:
+  created_at: "" # ISO 8601
+  last_checked_at: null
+  review_due_at: null
+  last_moved_at: null
+  deletion_due_at: null
+  deleted_at: null
+
+classification:
+  code: "N0-R0-B0-O0-W0"
+  revision: 1
+  scope: ""
+  basis_refs: []
+  classified_by: ""
+  classified_at: null
+
+lifecycle:
+  status: "NEW" # NEW | WORK | CHK | HOLD | DUE | DONE | ARCH | DELQ | DELETED
+  deletion_policy: "RETAIN" # RETAIN | DELETE_AFTER_COMPLETION | REVIEW_BEFORE_DELETE
+  deletion_reason: null
+  previous_locations: []
+  events: [] # append-only: timestamp, agent, event, from, to, reason
+
+note: ""
+extensions: {}
