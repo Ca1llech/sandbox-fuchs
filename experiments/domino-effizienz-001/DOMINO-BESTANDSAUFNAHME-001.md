@@ -69,7 +69,21 @@ In dieser Teilprüfung wurde keine Löschung oder inhaltliche Zusammenführung v
 - Grundstandard und Implementierungsplan sind unterschiedliche Dokumenttypen.
 - Ob weitere Dateien in anderen Ordnern inhaltlich überlappen, ist mit dieser Teilprüfung nicht abschließend geprüft.
 
-## 5. Erkenntnis- und Prüfstatus
+## 5. Vorläufige Klassifikation nach Merkmalsachsen
+
+Die bisherige Bestandsaufnahme erhält keine lose Liste von Prüfbereichen. Die Eigenschaften werden künftig direkt im Datensatzstempel über den zentralen Merkmalscode N/R/B/O/W geführt. Die hier folgenden Aussagen sind eine erste Einordnung des geprüften Repository-Bestands, noch keine vollständige Einzelklassifikation aller Datensätze.
+
+| Gegenstand | Erste Einordnung | Begründung |
+|---|---|---|
+| Wölfchen-Beitrag | N+ R0 B+ O+ W? | Original und Auswertung vorhanden; Vorschläge noch nicht praktisch reproduziert; offene Fragen und noch zu prüfende Gegenpositionen bleiben sichtbar |
+| Athyrium-Beitrag | N+ R0 B+ O+ W? | Original und Auswertung vorhanden; Architekturvorschläge noch nicht praktisch reproduziert; Messbarkeit und Wirkungsbezüge offen |
+| Aughra-Antwort | N0 R0 B0 O+ W? | Antwortquelle im geprüften Repository-Bestand nicht gefunden; daher keine inhaltliche Bewertung möglich |
+| Grundstandard 1.0 | N+ R0 B+ O+ W? | Entstehungsquellen verknüpft; noch nicht praktisch getestet; Schemafragen bleiben offen |
+| Implementierungsplan | N+ R0 B+ O+ W0 | Plan und Quellen dokumentiert; Durchführung steht noch aus |
+
+Die Kürzel werden gemäß [DOMINO-KLASSIFIKATION-001](../../schemas/domino/DOMINO-KLASSIFIKATION-001.md) gelesen. `B+` bedeutet hier, dass Quellen für die dokumentierte Entstehung vorhanden sind, nicht dass jede fachliche Aussage bewiesen ist.
+
+## 6. Bisheriger Struktur- und Durchführungstand
 
 | Aussage / Arbeit | Status |
 |---|---|
