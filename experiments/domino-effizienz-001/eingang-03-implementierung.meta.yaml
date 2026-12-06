@@ -1,0 +1,25 @@
+record_id: "DOMINO-EFFIZIENZ-001/REC/000004"
+short_id: "REC-000004"
+title: "DOMINO-IMPLEMENTIERUNG-001 – Übergang von Standardspeicherung zu Kern-Delta"
+created_at: "2026-12-06"
+date_precision: "DAY"
+creator: "Gabi und ChatGPT (gemeinsamer Versuchsaufbau)"
+contributor_group_refs:
+  - "DOMINO-EFFIZIENZ-001/GRP/000001"
+  - "DOMINO-EFFIZIENZ-001/GRP/000002"
+record_class: "IMPLEMENTATION_TEST_PLAN"
+origin_type: "SYNTHESIZED"
+epistemic_status: "VORLAEUFIG"
+workflow_status: "TEST_GEPLANT"
+source_refs:
+  - "experiments/domino-effizienz-001/DOMINO-GRUNDSTANDARD-1.0.md"
+  - "schemas/domino/README.md"
+  - "schemas/domino/cluster.template.yaml"
+  - "schemas/domino/record.template.yaml"
+  - "schemas/domino/link.template.yaml"
+  - "schemas/domino/action.template.yaml"
+related_cluster_refs:
+  - "DOMINO-EFFIZIENZ-001/CL/000001"
+notes:
+  - "Der Trainingsraum verwendet dieselben Grundregeln wie der angestrebte spätere produktive Aufbau."
+  - "Einfachheit, Sparsamkeit, Sicherheit und Übertragbarkeit sind Prüfkriterien, keine bestätigten Eigenschaften."
