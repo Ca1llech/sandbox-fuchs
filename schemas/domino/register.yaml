@@ -1,0 +1,75 @@
+schema_version: "1.0.0"
+project: "DOMINO-EFFIZIENZ-001"
+last_updated: "2026-12-06"
+next_sequence:
+  CL: 2
+  REC: 4
+  LNK: 1
+  ACT: 1
+  GRP: 1
+  CPT: 1
+  PTH: 1
+
+records:
+  - record_id: "DOMINO-EFFIZIENZ-001/REC/000001"
+    title: "Eingang 01 – Wölfchen: Logik, Sicherheit und Fehleranalyse"
+    creator: "Wölfchen"
+    created_at: "2026-12-05"
+    date_precision: "DAY"
+    record_class: "RESEARCH_INPUT"
+    origin_type: "ORIGINAL"
+    epistemic_status: "VORLAEUFIG"
+    workflow_status: "GEPRUEFT"
+    source_refs:
+      - "experiments/domino-effizienz-001/eingang-01-logik-sicherheit.md"
+      - "experiments/domino-effizienz-001/briefing.md"
+    note: "Originaleingang; Analyse und Korrektur im selben Quelldokument. Aussagen sind Vorschläge, keine praktisch validierten Ergebnisse."
+
+  - record_id: "DOMINO-EFFIZIENZ-001/REC/000002"
+    title: "Eingang 02 – Athyrium: Identität, Beziehungen und Wirkungen"
+    creator: "Athyrium"
+    created_at: "2026-12-05"
+    date_precision: "DAY"
+    record_class: "RESEARCH_INPUT"
+    origin_type: "ORIGINAL"
+    epistemic_status: "VORLAEUFIG"
+    workflow_status: "GEPRUEFT"
+    source_refs:
+      - "experiments/domino-effizienz-001/eingang-02-athyrium.md"
+      - "experiments/domino-effizienz-001/briefing.md"
+    note: "Originaleingang; nicht praktisch validiert."
+
+  - record_id: "DOMINO-EFFIZIENZ-001/REC/000003"
+    title: "DOMINO-Grundstandard 1.0"
+    creator: "Gabi und ChatGPT (gemeinsamer Entwurf)"
+    created_at: "2026-12-06"
+    date_precision: "DAY"
+    record_class: "ARCHITECTURE_STANDARD_DRAFT"
+    origin_type: "SYNTHESIZED"
+    epistemic_status: "VORLAEUFIG"
+    workflow_status: "ABGESCHLOSSEN"
+    source_refs:
+      - "experiments/domino-effizienz-001/README.md"
+      - "experiments/domino-effizienz-001/auswertung-und-messprotokoll.md"
+      - "experiments/domino-effizienz-001/eingang-01-logik-sicherheit.md"
+      - "experiments/domino-effizienz-001/eingang-02-athyrium.md"
+    note: "Erstfassung des Arbeitsstandards; durch künftige Tests erweiterbar."
+
+clusters:
+  - cluster_id: "DOMINO-EFFIZIENZ-001/CL/000001"
+    short_id: "CL-000001"
+    name: "DOMINO-ARCHITEKTUR-GRUNDLAGEN"
+    description: "Datensätze zu Identität, Beziehungen, Wirkungen, Herkunft, Verdichtung und Kontinuität."
+    record_refs:
+      - "DOMINO-EFFIZIENZ-001/REC/000001"
+      - "DOMINO-EFFIZIENZ-001/REC/000002"
+      - "DOMINO-EFFIZIENZ-001/REC/000003"
+    data_link_refs: []
+    action_refs: []
+    cluster_link_refs: []
+    version: "1.0.0"
+    status: "ACTIVE"
+
+actions: []
+links: []
+groups: []
