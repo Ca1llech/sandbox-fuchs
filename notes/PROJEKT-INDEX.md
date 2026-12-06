@@ -153,3 +153,12 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [Stempel/Metadaten zum Implementierungsversuch](../experiments/domino-effizienz-001/eingang-03-implementierung.meta.yaml)
 
 **Status:** TEST_GEPLANT. Einfachheit, Sparsamkeit, Sicherheit und Übertragbarkeit sind Prüfkriterien. Noch keine dieser Eigenschaften ist durch diesen Versuchsplan allein nachgewiesen. Der Originalinhalt bleibt vom Kern-Delta getrennt; der Anker belegt die ursprüngliche Aufzeichnung, nicht automatisch deren Wahrheit.
+
+
+## Permanente DOMINO-Routine: Dubletten- und Redundanzprüfung
+
+**Stand 2026-12-06:** Als wiederkehrender Bestandteil jedes neuen Eingangs und jeder Umstrukturierung festgelegt; ergänzend turnusmäßige Bestandsprüfung.
+
+- [DOMINO-ROUTINE-001 – Dubletten- und Redundanzprüfung](../schemas/domino/DOMINO-ROUTINE-001-DUBLETTENPRUEFUNG.md)
+
+**Schutzprinzip:** Ähnlichkeit ist kein Löschgrund. Eigenständige Quellen, Versionen, Widersprüche und bewusst angelegte Backups bleiben erhalten. Im Trainingsraum wird zunächst logisch bereinigt und rückverfolgbar markiert.
