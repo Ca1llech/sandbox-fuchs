@@ -1,0 +1,34 @@
+schema_version: "1.0.0"
+object_type: "record"
+
+record:
+  record_id: "DOMINO-EFFIZIENZ-001/REC/000001"
+  short_id: "REC-000001"
+  title: ""
+  creator:
+    name: ""
+    system_id: ""
+    creator_type: "PERSON_OR_SYSTEM"
+  created_at: "" # ISO 8601; bei Tagesgenauigkeit YYYY-MM-DD
+  date_precision: "DAY" # DAY | MINUTE | SECOND
+  record_class: "OBSERVATION" # OBSERVATION | HYPOTHESIS | TEST | PROTOCOL | RESULT | DECISION | NOTE
+  project_group: "DOMINO-EFFIZIENZ-001"
+  group_refs: []
+  origin_type: "ORIGINAL" # ORIGINAL | DERIVED | SYNTHESIZED
+  epistemic_status: "VORLAEUFIG" # BESTAETIGT | VORLAEUFIG | WIDERLEGT | UNGEKLAERT
+  workflow_status: "NEU" # NEU | IN_BEARBEITUNG | GEPRUEFT | ABGESCHLOSSEN | ARCHIVIERT
+  version: "1.0.0"
+  source_refs: [] # unmittelbare Quellen / Bezugsdateien 1. Grades
+  parent_refs: []
+  derived_from: []
+  supersedes: []
+  concept_refs: []
+  valid_from: null
+  valid_until: null
+  uncertainty_note: ""
+  content_location: ""
+  integrity:
+    algorithm: "SHA-256"
+    hash: null # erst nach echter Berechnung eintragen
+    verified_at: null
+  extensions: {}
