@@ -5,6 +5,20 @@ cluster:
   cluster_id: "DOMINO-EFFIZIENZ-001/CL/000001"
   short_id: "CL-000001"
   name: "BEISPIEL"
+  address:
+    orbit_id: ""
+    cluster_id: ""
+    subcategory_id: ""
+    path: []
+  lifecycle:
+    status: "ACTIVE" # ACTIVE | PAUSED | ARCHIVED
+    review_due_at: null
+    last_checked_at: null
+    last_moved_at: null
+    deletion_due_at: null
+    deleted_at: null
+    deletion_policy: "RETAIN"
+    events: [] # append-only
   description: ""
   group_refs: []
   record_refs: []
