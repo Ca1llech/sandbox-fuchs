@@ -145,6 +145,14 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 **Nächster sinnvoller Schritt:** Vorhandene DOMINO-Eingänge vollständig und unverändert gegen das Register prüfen, danach einen kleinen Test mit mehreren Clustern und einer von mehreren Clustern referenzierten Handlungsempfehlung durchführen.
 
 
+## Erste Bestandsaufnahme DOMINO-EFFIZIENZ-001
+
+**Stand 2026-12-06:** Vorhandene Quellen und Struktur erstmals teilweise geprüft. Wölfchen- und Athyrium-Beiträge sind im Repository vorhanden; Aughras Antworttext wurde trotz vorhandenen Fragenkatalogs im geprüften Bestand nicht gefunden. Die separate Clusterdatei wurde mit den bereits registrierten Datensatz- und Gruppenreferenzen synchronisiert.
+
+- [DOMINO-BESTANDSAUFNAHME-001](../experiments/domino-effizienz-001/DOMINO-BESTANDSAUFNAHME-001.md)
+
+**Status:** Teilprüfung dokumentiert. Keine praktische Validierung und keine vollständige Archivprüfung behauptet.
+
 ## DOMINO-IMPLEMENTIERUNG-001: Übergang zu Kern-Delta
 
 **Stand 2026-12-06:** Versuchsplan angelegt. Der Trainingsraum verwendet denselben DOMINO-Grundaufbau wie der angestrebte spätere produktive Einsatz. Geprüft werden die Zuordnung ab dem ersten Eingang, die gemeinsame Einordnung zusammengehörender Protokolle, die Umstrukturierung im laufenden Betrieb und die Rückverfolgbarkeit der verdichteten Kern-Delta-Ansicht.
