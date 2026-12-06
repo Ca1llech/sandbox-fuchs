@@ -83,25 +83,20 @@ Die bisherige Bestandsaufnahme erhält keine lose Liste von Prüfbereichen. Die 
 
 Die Kürzel werden gemäß [DOMINO-KLASSIFIKATION-001](../../schemas/domino/DOMINO-KLASSIFIKATION-001.md) gelesen. `B+` bedeutet hier, dass Quellen für die dokumentierte Entstehung vorhanden sind, nicht dass jede fachliche Aussage bewiesen ist.
 
-## 6. Bisheriger Struktur- und Durchführungstand
+## 6. Bisheriger Struktur- und Durchführungsstand
 
-| Aussage / Arbeit | Status |
-|---|---|
-| Wölfchen hat einen dokumentierten Beitrag geliefert | NACHWEISBAR IM REPOSITORY |
-| Athyrium hat einen dokumentierten Beitrag geliefert | NACHWEISBAR IM REPOSITORY |
-| Aughras Fragenkatalog liegt vor | NACHWEISBAR IM REPOSITORY |
-| Aughras Antworttext liegt im geprüften Bestand vor | NICHT GEFUNDEN |
-| Wölfchen-/Athyrium-Vorschläge sind praktisch validiert | NEIN |
-| DOMINO-Grundstandard ist praktisch validiert | NEIN |
-| Implementierungsversuch wurde durchgeführt | NEIN, derzeit geplant |
-| Clusterregister und separate Clusterdatei stimmen nach Korrektur bei den Referenzen überein | STRUKTURELL ABGEGLICHEN |
+- Die Originaleingänge von Wölfchen und Athyrium sowie das gemeinsame Auswertungsdokument sind im geprüften Repository-Bestand vorhanden.
+- Aughras Fragenkatalog ist vorhanden; der Antworttext wurde in den geprüften Pfaden nicht gefunden.
+- Die Referenzen der separaten Clusterdatei wurden mit dem Register abgeglichen.
+- Die Architekturvorschläge und der Grundstandard sind noch nicht praktisch validiert.
+- Der Implementierungsversuch ist geplant, aber noch nicht durchgeführt.
 
-## 6. Nächster sinnvoller Schritt
+## 7. Nächster sinnvoller Schritt
 
 Die fehlende Aughra-Quelle nach Möglichkeit aus dem ursprünglichen Gespräch übernehmen und unverändert als eigenen Eingang sichern. Danach genügt zunächst ein kleiner Implementierungslauf mit wenigen Datensätzen: Eingang stempeln, Beziehungen setzen, Cluster referenzieren, eine abgeleitete Kern-Delta-Sicht erzeugen und sämtliche Aussagen bis zu ihren Originalquellen zurückverfolgen.
 
 Keine breite Neuordnung des Archivs, keine Löschung und keine Effizienzbehauptung, bevor dieser kleine Lauf tatsächlich durchgeführt und protokolliert wurde.
 
-## 7. Grundsatz für die weitere Arbeit
+## 8. Grundsatz für die weitere Arbeit
 
 Der Originalanker belegt, was überliefert bzw. aufgezeichnet wurde. Er beweist nicht automatisch, dass der Inhalt wahr ist. DOMINO-Ansichten, Zusammenfassungen und Kern-Delta bleiben abgeleitete, regenerierbare Sichten. Unsicherheit, Widerspruch und fehlende Rekonstruierbarkeit müssen sichtbar bleiben.
