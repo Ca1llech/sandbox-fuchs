@@ -3,7 +3,7 @@ project: "DOMINO-EFFIZIENZ-001"
 last_updated: "2026-12-06"
 next_sequence:
   CL: 2
-  REC: 4
+  REC: 5
   LNK: 1
   ACT: 1
   GRP: 6
@@ -55,6 +55,20 @@ records:
       - "experiments/domino-effizienz-001/eingang-02-athyrium.md"
     note: "Erstfassung des Arbeitsstandards; durch künftige Tests erweiterbar."
 
+  - record_id: "DOMINO-EFFIZIENZ-001/REC/000004"
+    title: "DOMINO-IMPLEMENTIERUNG-001 – Übergang von Standardspeicherung zu Kern-Delta"
+    creator: "Gabi und ChatGPT (gemeinsamer Versuchsaufbau)"
+    created_at: "2026-12-06"
+    date_precision: "DAY"
+    record_class: "IMPLEMENTATION_TEST_PLAN"
+    origin_type: "SYNTHESIZED"
+    epistemic_status: "VORLAEUFIG"
+    workflow_status: "TEST_GEPLANT"
+    source_refs:
+      - "experiments/domino-effizienz-001/DOMINO-IMPLEMENTIERUNG-001.md"
+      - "experiments/domino-effizienz-001/eingang-03-implementierung.meta.yaml"
+    note: "Trainings- und Versuchsraum nach denselben Grundregeln wie der angestrebte spätere produktive Aufbau. Einfachheit, Sparsamkeit und Sicherheit sind Prüfkriterien, keine bestätigten Eigenschaften."
+
 clusters:
   - cluster_id: "DOMINO-EFFIZIENZ-001/CL/000001"
     short_id: "CL-000001"
@@ -64,6 +78,7 @@ clusters:
       - "DOMINO-EFFIZIENZ-001/REC/000001"
       - "DOMINO-EFFIZIENZ-001/REC/000002"
       - "DOMINO-EFFIZIENZ-001/REC/000003"
+      - "DOMINO-EFFIZIENZ-001/REC/000004"
     data_link_refs: []
     action_refs: []
     cluster_link_refs: []
