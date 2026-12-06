@@ -1,10 +1,11 @@
-schema_version: "1.0.0"
+schema_version: "1.1.0"
 object_type: "record"
 
 record:
   record_id: "DOMINO-EFFIZIENZ-001/REC/000001"
   short_id: "REC-000001"
   title: ""
+  display_name: "" # optional: title plus current classification code
   creator:
     name: ""
     system_id: ""
@@ -17,6 +18,15 @@ record:
   origin_type: "ORIGINAL" # ORIGINAL | DERIVED | SYNTHESIZED
   epistemic_status: "VORLAEUFIG" # BESTAETIGT | VORLAEUFIG | WIDERLEGT | UNGEKLAERT
   workflow_status: "NEU" # NEU | IN_BEARBEITUNG | GEPRUEFT | ABGESCHLOSSEN | ARCHIVIERT
+  classification:
+    code: "N0-R0-B0-O0-W0"
+    revision: 1
+    classified_at: null
+    classified_by: null
+    scope: ""
+    basis_refs: []
+    note: ""
+    history: [] # frühere Klassifikationsrevisionen append-only erhalten
   version: "1.0.0"
   source_refs: [] # unmittelbare Quellen / Bezugsdateien 1. Grades
   parent_refs: []
