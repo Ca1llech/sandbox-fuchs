@@ -1,0 +1,20 @@
+schema_version: "1.0.0"
+object_type: "cluster"
+cluster:
+  cluster_id: "DOMINO-EFFIZIENZ-001/CL/000001"
+  short_id: "CL-000001"
+  name: "DOMINO-ARCHITEKTUR-GRUNDLAGEN"
+  description: "Datensätze zu Identität, Beziehungen, Wirkungen, Herkunft, Verdichtung und Kontinuität."
+  group_refs: []
+  record_refs:
+    - "DOMINO-EFFIZIENZ-001/REC/000001"
+    - "DOMINO-EFFIZIENZ-001/REC/000002"
+    - "DOMINO-EFFIZIENZ-001/REC/000003"
+  data_link_refs: []
+  action_refs: []
+  cluster_link_refs: []
+  version: "1.0.0"
+  status: "ACTIVE"
+  created_at: "2026-12-06"
+  updated_at: "2026-12-06"
+  extensions: {}
