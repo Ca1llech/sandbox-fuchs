@@ -24,6 +24,17 @@ records:
       - "experiments/domino-effizienz-001/eingang-01-logik-sicherheit.md"
       - "experiments/domino-effizienz-001/briefing.md"
     note: "Originaleingang; Analyse und Korrektur im selben Quelldokument. Aussagen sind Vorschläge, keine praktisch validierten Ergebnisse."
+    display_name: "REC-000001 | N+ R0 B+ O+ W0"
+    classification:
+      code: "N+-R0-B+-O+-W0"
+      revision: 1
+      classified_at: "2026-12-06"
+      classified_by: "ChatGPT / Füchslein"
+      scope: "Herkunft und Dokumentationsstand des Beitrags; keine fachliche Validierung der Vorschläge."
+      basis_refs:
+        - "experiments/domino-effizienz-001/eingang-01-logik-sicherheit.md"
+        - "experiments/domino-effizienz-001/auswertung-und-messprotokoll.md"
+      note: "Originalbeitrag und Auswertung vorhanden; praktische Reproduktion steht aus; offene Prüffragen sind dokumentiert."
 
   - record_id: "DOMINO-EFFIZIENZ-001/REC/000002"
     title: "Eingang 02 – Athyrium: Identität, Beziehungen und Wirkungen"
@@ -38,6 +49,17 @@ records:
       - "experiments/domino-effizienz-001/eingang-02-athyrium.md"
       - "experiments/domino-effizienz-001/briefing.md"
     note: "Originaleingang; nicht praktisch validiert."
+    display_name: "REC-000002 | N+ R0 B+ O+ W0"
+    classification:
+      code: "N+-R0-B+-O+-W0"
+      revision: 1
+      classified_at: "2026-12-06"
+      classified_by: "ChatGPT / Füchslein"
+      scope: "Herkunft und Dokumentationsstand des Beitrags; keine fachliche Validierung der Vorschläge."
+      basis_refs:
+        - "experiments/domino-effizienz-001/eingang-02-athyrium.md"
+        - "experiments/domino-effizienz-001/auswertung-und-messprotokoll.md"
+      note: "Originalbeitrag und Auswertung vorhanden; praktische Reproduktion und Messbarkeit der Wirkungsbezüge stehen aus."
 
   - record_id: "DOMINO-EFFIZIENZ-001/REC/000003"
     title: "DOMINO-Grundstandard 1.0"
@@ -54,6 +76,18 @@ records:
       - "experiments/domino-effizienz-001/eingang-01-logik-sicherheit.md"
       - "experiments/domino-effizienz-001/eingang-02-athyrium.md"
     note: "Erstfassung des Arbeitsstandards; durch künftige Tests erweiterbar."
+    display_name: "REC-000003 | N+ R0 B+ O+ W0"
+    classification:
+      code: "N+-R0-B+-O+-W0"
+      revision: 1
+      classified_at: "2026-12-06"
+      classified_by: "ChatGPT / Füchslein"
+      scope: "Entstehung, Quellenbezug und Prüfstand des Grundstandard-Entwurfs; keine empirische Validierung."
+      basis_refs:
+        - "experiments/domino-effizienz-001/DOMINO-GRUNDSTANDARD-1.0.md"
+        - "experiments/domino-effizienz-001/eingang-01-logik-sicherheit.md"
+        - "experiments/domino-effizienz-001/eingang-02-athyrium.md"
+      note: "Entwurfsweg dokumentiert; Standard noch nicht praktisch validiert; offene Schemafragen bleiben."
 
   - record_id: "DOMINO-EFFIZIENZ-001/REC/000004"
     title: "DOMINO-IMPLEMENTIERUNG-001 – Übergang von Standardspeicherung zu Kern-Delta"
@@ -68,6 +102,17 @@ records:
       - "experiments/domino-effizienz-001/DOMINO-IMPLEMENTIERUNG-001.md"
       - "experiments/domino-effizienz-001/eingang-03-implementierung.meta.yaml"
     note: "Trainings- und Versuchsraum nach denselben Grundregeln wie der angestrebte spätere produktive Aufbau. Einfachheit, Sparsamkeit und Sicherheit sind Prüfkriterien, keine bestätigten Eigenschaften."
+    display_name: "REC-000004 | N+ R0 B+ O+ W0"
+    classification:
+      code: "N+-R0-B+-O+-W0"
+      revision: 1
+      classified_at: "2026-12-06"
+      classified_by: "ChatGPT / Füchslein"
+      scope: "Dokumentations- und Quellenstand des Implementierungsplans; die geplante Durchführung wurde noch nicht ausgeführt."
+      basis_refs:
+        - "experiments/domino-effizienz-001/DOMINO-IMPLEMENTIERUNG-001.md"
+        - "experiments/domino-effizienz-001/eingang-03-implementierung.meta.yaml"
+      note: "Plan und Quellen sind verknüpft; keine Aussage über erfolgreiche Umsetzung oder Effizienz."
 
 clusters:
   - cluster_id: "DOMINO-EFFIZIENZ-001/CL/000001"
