@@ -143,3 +143,13 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 **Status:** Dokumente und Vorlagen im Arbeitsbranch angelegt. Erste drei DOMINO-Datensätze registriert (Wölfchen, Athyrium, Standardentwurf). Cluster CL-000001 angelegt. Keine Prüfsummen erfunden; Hashwerte bleiben offen, bis sie tatsächlich berechnet werden. Praktische Tests von ID-Vergabe, HPR, Referenzauflösung und Auswahlmechanismus stehen noch aus.
 
 **Nächster sinnvoller Schritt:** Vorhandene DOMINO-Eingänge vollständig und unverändert gegen das Register prüfen, danach einen kleinen Test mit mehreren Clustern und einer von mehreren Clustern referenzierten Handlungsempfehlung durchführen.
+
+
+## DOMINO-IMPLEMENTIERUNG-001: Übergang zu Kern-Delta
+
+**Stand 2026-12-06:** Versuchsplan angelegt. Der Trainingsraum verwendet denselben DOMINO-Grundaufbau wie der angestrebte spätere produktive Einsatz. Geprüft werden die Zuordnung ab dem ersten Eingang, die gemeinsame Einordnung zusammengehörender Protokolle, die Umstrukturierung im laufenden Betrieb und die Rückverfolgbarkeit der verdichteten Kern-Delta-Ansicht.
+
+- [Implementierungs- und Versuchsplan](../experiments/domino-effizienz-001/DOMINO-IMPLEMENTIERUNG-001.md)
+- [Stempel/Metadaten zum Implementierungsversuch](../experiments/domino-effizienz-001/eingang-03-implementierung.meta.yaml)
+
+**Status:** TEST_GEPLANT. Einfachheit, Sparsamkeit, Sicherheit und Übertragbarkeit sind Prüfkriterien. Noch keine dieser Eigenschaften ist durch diesen Versuchsplan allein nachgewiesen. Der Originalinhalt bleibt vom Kern-Delta getrennt; der Anker belegt die ursprüngliche Aufzeichnung, nicht automatisch deren Wahrheit.
