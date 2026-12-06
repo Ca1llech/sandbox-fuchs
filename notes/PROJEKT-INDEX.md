@@ -21,6 +21,11 @@ Bei Konflikten gilt nicht die längste oder mehrfach kopierte Passage. Vorrang h
 - [DOMINO-Merkmalscode N/R/B/O/W](../schemas/domino/DOMINO-KLASSIFIKATION-001.md) – zentrale Kennzeichnung von Nachvollziehbarkeit, Reproduzierbarkeit, Beleglage, offenen Punkten und Widersprüchen.
 - [DOMINO-Bestandsaufnahme 001](../experiments/domino-effizienz-001/DOMINO-BESTANDSAUFNAHME-001.md) – erste Quellen- und Strukturprüfung.
 
+## Dateiadresse und Agenten-Lebenszyklus
+
+- [DOMINO-ADRESS-UND-LEBENSZYKLUS-001](../schemas/domino/DOMINO-ADRESS-UND-LEBENSZYKLUS-001.md) – vollständiger Dateiname, Kategoriepfad, Prüfcode, Wiedervorlage, Verschiebung und Löschregeln.
+- [Dateiadress-Vorlage](../schemas/domino/file-address.template.yaml) – maschinenlesbarer Dateikopf.
+
 ## Laufender Ablauf
 Bei jedem bewussten Projektaufruf:
 - zuletzt bekannten Index und Änderungsstand lesen;
