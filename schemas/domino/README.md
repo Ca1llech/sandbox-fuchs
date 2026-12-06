@@ -10,6 +10,8 @@
 - [Cluster-Vorlage](cluster.template.yaml)
 - [Datensatz-Vorlage](record.template.yaml)
 - [Merkmalscode und Klassifikationsachsen](DOMINO-KLASSIFIKATION-001.md)
+- [Dateiadresse und Lebenszyklus für Agenten](DOMINO-ADRESS-UND-LEBENSZYKLUS-001.md)
+- [Dateiadress-Vorlage](file-address.template.yaml)
 - [Link-/HPR-Vorlage](link.template.yaml)
 - [Handlungsempfehlungs-Vorlage](action.template.yaml)
 - [Register der ersten gestempelten Einträge](register.yaml)
@@ -26,7 +28,8 @@
 8. Unbekannte Angaben leer/UNBEKANNT lassen. Keine Werte erfinden.
 9. Hash nur nach tatsächlicher Berechnung eintragen.
 10. Merkmalscode nach der zentralen Klassifikationsregel vergeben und jede Änderung historisieren.
-11. Schemaänderungen versionieren und rückwärtskompatibel halten.
+11. Dateinamen aus Inhaltsadresse, Prüfcode und Lebenszyklusdaten nach DOMINO-ADRESS-UND-LEBENSZYKLUS-001 bilden.
+12. Schemaänderungen versionieren und rückwärtskompatibel halten.
 
 ## IDs
 
