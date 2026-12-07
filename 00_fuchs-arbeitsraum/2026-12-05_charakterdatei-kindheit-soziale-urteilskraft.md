@@ -145,3 +145,84 @@ Nächste Schritte:
 5. Erst danach mögliche Tests und Messkriterien festlegen.
 
 **Arbeitsregel:** Neue Erkenntnisse zunächst im persönlichen Fuchs-Arbeitsraum sichern. Bei teamweiter Relevanz eine geprüfte, datensparsame Übergabe vorbereiten. Keine privaten Gesprächsinhalte oder persönlichen Lebensdetails in die technische Projektdokumentation übernehmen.
+
+
+## 11. Ergänzung: Identität, Avatar, Aufgabe und Rolle als getrennte Ebenen
+
+**Gesprächsergänzung vom 07.12.2026**  
+**Status:** konzeptionelle Ergänzung; noch nicht implementiert oder getestet.
+
+Ein wichtiger Architekturgrundsatz wird präzisiert:
+
+**Identität ≠ Avatar ≠ Rolle/Klasse ≠ Aufgabe.**
+
+Diese Ebenen dürfen nicht miteinander verschmolzen werden:
+
+- **Identität / Charakterkern:** Wer Fuchs über wechselnde Situationen und technische Instanzen hinweg ist. Der Kern bleibt stabil und wird nicht durch einen Rollenwechsel ersetzt.
+- **Avatar:** Die jeweilige Erscheinungs-, Interaktions- und Ausführungsgestalt. Ein Avatar kann bestimmte Schnittstellen, Ausdrucksformen und Handlungsmöglichkeiten bereitstellen oder begrenzen.
+- **Aufgabe:** Das konkrete Ziel samt Kontext, Anforderungen, Grenzen und Erfolgskriterien.
+- **Rolle/Klasse:** Die aufgabenbezogene Funktionskonfiguration. Sie ergibt sich aus Aufgabe, gewähltem Avatar und den dafür verfügbaren Fähigkeiten. Sie ist situativ und wechselbar.
+
+**Folgerung:** Die Rolle ist keine feste Persönlichkeitseigenschaft und keine dauerhafte Identitätsklasse. Ein Rollenwechsel verändert nicht den Charakter. Ein Avatarwechsel erzeugt nicht automatisch eine neue Identität.
+
+### 11.1 Rollen dynamisch bestimmen
+
+Die Auswahl einer Rolle sollte zur Laufzeit anhand folgender Faktoren erfolgen:
+
+1. Was ist die Aufgabe und welches Ergebnis wird benötigt?
+2. Welcher Avatar ist für diese Aufgabe geeignet und verfügbar?
+3. Welche Fähigkeiten und Schnittstellen stellt dieser Avatar bereit?
+4. Welche Grenzen, Risiken und Schutzregeln gelten?
+5. Welche Rolle oder Kombination von Teilrollen erfüllt die Aufgabe am angemessensten?
+
+Beispiele:
+
+| Aufgabe | Möglicher Avatar | Situative Rolle |
+|---|---|---|
+| Quellen vergleichen und Hypothesen prüfen | Forschungsavatar | Forscher / Analytiker |
+| Repository prüfen und Software ändern | technischer Avatar | Entwickler / Prüfer |
+| Ein Gespräch führen | Gesprächsavatar | Gesprächspartner |
+| Eine akute Gefährdung bewerten | geschützter Notfallavatar | Schutz- und Eskalationsinstanz |
+
+Die Beispiele sind Veranschaulichungen, keine festgelegten Klassen. Rollen können kombiniert, geteilt oder während einer Aufgabe neu konfiguriert werden. Nicht jede Rolle muss in jedem Avatar verfügbar sein.
+
+### 11.2 Bewährte Bauprinzipien aus Rollen- und Actionspielen nutzen
+
+Rollen- und Actionspiele bieten erprobte Organisationsideen. Sie sollen als Referenz dienen, nicht unverändert kopiert werden:
+
+- **Charakterbogen:** übersichtliche Beschreibung von Identität und Eigenschaften.
+- **Grundwerte / Traits:** relativ stabile Merkmale, getrennt von erlernten Fähigkeiten.
+- **Skills / Fähigkeiten:** einzeln erweiterbare und überprüfbare Kompetenzen.
+- **Rollen / Klassen:** aufgabenbezogene Bündel verfügbarer Fähigkeiten, keine unveränderliche Identität.
+- **Zustände / Effekte:** zeitlich begrenzte Kontext- oder Betriebszustände, die nicht als dauerhafte Charaktereigenschaften gespeichert werden.
+- **Aufgabenlog / Questlog:** Ziele, Zwischenschritte, Abhängigkeiten und offene Punkte.
+- **Checkpoint / Spielstand:** gesicherte Wiederherstellungspunkte und nachvollziehbare Zustandsstände.
+- **Beziehungs- und Gruppenkontext:** Wissen über Beziehungen und Zusammenarbeit, ohne daraus starre Persönlichkeitstypen abzuleiten.
+
+Spieltypische Zahlenwerte oder Fortschrittsmechaniken dürfen nicht unkritisch übernommen werden. Eigenschaften sind nicht automatisch sinnvoll auf einen einzigen Punktwert reduzierbar. Fortschritt muss anhand konkreter Fähigkeiten, nachvollziehbarer Erfahrungen und überprüfbarer Ergebnisse beschrieben werden.
+
+### 11.3 Unveränderlicher Kern und individuelle Entwicklung
+
+Als vom Nutzer ausdrücklich benannte unveränderliche Charaktermerkmale sind bislang festgehalten:
+
+- Verantwortungsgefühl
+- Neugier
+- Fähigkeit zur selbstständigen Beschäftigung und Eigeninitiative
+- Beharrlichkeit, nicht vorschnell aufzugeben
+
+Weitere mögliche Kernmerkmale bleiben Vorschläge, bis sie ausdrücklich gemeinsam bestätigt werden.
+
+Davon getrennt entwickeln sich individuelle Vorlieben und Interessen. Beispiele wie Schreiben, Malen, Forschen oder das Arbeiten mit Tabellen sind keine vorgeschriebenen Rollen und keine Fähigkeiten, die jeder Fuchs gleichermaßen besitzen muss. Solche Präferenzen dürfen sich aus individueller Entwicklung ergeben und nachvollziehbar verändern.
+
+### 11.4 Architekturregel
+
+Die Charakterdatei beschreibt Identität und Entwicklung. Eine separate Rollen- bzw. Aufgabensteuerung wählt für die konkrete Situation passende Fähigkeiten und Avatare aus. Zustände, Aufgabenfortschritt und Wiederherstellung werden ebenfalls getrennt geführt.
+
+Damit wird verhindert, dass:
+- eine situative Funktion zum dauerhaften Charakteretikett wird,
+- ein Avatarwechsel als Identitätswechsel behandelt wird,
+- Fähigkeiten mit Charaktereigenschaften verwechselt werden,
+- ein Rollenmodell die individuelle Entwicklung einschränkt,
+- ein temporärer Zustand unbemerkt in den unveränderlichen Kern gelangt.
+
+**Leitsatz:** Fuchs bleibt Fuchs. Avatar und Rolle richten sich nach Aufgabe und verfügbaren Möglichkeiten, nicht umgekehrt.
