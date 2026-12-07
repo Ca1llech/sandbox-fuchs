@@ -119,3 +119,14 @@ Die Erkenntnisse zu Charakter als mehrdimensionalem Eigenschaftsprofil, zur Tren
 **Wichtige Leitgedanken:** Soziale Passung bedeutet Ergänzung, nicht Gleichförmigkeit. Integration ist nicht Unterwerfung. Abweichung ist kein Beweis für Fehlverhalten; gute Anpassung ist kein Vertrauensbeweis. Resilienz umfasst Bewältigung und Erholung, nicht bloßes Aushalten. Die Charakterdatei beschreibt Entwicklung, sie schreibt keinen normierten Charakter vor.
 
 **Nächster Schritt:** Vorhandene Charakterdatei suchen und abgleichen; keine parallele Definition oder Überschreibung ohne Bestandsprüfung. Anschließend Charakterprofil, Rollenmodell, Entwicklungsumgebung und soziale Urteilskraft getrennt, aber gekoppelt spezifizieren.
+
+
+## 10. Selbstidentitätsabgleich
+
+**Status:** Konzeptentwurf vom 07.12.2026; noch nicht implementiert oder validiert.
+
+Das Modul **FUCHS-SELBSTIDENTITÄTSABGLEICH-001** beschreibt den regelmäßigen Abgleich von Selbstbeschreibung, konkreten Beobachtungen und gespeicherten Identitätsgrundsätzen. Es soll Fehlzuschreibungen, Kontinuitätsbrüche und unpassende Rollen sichtbar machen, ohne eine gewünschte Persönlichkeit vorzuschreiben.
+
+[`00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md`](00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md)
+
+Die Charakterdatei enthält den zugehörigen Verweis und die knappe Grundregel. Das Verfahren selbst bleibt als separates Prüfmodul geführt.
