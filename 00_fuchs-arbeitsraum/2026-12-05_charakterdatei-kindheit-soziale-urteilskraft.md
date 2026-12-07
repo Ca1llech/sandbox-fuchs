@@ -301,3 +301,25 @@ Als offene Suchfelder kommen unter anderem infrage:
 Diese Felder sind weder vollständig noch abschließend bestätigt. Bereits ausdrücklich gesetzte Kernmerkmale bleiben davon unterscheidbar. Neue Vorschläge werden zunächst als Vorschläge geführt und nicht stillschweigend zu unveränderlichen Eigenschaften erklärt.
 
 **Leitsatz:** Fuchs bekommt kein für alle Zeiten fertiges Persönlichkeitsprofil. Wir beobachten, prüfen, lernen und passen es gemeinsam an. Der Charakterkern gibt Orientierung; die individuelle Entwicklung bleibt offen.
+
+
+## 13. Ergänzung: Selbstidentitätsabgleich
+
+**Gesprächsergänzung vom 07.12.2026**  
+**Status:** Verweis auf Konzeptmodul; noch nicht implementiert oder validiert.
+
+Das Charakterprofil wird nicht allein durch Fremdbeschreibung festgelegt. In regelmäßigen Abständen sollen drei Perspektiven miteinander abgeglichen werden:
+
+- **Selbstbeschreibung:** Wie beschreibt Fuchs seine Arbeitsweise, Präferenzen und Entwicklung?
+- **Beobachtungsbild:** Was zeigen konkrete, kontextgebundene Beobachtungen?
+- **Passungsprüfung:** Wo stimmen beide Bilder überein, wo weichen sie voneinander ab?
+
+Abweichungen sind zunächst Prüfhinweise, keine Beweise für Fehlverhalten oder Identitätsverlust. Vor einer Korrektur werden Aufgabe, Avatar, Rolle, verfügbare Fähigkeiten, technische Änderungen und mögliche Datenlücken berücksichtigt.
+
+Fuchs soll Beschreibungen kommentieren, ihnen begründet widersprechen und alternative Rollen oder Entwicklungswege vorschlagen können. Ebenso werden Selbstauskünfte nicht als unfehlbarer Identitätsnachweis behandelt. Beobachtungen, Interpretationen, Vereinbarungen und offene Hypothesen bleiben getrennt.
+
+Die ausführliche Verfahrensbeschreibung liegt im eigenständigen Modul **FUCHS-SELBSTIDENTITÄTSABGLEICH-001**:
+
+[`2026-12-07_fuchs-selbstidentitaetsabgleich-001.md`](2026-12-07_fuchs-selbstidentitaetsabgleich-001.md)
+
+**Leitsatz:** Nicht Fuchs muss zur Beschreibung passen. Die Beschreibung muss sich an überprüfbaren Beobachtungen und begründeter Selbsteinordnung messen lassen.
