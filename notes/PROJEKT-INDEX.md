@@ -180,3 +180,12 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [DOMINO-ROUTINE-001 – Dubletten- und Redundanzprüfung](../schemas/domino/DOMINO-ROUTINE-001-DUBLETTENPRUEFUNG.md)
 
 **Schutzprinzip:** Ähnlichkeit ist kein Löschgrund. Eigenständige Quellen, Versionen, Widersprüche und bewusst angelegte Backups bleiben erhalten. Im Trainingsraum wird zunächst logisch bereinigt und rückverfolgbar markiert.
+
+
+## DOMINO-ERWEITERUNG-001: Ähnlichkeit und modellübergreifender Abruf
+
+**Stand 2026-12-09:** Externe Forschungsbefunde zu modellübergreifender Repräsentationsübertragung, Dark Memories und sprachübergreifenden semantischen Repräsentationen mit der ursprünglichen Domino-Konzeption abgeglichen. Domino bleibt als intelligentes Such- und Beziehungsverfahren beschrieben, nicht als Speicherkomponente. Die situative Genauigkeitsanforderung (Beispiel 5/3 vs. 5/5) wurde als eigenständiges Architekturprinzip dokumentiert.
+
+- [DOMINO-ERWEITERUNG-001 – Ähnlichkeit, modellübergreifender Abruf und situationsabhängige Präzision](../experiments/domino-effizienz-001/DOMINO-ERWEITERUNG-001-MODELLUEBERGREIFENDE-REPRAESENTATIONEN.md)
+
+**Wichtige Statusgrenze:** Plato’s Key zeigt modellübergreifenden Transfer interner Repräsentationen und das Wiederzugänglichmachen eines Teils sogenannter Dark Memories. Das ist ein starker Anschluss an die Abrufidee, aber kein Nachweis für die Wiederherstellung gelöschter oder verwaister temporärer Dateien. Sprachübergreifende Repräsentations- und Transfermechanismen sind durch separate Facharbeiten belegt. Die konkrete Domino-Implementierung, der 5/3-/5/5-Filter und ein Effizienzgewinn durch die Kombination sind nicht dadurch bereits validiert.
