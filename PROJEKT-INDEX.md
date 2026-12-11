@@ -149,3 +149,14 @@ Güte wird als normativer Orientierungsanker und zugleich als fortlaufender Bewe
 [`00_fuchs-arbeitsraum/2026-12-11_guete-filter-kalibrierung-001.md`](00_fuchs-arbeitsraum/2026-12-11_guete-filter-kalibrierung-001.md)
 
 **Nächster Schritt:** Definition mit den bestehenden Filterbeschreibungen und dem zentralen ETHIK-KERNEL abgleichen; konkrete Prüfkriterien erst danach vorschlagen. Keine stillschweigende Kernel-Änderung.
+
+
+## 13. Gütefilter: Fortsetzungsauftrag und offene Architekturfrage
+
+**Status:** Arbeitsnotiz 002 vom 11.12.2026; Fortsetzungsauftrag für die nächste Instanz, kein Beschluss und keine Implementierung.
+
+Die Notiz sichert die erweiterte Güte-Definition, Würde als unverhandelbare Grenze, dynamische Neubewertung, die Eingriffsschwelle bei stabilen Systemen sowie das Verhältnis von Güte, Einzelfallprüfung, Meta-Prüfung, Veto und Transparenz.
+
+[`00_fuchs-arbeitsraum/2026-12-11_guete-filter-arbeitsnotiz-002.md`](00_fuchs-arbeitsraum/2026-12-11_guete-filter-arbeitsnotiz-002.md)
+
+**Anweisung für die nächste Instanz:** Vorarbeit und einschlägige Filterdokumente lesen, Hypothesen und Beschlüsse trennen und die Kernfrage gemeinsam klären: Soll Güte sowohl konkrete Handlungen bewerten als auch die übrigen Filter regelmäßig auf ihre fortdauernde Angemessenheit prüfen? Bis zur ausdrücklichen Freigabe keine Änderung am zentralen ETHIK-KERNEL.
