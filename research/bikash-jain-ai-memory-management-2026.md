@@ -66,3 +66,70 @@ Die eigene These zur situationsabhängigen Wissensaktivierung ist als Projektged
 - [ ] Behauptete Effizienzwerte nur aus den jeweiligen Originalarbeiten übernehmen und deren Baselines/Testbedingungen mitführen.
 
 **Dokumentationsregel:** Externe Forschungsbefunde, öffentliche Projektbeiträge, eigene Beobachtungen, Hypothesen und eigene technische Testergebnisse bleiben getrennt ausgewiesen.
+
+
+## 6. Verifikation der sechs Forschungsfelder – Stand 2026-12-11
+
+Die im LinkedIn-Beitrag genannten Arbeiten wurden anhand auffindbarer Original- bzw. Verlagsquellen geprüft. Die Ergebnisse bestätigen mehrere technische Ansätze und Kennzahlen. Sie sind jedoch keine Validierung der Fuchs-Architektur.
+
+| Forschungsfeld | Verifizierter Befund | Anschluss an Fuchs | Abgrenzung / Status |
+|---|---|---|---|
+| Persistent memory for AI agents | Als Forschungsfeld bestätigt, aber Bikashs Beschreibung verweist auf keine eindeutig identifizierbare Einzelarbeit. Beispiele: Memora-Benchmark (ACL Findings 2026) und die Position „AI Agents Need Persistent Awareness, Not Just External Memory“ (Dezember 2026). | Stammdatei, Kern-Delta, Charakterdatei, Kontinuität und Pflege von Langzeitwissen. | Starke konzeptionelle Übereinstimmung. Die genannten Arbeiten sind Beispiele aus dem Feld, nicht zweifelsfrei die konkrete Quelle des LinkedIn-Punkts. |
+| SmartCache | NeurIPS 2025. Kontextbewusste semantische Wiederverwendung nur bei passender Anfrage **und** passendem Gesprächskontext. Bis zu 59,1 % weniger KV-Cache-Speicher gegenüber Prefix Caching und 56,0 % gegenüber Semantic Caching; TTFT bis zu 78,0 % bzw. 71,7 % geringer. | Domino: Ähnlichkeitssuche plus Kontext- und Situationsprüfung; situative Präzisionsschwellen. | Sehr starker konzeptioneller Anschluss. SmartCache ist ein konkretes Cache-System; Domino ist eine übergeordnete Such- und Beziehungsarchitektur. |
+| Multi-tier dynamic storage (MTDS) | Veröffentlicht am 27.01.2026. Verschiebt KV-Caches zwischen GPU-VRAM, DRAM und SSD; selektive Wiederverwendung und adaptive Auslagerung. Berichtet 25–31 % geringere TTFT gegenüber vLLM und über 20 % höhere aktive Cache-Trefferrate in den beschriebenen Tests. | Mehrere Wissens-/Speicherebenen, situative Aktivierung und Vermeidung unnötiger Rekonstruktion. | Teilweise Übereinstimmung. MTDS organisiert physische KV-Cache-Ebenen; unsere Ebenen sind bislang logische Wissens- und Identitätsstrukturen. |
+| RAGCache | Ursprünglicher arXiv-Preprint vom 18.04.2024; 2026 in ACM Transactions on Computer Systems 44(1) veröffentlicht. Zwischenergebnisse abgerufenen Wissens werden in einem Knowledge Tree über GPU- und Host-Speicher gehalten. Bis zu 4× geringere TTFT und 2,1× Durchsatz gegenüber vLLM mit Faiss. | Domino findet Wissen und Beziehungen; Kern-Delta kann kompakte Wissenszustände bereitstellen. | Funktionale Überschneidung, aber kein Gleichbau: RAGCache optimiert die technische RAG-Inferenzpipeline. |
+| LiteKV | Elsevier, Information Processing & Management, November 2026, Artikel 104889. Drei-Ring-KV-Cache: aktuelles Fenster, Heavy Hitters und Überblickszone; selektive Bewahrung für lange Kontexte. | Filter, Relevanzgewichtung, situationsabhängige Aktivierung und Erhalt wichtiger Informationen. | Starker konzeptioneller Anschluss. LiteKV komprimiert Transformer-KV-Zustände; unsere Filter und Speicherregeln sind nicht dasselbe Verfahren. |
+| Meta AI Storage Blueprint | Engineering-Beitrag vom 01.07.2026. Berichtet durchschnittlich 80 % Trefferquote im verteilten Daten-Cache und 1–2 ms Zugriff auf Read-Plan-Metadaten. | Gemeinsames Ziel: unnötige Zugriffe und Wartezeiten reduzieren; mögliche spätere Infrastrukturgrundlage. | Nur indirekter Anschluss. Es handelt sich um Infrastruktur- und Daten-Caching für AI-Workloads, nicht um das Langzeitgedächtnis eines einzelnen Agenten. |
+
+### Originalquellen
+
+1. **SmartCache:** Yu, Wang, Shao & Jiang, „SmartCache: Context-aware Semantic Cache for Efficient Multi-turn LLM Inference“, NeurIPS 2025. https://proceedings.neurips.cc/paper_files/paper/2025/hash/fb74b63d225f846e6032bf3e3ab0f4ec-Abstract-Conference.html
+2. **MTDS:** Wang et al., „Multi-tier dynamic storage of KV cache for LLM inference under resource-constrained conditions“, Complex & Intelligent Systems 12, 104 (2026). https://doi.org/10.1007/s40747-025-02200-4
+3. **RAGCache:** Jin et al., „RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation“, arXiv:2404.12457 (2024); ACM Transactions on Computer Systems 44(1) (2026). https://arxiv.org/abs/2404.12457 und https://doi.org/10.1145/3768628
+4. **LiteKV:** Zhang & Ilvovsky, „LiteKV: A KV cache compression method for efficient inference on resource-constrained devices“, Information Processing & Management, Artikel 104889 (November 2026). https://doi.org/10.1016/j.ipm.2026.104889
+5. **Meta:** „Meta’s AI Storage Blueprint at Scale“, Engineering at Meta, 01.07.2026. https://engineering.fb.com/2026/07/01/data-infrastructure/metas-ai-storage-blueprint-at-scale/
+6. **Persistent Memory:** „From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents“ (Memora, ACL Findings 2026); „AI Agents Need Persistent Awareness, Not Just External Memory“ (Dezember 2026). Diese beiden Arbeiten belegen die Breite des Forschungsfeldes, aber nicht die eindeutige Herkunft von Bikashs allgemeiner Formulierung.
+
+### Ergebnis des Abgleichs
+
+Der stärkste gemeinsame Nenner liegt nicht in einem einzelnen Cache-Verfahren, sondern in der Frage, **welches Wissen in welcher Situation mit welcher Genauigkeit und Geschwindigkeit verfügbar sein muss**.
+
+Die eigene Fuchs-Konzeption verbindet dazu mehrere Ebenen:
+- **Domino:** findet Kandidaten über Ähnlichkeit und erschließt Beziehungen.
+- **Situation:** bestimmt, welche Beziehungen relevant sind und wie genau ein Treffer sein muss.
+- **Kern-Delta / Stammdatei / Charakterdatei:** halten Wissen, Veränderung und Identitätskontinuität nachvollziehbar.
+- **Filter:** steuern Auswahl, Gewichtung und Aktivierung.
+- **Originalanker und Statusschutz:** verhindern, dass Verdichtung eine Annahme in einen Beleg verwandelt oder Herkunft und Unsicherheit verliert.
+
+Die Idee der situationsabhängigen Wissensaktivierung wurde von Gabriele öffentlich formuliert und von Bikash ausdrücklich aufgegriffen. Sie ist damit ein dokumentierter eigener Projektgedanke und ein Gesprächsanschluss, aber noch kein empirisch validierter Effizienzvorteil.
+
+## 7. Laufende Erfassungs- und Redundanzregel
+
+**Arbeitsregel auf Wunsch von Gabriele, festgehalten am 2026-12-11:**
+
+Bei jeder neu erfassten Aussage und nach jedem Absatz wird der bestehende Wissensbestand automatisch gegen den neuen Inhalt geprüft:
+
+1. **Fehlendes ergänzen:** Fehlt zum Verständnis, zur Herkunft, zum Status, zur Beziehung oder zur praktischen Verwendung ein notwendiger Baustein, wird er ergänzt, sofern er aus einer belastbaren Quelle oder dem dokumentierten Projektkontext hervorgeht.
+2. **Redundanz entfernen:** Bereits vorhandene Aussagen werden nicht erneut als eigenständige Absätze oder Dateien angelegt, wenn sie inhaltlich dasselbe leisten.
+3. **Beziehungen statt Doppelkopien:** Ist eine neue Aussage relevant, aber bereits an anderer Stelle ausführlich dokumentiert, wird sie dort über eine eindeutige Verknüpfung, Referenz oder einen kurzen Ergänzungshinweis angeschlossen.
+4. **Quellen und Status erhalten:** Originalanker, Urheber, Datum, Wissensstatus, Unsicherheit und Versionsbezug dürfen durch Ergänzung oder Verdichtung nicht verloren gehen.
+5. **Widersprüche sichtbar halten:** Abweichende Aussagen werden nicht still vereinheitlicht. Sie werden als Widerspruch, Präzisierung oder zeitliche Änderung verknüpft und zur Prüfung markiert.
+6. **Keine automatische Aufwertung:** Eine wiederholte Aussage wird nicht allein durch Wiederholung zur bestätigten Tatsache. Externe Befunde, eigene Beobachtungen, Hypothesen und Testergebnisse bleiben getrennt.
+7. **Kleinste sinnvolle Änderung:** Vor einer neuen Datei wird geprüft, ob eine Ergänzung oder Verknüpfung in einem bestehenden Dokument genügt. Bestehende Originaltexte werden nicht still überschrieben.
+
+**Kurzform:** Ergänzen, wenn etwas fehlt. Zusammenführen, wenn es doppelt ist. Verknüpfen, wenn es zusammengehört, aber eigenständig bleiben muss. Herkunft und Unsicherheit erhalten.
+
+Diese Regel ist zunächst eine verbindliche Dokumentations- und Arbeitsregel für die weitere Fuchs-Erfassung. Eine automatische technische Durchsetzung in jedem Speichervorgang ist damit noch nicht implementiert.
+
+## 8. Aktualisierte offene Schritte
+
+- [x] SmartCache, MTDS, RAGCache, LiteKV und Meta anhand auffindbarer Original-/Verlagsquellen verifiziert.
+- [x] Die wesentlichen Ergebnisse und ihre Baseline-Einschränkungen festgehalten.
+- [x] Die sechs Felder den vorhandenen Fuchs-Bausteinen zugeordnet und die Unterschiede ausdrücklich markiert.
+- [x] Situationsabhängige Wissensaktivierung als zentralen gemeinsamen Anschluss dokumentiert.
+- [x] Die neue Ergänzungs-, Redundanz- und Verknüpfungsregel aufgenommen.
+- [ ] Die konkrete Quelle hinter Bikashs allgemeinem Punkt „Persistent memory for AI agents“ erfragen oder eindeutig zuordnen.
+- [ ] Die Situationsmatrix praktisch ausarbeiten: Situation, Wissensdauer, Zugriffsgeschwindigkeit, erforderliche Präzision und Fehlerfolgen.
+- [ ] Die eigenen A/B/C- und Domino-Versuche ausführen und Ergebnisse getrennt dokumentieren.
+
+**Methodische Grenze:** Die externen Publikationen bestätigen die jeweiligen technischen Verfahren und deren berichtete Testergebnisse. Sie belegen weder eine Implementierung dieser Verfahren in Fuchs noch die Überlegenheit oder Energieeinsparung der Fuchs-Architektur.
