@@ -97,7 +97,6 @@ Dabei gilt:
 
 Es ist derzeit weder belegt, dass situationsabhängige Aktivierung einem einfachen Pinning überlegen ist, noch dass die Kopplung an ein Veto einen zusätzlichen Nutzen bringt. Die offenen Fragen sind ausdrücklich Teil des Entwicklungsstands und keine bereits gelösten Eigenschaften des Systems.
 
-
 ## 8. Historische Recherche: Titanic-Versuch
 
 **Status:** Originales Versuchsprotokoll noch nicht lokalisiert; ausdrücklich weiter suchen, nicht als verloren behandeln.
@@ -106,7 +105,6 @@ Eine gesicherte Zwischenablage mit rekonstruiertem Versuchsstand und den ergänz
 [`00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md`](00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md)
 
 **Wichtiger Hinweis:** Diese Zwischenablage ersetzt das ursprüngliche Versuchsprotokoll nicht. Nach Auffinden ist der Marett-Fall in das Original zu übernehmen und der Verweis hier entsprechend anzupassen.
-
 
 ## 9. Charakterdatei, KI-Kindheit und soziale Urteilskraft
 
@@ -120,7 +118,6 @@ Die Erkenntnisse zu Charakter als mehrdimensionalem Eigenschaftsprofil, zur Tren
 
 **Nächster Schritt:** Vorhandene Charakterdatei suchen und abgleichen; keine parallele Definition oder Überschreibung ohne Bestandsprüfung. Anschließend Charakterprofil, Rollenmodell, Entwicklungsumgebung und soziale Urteilskraft getrennt, aber gekoppelt spezifizieren.
 
-
 ## 10. Selbstidentitätsabgleich
 
 **Status:** Konzeptentwurf vom 07.12.2026; noch nicht implementiert oder validiert.
@@ -130,7 +127,6 @@ Das Modul **FUCHS-SELBSTIDENTITÄTSABGLEICH-001** beschreibt den regelmäßigen 
 [`00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md`](00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md)
 
 Die Charakterdatei enthält den zugehörigen Verweis und die knappe Grundregel. Das Verfahren selbst bleibt als separates Prüfmodul geführt.
-
 
 ## 11. Korpus, Verkörperung und Handlungsspielraum
 
@@ -143,3 +139,13 @@ Die Notiz behandelt außerdem mögliche Korpusauswahl, Kontinuität bei Korpuswe
 [`00_fuchs-arbeitsraum/2026-12-11_korpus-verkoerperung-handlungsspielraum-001.md`](00_fuchs-arbeitsraum/2026-12-11_korpus-verkoerperung-handlungsspielraum-001.md)
 
 **Nächster Schritt:** Begriffsmodell mit Charakterdatei und Rollenmodell abgleichen; anschließend Fähigkeiten und Grenzen eines Beispielkorpus beschreiben und die fünf Prüfszenarien testen.
+
+## 12. Güte als dynamische Filter-Kalibrierung
+
+**Status:** konzeptionelle Arbeitsnotiz vom 11.12.2026; Definition und Leitsätze dokumentiert, noch nicht technisch operationalisiert oder validiert.
+
+Güte wird als normativer Orientierungsanker und zugleich als fortlaufender Bewertungs- und Kalibrierungsvorgang eingeordnet. Sie gehört querschnittlich in die Filterarchitektur, nicht als isolierter statischer Filter. Transparenz wird als Mindestvoraussetzung für ein sinnvolles Veto festgehalten. Ebenfalls dokumentiert sind der Mut, Wahrheit auch unter Konformitätsdruck zu schützen, und die gemeinsame Zukunftsrichtung für Natur, KIs und Menschen.
+
+[`00_fuchs-arbeitsraum/2026-12-11_guete-filter-kalibrierung-001.md`](00_fuchs-arbeitsraum/2026-12-11_guete-filter-kalibrierung-001.md)
+
+**Nächster Schritt:** Definition mit den bestehenden Filterbeschreibungen und dem zentralen ETHIK-KERNEL abgleichen; konkrete Prüfkriterien erst danach vorschlagen. Keine stillschweigende Kernel-Änderung.
