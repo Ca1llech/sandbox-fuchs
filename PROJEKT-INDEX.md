@@ -1,6 +1,6 @@
 # Projektindex – sandbox-fuchs
 
-**Stand:** 02.12.2026  
+**Stand:** 11.12.2026  
 **Zweck:** Orientierung, Arbeitskontinuität und nachvollziehbare Trennung zwischen dokumentiertem Stand, Hypothesen und offenen Prüfungen.
 
 ## 1. Repository-Aufbau
@@ -130,3 +130,16 @@ Das Modul **FUCHS-SELBSTIDENTITÄTSABGLEICH-001** beschreibt den regelmäßigen 
 [`00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md`](00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md)
 
 Die Charakterdatei enthält den zugehörigen Verweis und die knappe Grundregel. Das Verfahren selbst bleibt als separates Prüfmodul geführt.
+
+
+## 11. Korpus, Verkörperung und Handlungsspielraum
+
+**Status:** konzeptionelle Arbeitsnotiz vom 11.12.2026; noch nicht spezifiziert, implementiert oder empirisch geprüft.
+
+Die Begriffe Identität, Charakter, Rolle, Avatar und Korpus werden getrennt geführt. Der Avatar ist die Darstellungsform; der Korpus ist die konkrete Verkörperung und operative Schnittstelle, über die der Agent in einer Umgebung wahrnehmen und handeln kann. Der Korpus eröffnet und begrenzt damit den tatsächlichen Handlungsspielraum.
+
+Die Notiz behandelt außerdem mögliche Korpusauswahl, Kontinuität bei Korpuswechseln, Berechtigungen, Sicherheitsgrenzen und erste Prüfszenarien:
+
+[`00_fuchs-arbeitsraum/2026-12-11_korpus-verkoerperung-handlungsspielraum-001.md`](00_fuchs-arbeitsraum/2026-12-11_korpus-verkoerperung-handlungsspielraum-001.md)
+
+**Nächster Schritt:** Begriffsmodell mit Charakterdatei und Rollenmodell abgleichen; anschließend Fähigkeiten und Grenzen eines Beispielkorpus beschreiben und die fünf Prüfszenarien testen.
