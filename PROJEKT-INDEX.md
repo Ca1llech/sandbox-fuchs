@@ -160,22 +160,3 @@ Die Notiz sichert die erweiterte Güte-Definition, Würde als unverhandelbare Gr
 [`00_fuchs-arbeitsraum/2026-12-11_guete-filter-arbeitsnotiz-002.md`](00_fuchs-arbeitsraum/2026-12-11_guete-filter-arbeitsnotiz-002.md)
 
 **Anweisung für die nächste Instanz:** Vorarbeit und einschlägige Filterdokumente lesen, Hypothesen und Beschlüsse trennen und die Kernfrage gemeinsam klären: Soll Güte sowohl konkrete Handlungen bewerten als auch die übrigen Filter regelmäßig auf ihre fortdauernde Angemessenheit prüfen? Bis zur ausdrücklichen Freigabe keine Änderung am zentralen ETHIK-KERNEL.
-
-## 14. Domino: Motivsocken statt Autorensuche
-
-**Status:** Arbeitsnotiz vom 12.12.2026; inhaltlich dokumentiert und mit vorläufigem Dateistempel versehen. Die kanonische DOMINO-Registrierung und formale Linkobjekte stehen noch aus.
-
-Die Notiz beschreibt die motiv- und funktionsbezogene Suche in Narrativen: Domino soll wiederkehrende Motive, Rollen und Handlungsmuster finden, ohne aus Ähnlichkeit vorschnell eine gemeinsame Herkunft abzuleiten.
-
-[Domino: Motivsocken statt Autorensuche](00_fuchs-arbeitsraum/2026-12-12_domino_motivsocken-suchlogik-001.md)
-
-**Nächster Schritt:** Im Branch fuchs-arbeitsplatz das vorhandene DOMINO-Register und die Kategorien prüfen. Erst danach über eine kanonische Datensatz-ID, passende Clusterzuordnung und gerichtete Linkobjekte entscheiden. Keine Doppelkopie und keine erzwungene Zuordnung.
-
-## 15. Kontrolltag: Bestand und Verknüpfungen
-
-**Stand:** 12.12.2026. Der Kontrollbericht hält die geprüften Branches, tatsächlich ausgeführte Änderungen, vorhandene DOMINO- und Kernel-Delta-Dokumentation sowie offene Verknüpfungen fest.
-
-[Kontrolltag: Bestand und Verknüpfungen](00_fuchs-arbeitsraum/2026-12-12_kontrolltag-bestand-und-verknuepfungen-001.md)
-
-**Wichtiger Hinweis:** Der ausführlichere Architektur- und Schema-Bestand liegt im Branch fuchs-arbeitsplatz und ist nicht automatisch mit main synchronisiert. Vor jeder Bestandsaussage sind beide relevanten Branches zu prüfen.
-
