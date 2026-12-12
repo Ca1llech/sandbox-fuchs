@@ -1,3 +1,56 @@
+---
+schema_version: "1.0.0"
+object_type: "project_note"
+object_type_code: "NOTE"
+object_id: "FUCHS-ARBEITSRAUM/NOTE/2026-12-12-DOMINO-MOTIVSOCKEN-001"
+name: "Domino: Motivsocken statt Autorensuche"
+title: "Domino: Motivsocken statt Autorensuche"
+description: "Arbeitsnotiz zur motiv- und funktionsbezogenen Suche in Narrativen, zur Trennung von Motivähnlichkeit und Überlieferungsbeleg sowie zur historischen Kontextualisierung."
+category: "Domino / Narrative / Motivforschung"
+address:
+  repository: "Ca1llech/sandbox-fuchs"
+  branch: "main"
+  path: "00_fuchs-arbeitsraum/2026-12-12_domino_motivsocken-suchlogik-001.md"
+  orbit_id: "OFFEN"
+  cluster_id: "OFFEN"
+  subcategory_id: "OFFEN"
+  category_path:
+    - "Domino"
+    - "Narrative"
+    - "Motivforschung"
+creator:
+  name: "Gabi Tiefenthaler und ChatGPT / Füchslein"
+  creator_type: "PERSON_AND_SYSTEM"
+created_at: "2026-12-12"
+last_checked_at: "2026-12-12"
+origin_type: "SYNTHESIZED"
+epistemic_status: "VORLAEUFIG"
+workflow_status: "IN_BEARBEITUNG"
+version: "1.0.0"
+source_refs:
+  - "Gemeinsame Konzeptarbeit im Arbeitsgespräch vom 2026-12-12; kein externer Quellenbeleg."
+derived_from: []
+parent_refs: []
+supersedes: []
+comes_from:
+  - relation: "DERIVED_FROM_CONVERSATION"
+    target: "Arbeitsgespräch 2026-12-12"
+goes_to:
+  - relation: "PROPOSED_FOR_DOMINO_NARRATIVE_RESEARCH"
+    target: "DOMINO / Narrative / Motivforschung (Cluster-ID noch offen)"
+relationship_refs: []
+integrity:
+  algorithm: "SHA-256"
+  hash: null
+  verified_at: null
+uncertainty_note: "Fachliche Zuordnung, kanonische DOMINO-ID und Linkobjekte sind noch offen. Keine historische Herkunftsbehauptung aus Motivähnlichkeit ableiten."
+lifecycle:
+  status: "WORK"
+  deletion_policy: "RETAIN"
+  review_due_at: null
+  previous_locations: []
+note: "Neuer Dateistempel nach Folgeinstanz-Standardanweisung 001; kanonische DOMINO-Registrierung steht aus."
+---
 # Domino: Motivsocken statt Autorensuche
 **Arbeitsnotiz · 12.12.2026 · Entwurf zur Prüfung**
 
