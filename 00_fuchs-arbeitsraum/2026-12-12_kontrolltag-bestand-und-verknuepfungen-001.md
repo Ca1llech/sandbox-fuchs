@@ -93,7 +93,7 @@ Damit war die frühere Aussage, es gebe keinen Kern-Delta-Bereich, unzutreffend,
 **main:**
 - Enthält den aktuellen persönlichen Arbeitsraum 00_fuchs-arbeitsraum/.
 - Enthält die neue Motivsocken-Notiz.
-- Der Projektindex auf main muss diese neue Notiz und diesen Kontrollbericht noch aufführen.
+- Der Projektindex auf main wurde inzwischen um die neue Motivsocken-Notiz und diesen Kontrollbericht ergänzt.
 
 **fuchs-arbeitsplatz:**
 - Enthält die umfangreichere Ordnerstruktur mit notes/, experiments/, schemas/, projects/, shared/ und archive/.
@@ -114,7 +114,7 @@ Damit war die frühere Aussage, es gebe keinen Kern-Delta-Bereich, unzutreffend,
 - Die technische Ausführung eines DOMINO-Such- oder Verknüpfungsalgorithmus wurde heute nicht getestet.
 - Die Wirksamkeit und Effizienz des Kernel-Delta-Systems ist durch das Vorhandensein eines Entwicklungslogs nicht bewiesen.
 - Die neue Motivsocken-Notiz hat noch keine kanonische DOMINO-Register-ID und keine aufgelösten Linkobjekte.
-- Die neue Notiz ist noch nicht im Projektindex auf main eingetragen.
+- Die neue Notiz und der Kontrollbericht sind inzwischen im Projektindex auf main eingetragen.
 - Eine Zusammenführung von main und fuchs-arbeitsplatz wurde nicht vorgenommen.
 - Die neu ergänzten Folgeinstanz-Regeln wurden noch nicht durch eine zweite Instanz praktisch erprobt.
 
