@@ -1,9 +1,26 @@
-schema_version: "1.0.0"
+schema_version: "1.1.0"
 object_type: "file_address_and_lifecycle"
+
+name: "" # eindeutiger Dateiname / Anzeigename
+description: ""
 
 object_id: "DOMINO-EFFIZIENZ-001/REC/000001"
 object_type_code: "REC" # REC | CL | LNK | ACT | SRC | TASK | NOTE
 filename: "" # generated from address + dates + classification + lifecycle + note
+
+category:
+  category_id: ""
+  category_name: ""
+  parent_category_id: null
+
+provenance:
+  created_by: ""
+  source_refs: [] # unmittelbare Quellen / kommt von
+  derived_from: [] # Ableitungsursprünge
+
+relations:
+  incoming_link_refs: [] # eingehende Linkobjekte: andere Objekte verweisen auf diese Datei
+  outgoing_link_refs: [] # ausgehende Linkobjekte: diese Datei verweist auf Ziele
 
 address:
   orbit_id: "" # e.g. ORB-C
