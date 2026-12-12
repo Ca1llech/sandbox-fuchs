@@ -1,10 +1,16 @@
-schema_version: "1.1.0"
+schema_version: "1.2.0"
 object_type: "record"
 
 record:
   record_id: "DOMINO-EFFIZIENZ-001/REC/000001"
   short_id: "REC-000001"
   title: ""
+  name: "" # eindeutiger Name; title bleibt für bestehende Leser erhalten
+  description: ""
+  category:
+    category_id: ""
+    category_name: ""
+    parent_category_id: null
   display_name: "" # optional: title plus current classification code
   creator:
     name: ""
@@ -28,7 +34,9 @@ record:
     note: ""
     history: [] # frühere Klassifikationsrevisionen append-only erhalten
   version: "1.0.0"
-  source_refs: [] # unmittelbare Quellen / Bezugsdateien 1. Grades
+  source_refs: [] # unmittelbare Quellen / kommt von
+  incoming_link_refs: [] # Linkobjekte, die auf diesen Datensatz zeigen
+  outgoing_link_refs: [] # Linkobjekte, die von diesem Datensatz ausgehen
   parent_refs: []
   derived_from: []
   supersedes: []
