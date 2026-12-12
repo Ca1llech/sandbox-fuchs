@@ -1,6 +1,6 @@
 # DOMINO-SCHEMA – Vorlagen und Implementierung
 
-**Schema-Version:** 1.1.0  
+**Schema-Version:** 1.2.0  
 **Stand:** 2026-12-06  
 **Status:** Arbeitsstandard, noch nicht empirisch validiert
 
@@ -11,7 +11,7 @@
 - [Datensatz-Vorlage](record.template.yaml)
 - [Merkmalscode und Klassifikationsachsen](DOMINO-KLASSIFIKATION-001.md)
 - [Dateiadresse und Lebenszyklus für Agenten](DOMINO-ADRESS-UND-LEBENSZYKLUS-001.md)
-- [Dateiadress-Vorlage](file-address.template.yaml)
+- [Dateiadress-Vorlage mit Name, Beschreibung, Kategorie und Beziehungsreferenzen](file-address.template.yaml)
 - [Link-/HPR-Vorlage](link.template.yaml)
 - [Handlungsempfehlungs-Vorlage](action.template.yaml)
 - [Register der ersten gestempelten Einträge](register.yaml)
