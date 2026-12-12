@@ -111,7 +111,7 @@ Für länger laufende Komponenten wie Kernel Delta führen wir einen fortlaufend
 
 ## 10. Instanzaufträge: ein Eintrag, mehrere Prüfreiter
 
-**Arbeitsregel, ab 2026-12-12 vorgeschlagen:** Es gibt keine dauerhafte allgemeine Folgeinstanz-Standardanweisung und keine dauerhaften Einzeldateien pro Auftrag. Jede neue Instanz erhält im aktuellen Gespräch eine kurze, auf ihre konkrete Aufgabe zugeschnittene Anweisung. Der Auftrag und seine Prüfung werden in diesem bestehenden Protokoll bzw. im bereits zuständigen Fachlog fortgeschrieben.
+**Ab 2026-12-12 geltende Arbeitsregel:** Es gibt keine dauerhafte allgemeine Folgeinstanz-Standardanweisung und keine dauerhaften Einzeldateien pro Auftrag. Jede neue Instanz erhält im aktuellen Gespräch eine kurze, auf ihre konkrete Aufgabe zugeschnittene Anweisung. Der Auftrag und seine Prüfung werden in diesem bestehenden Protokoll bzw. im bereits zuständigen Fachlog fortgeschrieben.
 
 Ein Auftrag erhält einen datierten Abschnitt mit diesen Reitern:
 - **AUFTRAG:** Kennung, Datum, beauftragte Instanz und konkrete Aufgabe.
@@ -158,7 +158,7 @@ Bestand, Branches, Übergaberegeln und heutige Änderungen prüfen. Redundante E
 **TEILWEISE BESTÄTIGT:** Die vorhandenen Protokolle und Branch-Trennung sind belegt. Der konsolidierte Instanzablauf ist als Arbeitsregel dokumentiert, aber noch nicht im Folgeinstanz-Test erprobt. Es wurde kein automatisches Zusammenführen der Branches vorgenommen.
 
 ### OFFEN / NÄCHSTER SCHRITT
-1. Die Folgeinstanz-Standardanweisung und die separate Aufgabenvorlage aus der gemeinsamen Ablage entfernen; den kompakten Ablauf im Startschlüssel verankern.
-2. Die nächste Instanz erhält eine konkrete Anweisung und prüft diesen Eintrag unabhängig.
-3. Erst nach dieser Gegenprüfung den Ablauf als praktisch erprobt markieren.
+1. **ERLEDIGT:** Die separate Folgeinstanz-Standardanweisung und die Aufgabenvorlage wurden aus TEAM-SANDBOX entfernt. Der kompakte Ablauf steht im Startschlüssel.
+2. **ERLEDIGT:** Die beiden temporären Einzelnotizen vom 12.12. wurden in die vorhandenen Fachprotokolle überführt und anschließend entfernt.
+3. **OFFEN:** Die nächste Instanz erhält eine konkrete Anweisung und prüft diesen Eintrag unabhängig. Erst danach gilt der neue Ablauf als praktisch erprobt.
 4. Die beiden Arbeitsbranches weiterhin getrennt behandeln, bis eine bewusste Abgleichentscheidung getroffen wird.
