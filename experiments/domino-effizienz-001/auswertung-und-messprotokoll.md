@@ -179,3 +179,40 @@ Neben der Frage, ob das übernehmende System zu vergleichbaren Schlussfolgerunge
 Vor der Verdichtung werden erwartete Beziehungen und Wirkungen unabhängig festgehalten. Nach dem Transfer werden die Ergebnisse gegen diese Referenz und den unveränderten Originalanker geprüft. Gleiche Schlussfolgerungen allein gelten nicht als ausreichender Erfolgsnachweis.
 
 **Status:** Architekturhypothese und Pilotdesign-Ergänzung; noch nicht implementiert oder ausgeführt.
+
+## K. 2026-12-12 – Domino-Suchlogik: Motivsocken statt Autorensuche
+
+**Status:** Arbeitsannahme / noch nicht praktisch getestet.
+
+### Leitgedanke
+
+Domino sucht bei Narrativen zunächst wiederkehrende Motive und Funktionsmuster, nicht automatisch Autorinnen, Autoren oder eine einzige Ursprungsquelle. Arbeitsbegriff: Eine „Socke“ ist ein wiedererkennbares Motiv bzw. narratives Bauteil, etwa „Hexe frisst Kinder“.
+
+### Suchrichtungen
+- gleiche oder ähnliche Motive;
+- verwandte Handlungsstrukturen und Rollen;
+- ähnliche narrative Funktionen;
+- wiederkehrende emotionale Konstellationen und implizite Handlungsorientierungen;
+- mögliche historische Erfahrungsräume;
+- Varianten, Überlieferungswege und kulturelle Umformungen, soweit dafür Belege vorliegen.
+
+### Drei strikt getrennte Befundarten
+1. **Motivähnlichkeit:** zwei Erzählungen enthalten ein ähnliches Motiv.
+2. **Funktionsähnlichkeit:** das Motiv erfüllt in beiden Erzählungen eine ähnliche narrative oder soziale Funktion.
+3. **Historische / überlieferungsgeschichtliche Beziehung:** ein Zusammenhang wird durch Quellen, Datierung oder nachvollziehbare Überlieferungswege gestützt.
+
+Motivähnlichkeit allein beweist weder gemeinsame Herkunft noch direkte Abstammung.
+
+### Historischer Erfahrungsraum statt voreiliger Ursprungsthese
+
+Beispiel Hänsel und Gretel: Grimmelshausens *Simplicissimus* erwähnt das Märchen nicht. Der Roman beschreibt jedoch eine Lebenswelt des Dreißigjährigen Krieges, in der Erfahrungen wie Hunger, Gewalt, Unsicherheit und die Gefährdung von Kindern einen plausiblen Erfahrungsraum für entsprechende Erzählmotive bilden. Das ist ein Recherchehinweis, kein Beweis für Entstehungszeit oder Ursprung des Märchens.
+
+Bei der Recherche sind daher mindestens zu unterscheiden: Alter einzelner Motive, Entstehung bzw. Zusammenfügung einer konkreten Erzählfassung, mündliche Weitergabe und spätere schriftliche Aufzeichnung/Bearbeitung.
+
+### Quellen- und Statushygiene
+- Quelle, Motivbeschreibung, Funktionsanalyse, historischer Kontext und Hypothese getrennt halten.
+- Jede Aussage erhält ihren tatsächlichen Erkenntnisstatus: bestätigt, plausibel, offen oder widerlegt.
+- Regionale Vergleiche nur durchführen, wenn sie die konkrete Frage klären.
+- Überlieferungsbeziehungen nur behaupten, wenn sie belegt sind; sonst als offene Hypothese kennzeichnen.
+
+**Leitsatz:** Domino sucht die wiederkehrenden „Socken“ menschlicher Erzählungen. Verbindungen sind Suchhinweise, keine Verwandtschaftsbeweise.
