@@ -120,14 +120,26 @@ Damit war die frühere Aussage, es gebe keinen Kern-Delta-Bereich, unzutreffend,
 
 ## 7. Nächste sinnvolle Schritte
 
-1. Projektindex auf main um die neue Motivsocken-Notiz und diesen Kontrollbericht ergänzen.
-2. Bei der nächsten Arbeit im Branch fuchs-arbeitsplatz das Register prüfen und entscheiden, ob die Motivsocken-Notiz als DOMINO-Datensatz aufgenommen wird und welchem Cluster sie fachlich zugeordnet werden kann. Keine Zuordnung erzwingen.
-3. Bei einer Aufnahme eine stabile ID vergeben und die Herkunfts- und Zielbeziehungen als Linkobjekte anlegen.
-4. Die beiden Branch-Stände getrennt halten, bis ein bewusster Abgleich bzw. eine Zusammenführungsentscheidung erfolgt.
-5. Die Folgeinstanz-Standardanweisung durch eine weitere Instanz praktisch gegenprüfen.
+1. Im Branch fuchs-arbeitsplatz das Register prüfen und entscheiden, ob die Motivsocken-Notiz als DOMINO-Datensatz aufgenommen wird und welchem Cluster sie fachlich zugeordnet werden kann. Keine Zuordnung erzwingen.
+2. Bei einer Aufnahme eine stabile DOMINO-ID vergeben und die Herkunfts- und Zielbeziehungen als Linkobjekte anlegen.
+3. Die beiden Branch-Stände getrennt halten, bis ein bewusster Abgleich bzw. eine Zusammenführungsentscheidung erfolgt.
+4. Die Folgeinstanz-Standardanweisung durch eine weitere Instanz praktisch gegenprüfen.
 
 ## 8. Kontrollregel für künftige Instanzen
 
 Vor jeder Aussage wie „Datei existiert nicht“, „Kernel-Delta fehlt“ oder „es gibt keinen Index“ müssen der Standard-Branch und die im Startschlüssel genannten aktiven Arbeitsbranches geprüft werden. Der geprüfte Branch ist im Bericht ausdrücklich anzugeben.
 
 **Leitsatz:** Vorhandensein ist nicht Funktion. Ein Link ist nicht automatisch geprüft. Ein erfolgreicher Schreibvorgang ist kein Funktionstest des Inhalts. Jeder Befund erhält den Status, den die tatsächliche Prüfung trägt.
+
+## 9. Nachtrag nach Schemaabgleich
+
+Nach der ersten Bestandsaufnahme wurden die vorhandenen DOMINO-Vorlagen im Branch fuchs-arbeitsplatz ergänzt, nicht dupliziert:
+- file-address.template.yaml auf Schema-Version 1.1.0 erweitert: Name, Beschreibung, Kategorie, Ersteller/Herkunft sowie eingehende und ausgehende Linkreferenzen.
+- record.template.yaml auf Schema-Version 1.2.0 erweitert: Name, Beschreibung, Kategorie und Linkreferenzen; das bestehende title-Feld bleibt aus Rückwärtskompatibilitätsgründen erhalten.
+- DOMINO-ADRESS-UND-LEBENSZYKLUS-001 um die Feldzuordnung und den Umgang mit eigenständigen Linkobjekten ergänzt.
+- schemas/domino/README.md auf Schema-Version 1.2.0 aktualisiert.
+- Die geänderten Vorlagen und Anweisungen wurden nach dem Schreiben erneut abgerufen und kontrolliert.
+
+Die Folgeinstanz-Standardanweisung und ihre Aufgabenanweisungsvorlage enthalten nun zusätzlich eine verbindliche Branchprüfung, bevor Aussagen über fehlende Dateien oder Module getroffen werden.
+
+**Noch offen:** Die Motivsocken-Notiz ist auf main gestempelt, aber noch nicht im DOMINO-Register des Branches fuchs-arbeitsplatz aufgenommen. Dafür sind ID-Vergabe, Clusterzuordnung und Linkobjekte anhand des bestehenden Registers zu prüfen. Keine automatische Zuordnung vorgenommen.
