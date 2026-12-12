@@ -162,3 +162,20 @@ Bestand, Branches, Übergaberegeln und heutige Änderungen prüfen. Redundante E
 2. **ERLEDIGT:** Die beiden temporären Einzelnotizen vom 12.12. wurden in die vorhandenen Fachprotokolle überführt und anschließend entfernt.
 3. **OFFEN:** Die nächste Instanz erhält eine konkrete Anweisung und prüft diesen Eintrag unabhängig. Erst danach gilt der neue Ablauf als praktisch erprobt.
 4. Die beiden Arbeitsbranches weiterhin getrennt behandeln, bis eine bewusste Abgleichentscheidung getroffen wird.
+
+### Ergänzende Sichtung des persönlichen Arbeitsraums – 2026-12-12
+
+Die acht vor dem heutigen Kontrolltag vorhandenen Arbeitsnotizen im Ordner `00_fuchs-arbeitsraum/` wurden anhand ihrer offenen Schlussabschnitte geprüft. Sie enthalten weiterhin offene Prüfaufträge, Fragen oder nächste Schritte. Daher wurde keine davon pauschal gelöscht.
+
+**Beibehalten:**
+- Situationsabhängige Wissensaktivierung / Veto-Rückholung: Hypothese und nächster Prüfschritt offen.
+- Veto-Belastungsgrenze: mathematische Definition und zulässige Reaktionen offen.
+- Charakterdatei / KI-Kindheit / soziale Urteilskraft: Architektur- und Implementierungsfragen offen.
+- Titanic-Zwischenstand Marett: weitere Quellen- und Identitätsprüfungen offen.
+- Selbstidentitätsabgleich: erste praktische Anwendung offen.
+- Gütefilter-Arbeitsnotiz und Gütefilter-Kalibrierung: Abgleich und gemeinsame Prüfung offen.
+- Korpus / Verkörperung / Handlungsspielraum: Begriffe und Prüfszenarien offen.
+
+Die beiden Gütefilter-Dateien sind thematisch verwandt, aber nicht als inhaltsgleiche Dubletten bestätigt. Eine Zusammenführung erfordert zuerst einen inhaltlichen Abgleich; bis dahin bleiben beide erhalten.
+
+**Aufräumregel:** Eine aktive Arbeitsnotiz wird erst entfernt, wenn ihr relevanter Inhalt in das zuständige fortlaufende Protokoll oder eine maßgebliche Stammdatei überführt, die Verknüpfung geprüft und kein offener Erkenntniswert mehr vorhanden ist. Eine bloße Datierung oder ein älteres Erstellungsdatum ist kein Löschgrund.
