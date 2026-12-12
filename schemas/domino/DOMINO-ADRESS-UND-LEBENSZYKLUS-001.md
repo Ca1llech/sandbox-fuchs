@@ -1,7 +1,7 @@
 # DOMINO-ADRESS-UND-LEBENSZYKLUS-001
 ## Vollständiger Dateiname, Inhaltsadresse und Verwaltungszyklus
 
-**Version:** 1.0.0  
+**Version:** 1.1.0  
 **Datum:** 2026-12-06  
 **Status:** Arbeitsstandard, vorläufig  
 **Geltungsbereich:** DOMINO-Dateien und Agenten-Navigation
@@ -133,3 +133,23 @@ Jede Verschiebung, Wiedervorlage, Statusänderung und Löschentscheidung wird al
 - Originale werden nicht überschrieben, nur weil eine neue Zusammenfassung entsteht.
 - Unbekannte Kategorien oder Felder werden als unbekannt erhalten, nicht frei interpretiert.
 - Physische Löschung ist nur für ausdrücklich löschbare Objekte nach Referenzprüfung zulässig.
+
+## 9. Ergänzung 1.1.0: einheitlicher Dateistempel und Beziehungen
+
+Der allgemeine Dateistempel wird durch die Vorlage file-address.template.yaml abgebildet. Er ergänzt die fachliche Inhaltsadresse um eine eindeutige Benennung, Beschreibung, Kategorie, Herkunft und explizite Beziehungsreferenzen.
+
+Zusätzliche Felder:
+- name: eindeutiger Name bzw. Anzeigename der Datei;
+- description: knappe Beschreibung von Inhalt und Zuständigkeit;
+- category.category_id / category.category_name: fachliche Kategorie; die vollständige Hierarchie bleibt zusätzlich in address.path erhalten;
+- provenance.created_by: ursprünglicher Ersteller;
+- provenance.source_refs: unmittelbare Quellen, also „kommt von“;
+- provenance.derived_from: Ableitungsursprünge;
+- relations.incoming_link_refs: eingehende Beziehungen;
+- relations.outgoing_link_refs: ausgehende Beziehungen.
+
+Die Beziehungsreferenzen zeigen auf eigenständige Linkobjekte nach link.template.yaml. Das Linkobjekt enthält source_ref, target_ref, relation_type, direction, Herkunft und Belegreferenzen. Damit werden „kommt von“, „geht zu“ und „Beziehung“ eindeutig ausgedrückt, ohne dieselbe Beziehung in mehreren Dateien mit abweichenden Angaben zu duplizieren.
+
+Für Datensätze gelten die entsprechenden Felder in record.template.yaml. title bleibt aus Gründen der Rückwärtskompatibilität erhalten; name ist das explizite Namensfeld. Bei einer Migration bestehender Datensätze werden vorhandene IDs und Inhalte nicht geändert. Fehlende Angaben bleiben offen, bis sie geprüft sind.
+
+**Changelog 1.1.0:** Name, Beschreibung, Kategorie, Ersteller/Herkunft sowie eingehende und ausgehende Linkreferenzen als Felder des allgemeinen Dateistempels ergänzt. Bestehende IDs und Linkobjekte bleiben unverändert.
