@@ -108,3 +108,57 @@ Für länger laufende Komponenten wie Kernel Delta führen wir einen fortlaufend
 - Vor jeder neuen Testreihe lesen wir den letzten Stand und die offenen Fragen. Bereits beantwortete Fragen werden nicht erneut getestet, solange sich die Bedingungen nicht geändert haben.
 
 **Leitregel:** Der Entwicklungslog ist eine chronologische Spur der Veränderung. Er ersetzt keine aktuelle Kurzbeschreibung, sondern bewahrt, wie und warum wir zu ihr gekommen sind.
+
+## 10. Instanzaufträge: ein Eintrag, mehrere Prüfreiter
+
+**Arbeitsregel, ab 2026-12-12 vorgeschlagen:** Es gibt keine dauerhafte allgemeine Folgeinstanz-Standardanweisung und keine dauerhaften Einzeldateien pro Auftrag. Jede neue Instanz erhält im aktuellen Gespräch eine kurze, auf ihre konkrete Aufgabe zugeschnittene Anweisung. Der Auftrag und seine Prüfung werden in diesem bestehenden Protokoll bzw. im bereits zuständigen Fachlog fortgeschrieben.
+
+Ein Auftrag erhält einen datierten Abschnitt mit diesen Reitern:
+- **AUFTRAG:** Kennung, Datum, beauftragte Instanz und konkrete Aufgabe.
+- **ABGRENZUNG:** Was ausdrücklich nicht Teil des Auftrags ist.
+- **QUELLEN / STARTSTAND:** maßgebliche Dateien, Branches und letzter geprüfter Stand.
+- **ERWARTUNG:** woran das Ergebnis erkennbar ist.
+- **BEARBEITUNG:** was tatsächlich getan wurde, mit Links/Commit-Referenzen.
+- **GEGENPRÜFUNG:** Prüfung durch die nachfolgende Instanz; nicht die Selbstaussage der ausführenden Instanz.
+- **TEST:** Testbedingungen, erwartetes und tatsächliches Verhalten.
+- **ERGEBNIS:** Befund und Nachweis.
+- **STATUS:** OFFEN | IN_ARBEIT | ZUR_GEGENPRUEFUNG | ERLEDIGT | TEILWEISE | FEHLGESCHLAGEN | NICHT_AUSGEFUEHRT.
+- **NÄCHSTER SCHRITT:** nur wenn noch etwas offen ist.
+
+Die nächste Instanz liest den jüngsten Auftrag, prüft zuerst, ob er bereits erledigt ist, und führt nur die erforderliche Gegenprüfung bzw. den kleinsten aussagekräftigen Test aus. Sie ergänzt das Ergebnis mit neuem Zeitstempel im selben Abschnitt. Sie legt keine zweite Ergebnisdatei an.
+
+Bei ERLEDIGT wird der Auftrag aus der offenen Aufgabenübersicht entfernt bzw. dort als abgeschlossen geführt. Die Einzelanweisung wird nicht dauerhaft abgelegt. Temporäre Arbeitsdateien und erledigte Zwischen-Notizen werden nach Übernahme der relevanten Erkenntnisse in das zuständige Protokoll entfernt. Originalquellen, notwendige Testartefakte und entscheidungsrelevante Nachweise bleiben erhalten.
+
+**Wichtig:** Datum ohne Uhrzeit verwenden, wenn die genaue Uhrzeit nicht verlässlich feststeht. Ein erfolgreicher Datei-Commit ist kein Funktionstest. Ausführung, Gegenprüfung und Ergebnis müssen getrennt dokumentiert werden.
+
+## 11. Kontrolltag – 2026-12-12
+
+### AUFTRAG
+Bestand, Branches, Übergaberegeln und heutige Änderungen prüfen. Redundante Einzeldateien vermeiden.
+
+### QUELLEN / STARTSTAND
+- `main` und `fuchs-arbeitsplatz` in `sandbox-fuchs` geprüft.
+- `TEAM-SANDBOX` auf `main` geprüft.
+- `notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md` und `notes/KERNEL-DELTA-ENTWICKLUNGSLOG.md` als bereits vorhandene chronologische Protokolle gefunden.
+
+### BEARBEITUNG / BEFUND
+- Die frühere Aussage, es gebe keinen Kernel-Delta-Bereich, war zu pauschal: der Kernel-Delta-Entwicklungslog liegt im Branch `fuchs-arbeitsplatz`.
+- Der DOMINO-Bestand besitzt bereits Register, Dateiadressierung sowie Datensatz-, Cluster- und Linkvorlagen.
+- Das vorhandene Entwicklungs- und Testprotokoll enthält bereits Testkarten und ein Delta-Prinzip. Es eignet sich als zentraler Instanz-Auftrags- und Prüfverlauf, ohne für jeden Auftrag eine eigene Datei zu erzeugen.
+- Die neue Motivsocken-Erkenntnis wurde in das vorhandene DOMINO-Auswertungsprotokoll übernommen.
+- Der Kontrollbefund wird in diesem bestehenden Protokoll festgehalten; eine separate dauerhafte Kontrollnotiz ist nicht erforderlich.
+
+### TEST / GEGENPRÜFUNG
+- Die genannten Bestandsdateien wurden in den angegebenen Branches geöffnet und gelesen.
+- Die zuvor ausgeführten GitHub-Schreiboperationen wurden durch erneutes Abrufen der betroffenen Dateien geprüft.
+- Ein DOMINO-Suchalgorithmus und die technische Kernel-Delta-Funktion wurden heute nicht ausgeführt oder funktional getestet.
+- Die neue Instanz-Auftragsroutine ist noch nicht durch eine nachfolgende unabhängige Instanz erprobt.
+
+### ERGEBNIS
+**TEILWEISE BESTÄTIGT:** Die vorhandenen Protokolle und Branch-Trennung sind belegt. Der konsolidierte Instanzablauf ist als Arbeitsregel dokumentiert, aber noch nicht im Folgeinstanz-Test erprobt. Es wurde kein automatisches Zusammenführen der Branches vorgenommen.
+
+### OFFEN / NÄCHSTER SCHRITT
+1. Die Folgeinstanz-Standardanweisung und die separate Aufgabenvorlage aus der gemeinsamen Ablage entfernen; den kompakten Ablauf im Startschlüssel verankern.
+2. Die nächste Instanz erhält eine konkrete Anweisung und prüft diesen Eintrag unabhängig.
+3. Erst nach dieser Gegenprüfung den Ablauf als praktisch erprobt markieren.
+4. Die beiden Arbeitsbranches weiterhin getrennt behandeln, bis eine bewusste Abgleichentscheidung getroffen wird.
