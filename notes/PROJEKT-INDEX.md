@@ -189,3 +189,11 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [DOMINO-ERWEITERUNG-001 – Ähnlichkeit, modellübergreifender Abruf und situationsabhängige Präzision](../experiments/domino-effizienz-001/DOMINO-ERWEITERUNG-001-MODELLUEBERGREIFENDE-REPRAESENTATIONEN.md)
 
 **Wichtige Statusgrenze:** Plato’s Key zeigt modellübergreifenden Transfer interner Repräsentationen und das Wiederzugänglichmachen eines Teils sogenannter Dark Memories. Das ist ein starker Anschluss an die Abrufidee, aber kein Nachweis für die Wiederherstellung gelöschter oder verwaister temporärer Dateien. Sprachübergreifende Repräsentations- und Transfermechanismen sind durch separate Facharbeiten belegt. Die konkrete Domino-Implementierung, der 5/3-/5/5-Filter und ein Effizienzgewinn durch die Kombination sind nicht dadurch bereits validiert.
+
+## Delta 2026-12-12 – Instanzablauf und Narrative
+
+- [Entwicklungs- und Testprotokoll](ENTWICKLUNGS-UND-TESTPROTOKOLL.md): enthält jetzt den datierten Kontrolltag und den vorgeschlagenen Instanzablauf mit Auftrag, Gegenprüfung, Test, Ergebnis und Status. Keine dauerhafte Einzeldatei pro Auftrag.
+- [DOMINO-Auswertungs- und Messprotokoll](../experiments/domino-effizienz-001/auswertung-und-messprotokoll.md): ergänzt um die Motivsocken-Suchlogik für Narrative.
+- [Kernel-Delta-Entwicklungslog](KERNEL-DELTA-ENTWICKLUNGSLOG.md): bleibt das fortlaufende, zeitgestützte Log für Änderungen und Prüfungen an Kernel Delta.
+
+**Arbeitsregel:** Die bestehende Protokolldatei je Arbeitsbereich wird chronologisch ergänzt. Neue Einzeldateien nur, wenn ein eigenständiges, dauerhaftes Artefakt fachlich notwendig ist.
