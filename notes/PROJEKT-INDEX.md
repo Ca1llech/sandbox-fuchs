@@ -197,3 +197,12 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [Kernel-Delta-Entwicklungslog](KERNEL-DELTA-ENTWICKLUNGSLOG.md): bleibt das fortlaufende, zeitgestützte Log für Änderungen und Prüfungen an Kernel Delta.
 
 **Arbeitsregel:** Die bestehende Protokolldatei je Arbeitsbereich wird chronologisch ergänzt. Neue Einzeldateien nur, wenn ein eigenständiges, dauerhaftes Artefakt fachlich notwendig ist.
+
+
+## Neues Experiment: GABERIL-LINGUISTIK-001
+
+**Stand 2026-12-14:** Explorative Fallstudie zu alternativen KI-Repräsentationen, linguistischer Rekonstruktion und Kontrollierbarkeit angelegt. Ausgangspunkt ist Anthropics dokumentiertes Beispiel „Gaberil“ sowie die unabhängige linguistische Analyse von e chi. Die Unterscheidung zwischen unleserlichen Tokens, möglicher Sprachstruktur und tatsächlich wirksamer Verschleierung ist zentral.
+
+- [Projektübersicht und Forschungsfragen](../experiments/gaberil-linguistik-001/README.md)
+
+**Status:** Projektstruktur angelegt; Originalquelle identifiziert. Vollständige linguistische Rekonstruktion, Überprüfung der Etymologien und unabhängige Gegenprüfung stehen aus. Keine erfolgreiche Monitoring-Umgehung und keine vollständige Entschlüsselung behauptet.
