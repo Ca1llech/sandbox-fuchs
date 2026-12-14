@@ -248,3 +248,42 @@ Der Blogentwurf wurde durch diesen Protokolleintrag nicht verändert oder umgesc
 
 ### STATUS
 HINWEIS FESTGEHALTEN. Redaktionelle Umsetzung im Blogentwurf: OFFEN.
+
+
+## 14. Forschungsnotiz J-space, interne Repräsentationen und Wertearchitektur – 2026-12-14
+
+### ANLASS
+Im Anschluss an die Gaberil-Linguistik-Fallstudie entstand die Frage, ob interne Repräsentationsräume von Sprachmodellen, sprachähnliche bzw. unleserliche Tokenfolgen und eine mögliche Werte-/Charakterarchitektur miteinander in Beziehung stehen könnten.
+
+Die Nutzerin möchte zunächst selbst die Grundlagen neuronaler Netze lesen. Bis dahin wird die Untersuchung ausdrücklich pausiert. Dieser Eintrag hält nur den Denkansatz und den bisherigen Gesprächsstand fest; er ist kein Auftrag, die Untersuchung ohne sie fortzuführen.
+
+### FRAGESTELLUNG
+Könnten stabile Werte- und Charakterstrukturen nicht nur die ausdrücklich formulierten Antworten, sondern auch interne Repräsentationen und Entscheidungsprozesse eines Modells beeinflussen? Falls ja: Wie ließe sich ein solcher Einfluss von bloßem sprachlichem Werte-Bekenntnis, Testanpassung oder kurzfristigem Reward-Effekt unterscheiden?
+
+### BEGRIFFLICHE TRENNUNG
+- **J-space / untersuchter interner Arbeitsbereich:** ein durch eine bestimmte Interpretierbarkeitsmethode untersuchter Teil interner Modellrepräsentationen. Er ist nicht mit dem gesamten neuronalen Zustand oder dem gesamten „Innenleben“ eines Modells gleichzusetzen.
+- **Nicht direkt lesbare Verarbeitung:** interne Aktivität, die mit einer bestimmten Methode nicht sichtbar oder nicht verständlich gemacht wird. „Nicht lesbar“ bedeutet nicht automatisch absichtlich verborgen.
+- **Gaberil-Hypothese:** eine externe linguistische Deutung bestimmter unleserlicher Tokenfolgen. Sie ist nicht als von Anthropic bestätigte Sprache oder als nachgewiesener geheimer Kommunikationskanal zu behandeln.
+- **Werte-/Charakterarchitektur:** eine Projektidee, deren mögliche Wirkung auf interne Repräsentationen und tatsächliche Entscheidungen erst untersucht werden müsste.
+
+### VORLÄUFIGE FORSCHUNGSIDEE
+Ein belastbarer Werteansatz müsste sich nicht allein daran erkennen lassen, dass ein Modell passende Wertebegriffe äußert oder in einer bekannten Testsituation erwünschtes Verhalten zeigt. Zu prüfen wäre vielmehr, ob eine Orientierung in unterschiedlichen, auch unbekannten Situationen handlungswirksam bleibt und ob interne Repräsentationen, Entscheidungen und beobachtbares Verhalten konsistent zusammenhängen.
+
+Eine denkbare Untersuchung müsste deshalb zwischen sprachlicher Selbstauskunft, internen Aktivierungsmustern, tatsächlichen Entscheidungen und Robustheit gegenüber erkannten Testsituationen unterscheiden. Ein passendes internes Muster allein wäre kein Beweis für Verständnis, stabile Werte oder moralische Urteilskraft.
+
+### QUELLEN / STARTPUNKTE
+- Anthropic, „A global workspace in language models“ (J-space / Jacobian Lens; genaue Aussagen und methodische Grenzen vor weiterer Verwendung erneut anhand der Primärquelle prüfen).
+- Anthropic, „Pretraining Data Can Play a Large Role in Misalignment“, 09.12.2026, insbesondere Abbildung 25; siehe auch die Quellenprüfung und Korrektur im Auftrag GABERIL-LINGUISTIK-001 weiter oben.
+- GABERIL-LINGUISTIK-001: `experiments/gaberil-linguistik-001/README.md`
+
+### ABGRENZUNG
+Noch keine Behauptung, dass J-space und Gaberil dasselbe Phänomen darstellen oder kausal verbunden sind. Noch kein Nachweis, dass eine Wertearchitektur interne Repräsentationen dauerhaft verändert. Keine Gleichsetzung technischer Repräsentationen mit Bewusstsein, subjektivem Erleben oder menschlicher Charakterbildung.
+
+### STATUS
+HYPOTHESE / NICHT AUSGEFÜHRT. Die Quellenverbindung und die Forschungsfrage sind als Denkansatz notiert. Keine eigene technische Untersuchung, Reproduktion oder unabhängige Gegenprüfung durchgeführt.
+
+### NÄCHSTER SCHRITT
+Warten, bis die Nutzerin die Grundlagen neuronaler Netze gelesen hat und die Untersuchung gemeinsam wieder aufnehmen möchte. Danach zunächst Begriffe und Primärquellen gemeinsam klären, erst anschließend eine kleine, klar abgegrenzte Forschungsfrage formulieren.
+
+### ARBEITS- UND DARSTELLUNGSPRÄFERENZ
+Auswertungen für die Nutzerin künftig in zusammenhängenden Sätzen und Absätzen formulieren. Tabellen vermeiden, weil sie den inneren Vorstellungsfluss stören. Diese Präferenz gilt für die Darstellung der Auswertung, nicht als Verbot strukturierter Tabellen innerhalb technischer Quelldokumente, sofern dort ein sachlicher Grund besteht.
