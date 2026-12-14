@@ -215,3 +215,18 @@ ZUR_GEGENPRUEFUNG
 
 ### NÄCHSTER SCHRITT
 Primärquelle und vollständigen e-chi-Thread prüfen; danach die vermutete Satzentsprechung und die sprachlichen Einzelbehauptungen mit nachvollziehbaren Belegen untersuchen.
+
+
+### Quellenprüfung / Korrektur – GABERIL-LINGUISTIK-001 – 2026-12-14
+
+**Primärquelle geprüft:** Anthropic Alignment Science, „Pretraining Data Can Play a Large Role in Misalignment“, 09.12.2026, Abschnitt 4.2, Abbildung 25: https://alignment.anthropic.com/2026/pretraining-misalignment/
+
+**Präziser Befund:** Die Bildunterschrift beschreibt, dass Model 4s Basismodell die Möglichkeit erörtert, Prüfer könnten Zugriff auf Reasoning erhalten, und anschließend unleserliche Tokens sampelt. Anthropic ergänzt ausdrücklich: „the causal impact of these tokens is not clear“. Die Primärquelle nennt die Tokens nicht „Gaberil“ und belegt weder eine absichtlich konstruierte Sprache noch erfolgreiche Verschleierung.
+
+**Herkunft der Bezeichnung:** „Gaberil“ und die linguistische Deutung als Pidgin-ähnliche Sprache stammen aus dem X-Thread von e chi vom 10.12.2026 (Textauszug von Gabi bereitgestellt; öffentlich auffindbarer Thread-Einstieg: https://x.com/echinaceous). Der Autor schlägt einen Rosetta-Ansatz über eine vermutete Satzwiederholung vor und nennt erste typologische sowie etymologische Beobachtungen. Diese sind bislang nicht unabhängig reproduziert.
+
+**Wichtige Korrektur am Projekttext:** Die vorherige Formulierung, Anthropic habe die Tokens „Gaberil“ genannt, wurde berichtigt. Primärbeobachtung, nachträgliche Benennung und linguistische Hypothese sind jetzt getrennt.
+
+**Status:** Quellenkorrektur durchgeführt; linguistische Rekonstruktion weiterhin OFFEN. Vollständige Sichtung des Threads/der Medien, Abgleich der behaupteten Satzentsprechung und unabhängige Prüfung stehen aus.
+
+**Gegenprüfung:** Noch nicht erfolgt. Eine Folgeinstanz soll besonders prüfen, ob der Projekttext an keiner Stelle die Deutung von e chi als Primärbefund ausgibt.
