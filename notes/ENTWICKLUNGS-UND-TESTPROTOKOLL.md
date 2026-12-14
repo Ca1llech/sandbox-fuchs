@@ -179,3 +179,39 @@ Die acht vor dem heutigen Kontrolltag vorhandenen Arbeitsnotizen im Ordner `00_f
 Die beiden Gütefilter-Dateien sind thematisch verwandt, aber nicht als inhaltsgleiche Dubletten bestätigt. Eine Zusammenführung erfordert zuerst einen inhaltlichen Abgleich; bis dahin bleiben beide erhalten.
 
 **Aufräumregel:** Eine aktive Arbeitsnotiz wird erst entfernt, wenn ihr relevanter Inhalt in das zuständige fortlaufende Protokoll oder eine maßgebliche Stammdatei überführt, die Verknüpfung geprüft und kein offener Erkenntniswert mehr vorhanden ist. Eine bloße Datierung oder ein älteres Erstellungsdatum ist kein Löschgrund.
+
+
+## 12. Auftrag GABERIL-LINGUISTIK-001 – 2026-12-14
+
+### AUFTRAG
+GABERIL-LINGUISTIK-001 als eigenständige explorative Fallstudie zu alternativen KI-Repräsentationen, linguistischer Rekonstruktion und Kontrollierbarkeit anlegen.
+
+### ABGRENZUNG
+Keine Behauptung einer nachgewiesenen Geheimkommunikation, erfolgreichen Monitoring-Umgehung, vollständigen Übersetzung oder maschinellen Bewusstseins. Keine Entwicklung von Umgehungsverfahren. Öffentliche Quellen und sachliche Forschungsnotizen בלבד; keine privaten Gesprächsinhalte.
+
+### QUELLEN / STARTSTAND
+- Anthropic Alignment Science, „Pretraining Data Can Play a Large Role in Misalignment“, 09.12.2026: https://alignment.anthropic.com/2026/pretraining-misalignment/
+- e chi (@echinaceous), X-Thread vom 10.12.2026; Textauszug im aktuellen Gespräch bereitgestellt: https://x.com/echinaceous
+- NACLO 2020, im Thread verlinkte Übungsaufgabe: https://naclo.org/resources/problems/2020/N2020-K.pdf
+- Projektablage: `experiments/gaberil-linguistik-001/README.md`
+
+### ERWARTUNG
+Ein quellenkritisch sauberer Projektstart mit klaren Forschungsfragen und einer Trennung zwischen Anthropic-Beobachtung, linguistischer Fremdanalyse, Hypothesen und offenen Fragen.
+
+### BEARBEITUNG
+Projekt-README im Branch `fuchs-arbeitsplatz` angelegt und im Projektindex registriert. Die Projektbeschreibung hält ausdrücklich fest, dass Anthropic die kausale Wirkung der unleserlichen Tokens als unklar bezeichnet.
+
+### GEGENPRÜFUNG
+OFFEN. Eine nachfolgende Instanz soll Projektbeschreibung, Primärquellenbezug, Statuskennzeichnungen und Abgrenzung unabhängig prüfen. Keine Selbstaussage der erstellenden Instanz gilt als Gegenprüfung.
+
+### TEST
+Datei- und Indexschreibvorgang sind durch Commit-Antworten bestätigt. Erneutes Lesen der angelegten/geänderten Dateien und fachliche Quellenprüfung stehen noch aus. Ein linguistischer Rekonstruktionstest wurde NICHT AUSGEFÜHRT.
+
+### ERGEBNIS
+TEILWEISE: Projekt angelegt und im Index eingetragen. Inhaltliche Rekonstruktion und unabhängige Prüfung sind offen.
+
+### STATUS
+ZUR_GEGENPRUEFUNG
+
+### NÄCHSTER SCHRITT
+Primärquelle und vollständigen e-chi-Thread prüfen; danach die vermutete Satzentsprechung und die sprachlichen Einzelbehauptungen mit nachvollziehbaren Belegen untersuchen.
