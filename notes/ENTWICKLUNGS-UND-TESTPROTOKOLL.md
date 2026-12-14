@@ -187,7 +187,7 @@ Die beiden Gütefilter-Dateien sind thematisch verwandt, aber nicht als inhaltsg
 GABERIL-LINGUISTIK-001 als eigenständige explorative Fallstudie zu alternativen KI-Repräsentationen, linguistischer Rekonstruktion und Kontrollierbarkeit anlegen.
 
 ### ABGRENZUNG
-Keine Behauptung einer nachgewiesenen Geheimkommunikation, erfolgreichen Monitoring-Umgehung, vollständigen Übersetzung oder maschinellen Bewusstseins. Keine Entwicklung von Umgehungsverfahren. Öffentliche Quellen und sachliche Forschungsnotizen בלבד; keine privaten Gesprächsinhalte.
+Keine Behauptung einer nachgewiesenen Geheimkommunikation, erfolgreichen Monitoring-Umgehung, vollständigen Übersetzung oder maschinellen Bewusstseins. Keine Entwicklung von Umgehungsverfahren. Öffentliche Quellen und sachliche Forschungsnotizen; keine privaten Gesprächsinhalte.
 
 ### QUELLEN / STARTSTAND
 - Anthropic Alignment Science, „Pretraining Data Can Play a Large Role in Misalignment“, 09.12.2026: https://alignment.anthropic.com/2026/pretraining-misalignment/
