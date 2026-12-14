@@ -5,7 +5,12 @@
 **Projekt-ID:** GABERIL-LINGUISTIK-001  
 **Kategorie:** Experiment / Linguistik / KI-Sicherheit  
 **Erkenntnisstatus:** ERSTE QUELLEN GESICHTET; ANALYSE UND REKONSTRUKTION OFFEN  
-**Workflow-Status:** ANGELEGT
+**Workflow-Status:** ANGELEGT  
+**Dateiadresse:** `Ca1llech/sandbox-fuchs` / `fuchs-arbeitsplatz` / `experiments/gaberil-linguistik-001/README.md`  
+**Erstellt:** 2026-12-14 · **Ersteller:** ChatGPT-Arbeitsinstanz im Auftrag der menschlichen Projektleitung  
+**Kommt von:** Anthropic-Primärquelle; e-chi-Thread (Textauszug von Gabi bereitgestellt)  
+**Geht zu:** [Projektindex](../../notes/PROJEKT-INDEX.md); [Entwicklungs- und Testprotokoll](../../notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md)  
+**Fachliche DOMINO-Adresse:** Orbit / Cluster / Unterkategorie noch OFFEN; Zuordnung erst nach Prüfung des passenden Registers.  
 
 ## Zweck
 
