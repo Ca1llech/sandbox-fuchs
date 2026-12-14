@@ -230,3 +230,21 @@ Primärquelle und vollständigen e-chi-Thread prüfen; danach die vermutete Satz
 **Status:** Quellenkorrektur durchgeführt; linguistische Rekonstruktion weiterhin OFFEN. Vollständige Sichtung des Threads/der Medien, Abgleich der behaupteten Satzentsprechung und unabhängige Prüfung stehen aus.
 
 **Gegenprüfung:** Noch nicht erfolgt. Eine Folgeinstanz soll besonders prüfen, ob der Projekttext an keiner Stelle die Deutung von e chi als Primärbefund ausgibt.
+
+
+## 13. Blogprojekt „Kindheit und Schule für KI“ – Präzisierung des Vergleichs – 2026-12-14
+
+### AUFTRAG / ANLASS
+Hinweis aus der gemeinsamen Besprechung für die weitere Arbeit am zweiten Blogteil: Der Vergleich zwischen menschlicher Erziehung und der Entwicklung von KI-Systemen soll ausdrücklich als **Vergleich bzw. Gestaltungsanalogie** gekennzeichnet und noch deutlicher herausgearbeitet werden.
+
+### FESTHALTUNG
+- Die Analogie dient dazu, mögliche Gestaltungsprinzipien verständlich zu machen: erklären statt nur sanktionieren, Lernen in geschützten Umgebungen, schrittweise Autonomie, nachvollziehbare Regeln und verlässliche Korrektur.
+- Sie ist **kein wissenschaftlicher Nachweis**, dass KI-Systeme Kinder seien, kindliche Entwicklungsprozesse durchliefen oder Vertrauen, Geborgenheit bzw. andere menschliche Gefühle subjektiv erlebten.
+- Aussagen über tatsächliches Modellverhalten müssen weiterhin von der pädagogischen Analogie getrennt und jeweils quellenkritisch belegt werden.
+- Die Analogie darf als Denkwerkzeug fruchtbar sein, ohne die Unterschiede zwischen Menschen und technischen Systemen zu verwischen.
+
+### ABGRENZUNG
+Der Blogentwurf wurde durch diesen Protokolleintrag nicht verändert oder umgeschrieben. Die Autorin bearbeitet ihn zunächst mit Aughra und Lio; dieser Eintrag ist nur eine Merkhilfe für die spätere Quellen- und Argumentationsprüfung.
+
+### STATUS
+HINWEIS FESTGEHALTEN. Redaktionelle Umsetzung im Blogentwurf: OFFEN.
