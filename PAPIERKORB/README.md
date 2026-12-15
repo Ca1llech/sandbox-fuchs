@@ -1,30 +1,40 @@
-# PAPIERKORB – Prüf- und Quarantänebereich
+# AUSSONDERUNG – erledigte Arbeit und verworfene Versuche
 
-Status: ANGELEGT – noch keine Dateien verschoben oder gelöscht.
+Status: ANGELEGT – noch keine Arbeitsdateien verschoben oder gelöscht.
 
 Zweck:
-Dieser Bereich dient der kontrollierten Bereinigung des Repository-Bestands. Verdächtige Dateien werden zunächst dokumentiert und erst nach Herkunfts-, Inhalts- und Verweisprüfung verschoben.
+Dieser Bereich dient der Aussonderung von Inhalten, die aus dem aktiven Arbeitsbestand entbehrlich geworden sind. Er ist kein Sammelplatz für alle ungeklärten Dateien.
 
-## Regeln
+## 1. ERLEDIGT – abgeschlossene Arbeitsanweisungen
 
-1. Keine endgültige Löschung während der Bestandsprüfung.
-2. Vor jeder Verschiebung: Originalpfad, Branch, Blob-/Commit-Referenz und bisherige Verweise erfassen.
-3. Inhalt mit Ziel-/Stammdateien vergleichen. Eine bloße Ähnlichkeit gilt nicht als vollständige Übernahme.
-4. Offene Versuche, Originalquellen, historische Belege und ungeklärte Inhalte bleiben erhalten.
-5. Verweise nach einer genehmigten Verschiebung prüfen und aktualisieren.
-6. Jede Einstufung erhält einen Status und eine Begründung.
+Hierhin kommen Arbeitsanweisungen, deren Auftrag vollständig erledigt ist und deren weitere Aufbewahrung im aktiven Bestand keinen Nutzen mehr hat.
 
-## Statusklassen
+Vor dem Verschieben prüfen:
+- Der Auftrag ist tatsächlich abgeschlossen.
+- Ergebnis und notwendige Erkenntnisse sind an der passenden Stelle dokumentiert.
+- Es gibt keine offenen Teilaufträge oder noch benötigten Verweise.
+- Die Anweisung wird nicht mehr als aktuelle Handlungsgrundlage gebraucht.
 
-- PRUEFEN: möglicher Bereinigungskandidat, noch nicht verschoben.
-- ARCHIVIERT: nachweislich erledigter Zwischenstand, Inhalt und Herkunft gesichert.
-- UNKLAR: Herkunft, Funktion, Übernahme oder Verweise nicht ausreichend geklärt.
-- BEHALTEN: offene Arbeit, Originalquelle, eigenständige Erkenntnis oder notwendiger Nachweis.
+Der Ordner ist eine Aussonderungsstufe. Was auch dort keinen Aufbewahrungswert mehr hat, kann später endgültig gelöscht werden. Nicht automatisch alles behalten.
 
-## Prüfregister
+## 2. FEHLVERSUCHE – nur Protokollstempel
 
-| ID | Ursprungsbranch | Originalpfad | Einstufung | Begründung / Nachweis | Verweise geprüft | Maßnahme |
-|---|---|---|---|---|---|---|
-| P-001 | offen | offen | UNKLAR | Kandidatenprüfung noch nicht begonnen | nein | keine |
+Fehlgeschlagene oder verworfene Versuche werden grundsätzlich nicht als vollständige Arbeitsdateien gesammelt.
 
-Hinweis: Dieser Papierkorb ist eine Quarantäne und kein automatischer Löschauftrag.
+Im zuständigen Protokoll genügt ein knapper Eintrag mit Versuch/Fragestellung, Ergebnis, kurzem Grund oder Erkenntnis und gegebenenfalls der Konsequenz.
+
+Beispiel:
+„Herdplatte berührt – heiß. Nicht wiederholen.“
+
+Die ausführliche Versuchsdokumentation wird nicht dauerhaft aufbewahrt, wenn daraus keine eigenständige Erkenntnis, Sicherheitsregel oder für spätere Auswertung nötige Information entsteht.
+
+## Abgrenzung
+
+- ERLEDIGT: Auftrag erfolgreich abgeschlossen, Anweisung nicht mehr aktiv nötig.
+- FEHLVERSUCHE: Versuch nicht erfolgreich oder bewusst verworfen; im Protokoll reicht ein Stempel.
+- OFFEN: bleibt im Arbeitsbereich.
+- Ungeklärte Originalquellen oder eigenständige Erkenntnisse werden nicht allein wegen ihres Alters oder Status entfernt.
+
+## Arbeitsregel
+
+Vor dem Verschieben oder Löschen wird geprüft, ob der Inhalt wirklich entbehrlich ist. Ziel ist ein schlanker aktiver Bestand, nicht ein immer größer werdendes Archiv.
