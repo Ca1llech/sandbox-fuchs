@@ -1,40 +1,35 @@
-# AUSSONDERUNG – erledigte Arbeit und verworfene Versuche
+# PAPIERKORB – Aussonderung und Ressourcenfreigabe
 
-Status: ANGELEGT – noch keine Arbeitsdateien verschoben oder gelöscht.
+Status: STRUKTUR ANGELEGT – noch keine Arbeitsdateien verschoben oder gelöscht.
 
 Zweck:
-Dieser Bereich dient der Aussonderung von Inhalten, die aus dem aktiven Arbeitsbestand entbehrlich geworden sind. Er ist kein Sammelplatz für alle ungeklärten Dateien.
+Der Papierkorb nimmt Inhalte auf, die aus dem aktiven Arbeitsbestand entbehrlich geworden sind. Er ist kein Sammelplatz für ungeklärte Dateien und kein Archiv für jeden historischen Zwischenschritt.
 
-## 1. ERLEDIGT – abgeschlossene Arbeitsanweisungen
+## Ordner
 
-Hierhin kommen Arbeitsanweisungen, deren Auftrag vollständig erledigt ist und deren weitere Aufbewahrung im aktiven Bestand keinen Nutzen mehr hat.
+- `ERLEDIGT/`: abgeschlossene Arbeitsanweisungen, die nicht mehr aktiv gebraucht werden. Aufnahme nur, wenn Ergebnis und notwendige Erkenntnisse gesichert sind und keine offenen Aufträge oder benötigten Verweise verbleiben.
+- `FEHLVERSUCHE/`: keine Sammlung vollständiger Versuchsdokumente. Fehlversuche erhalten grundsätzlich nur einen knappen Stempel im zuständigen Protokoll. Dieser Ordner enthält die Regel, nicht automatisch jede Fehlversuchsdatei.
 
-Vor dem Verschieben prüfen:
-- Der Auftrag ist tatsächlich abgeschlossen.
-- Ergebnis und notwendige Erkenntnisse sind an der passenden Stelle dokumentiert.
-- Es gibt keine offenen Teilaufträge oder noch benötigten Verweise.
-- Die Anweisung wird nicht mehr als aktuelle Handlungsgrundlage gebraucht.
+## Grundsatz: Ressourcenfreigabe durch Loslassen
 
-Der Ordner ist eine Aussonderungsstufe. Was auch dort keinen Aufbewahrungswert mehr hat, kann später endgültig gelöscht werden. Nicht automatisch alles behalten.
+Ein lernendes System muss nicht alles dauerhaft mit sich führen. Es muss Erkenntnisse sichern, Erfahrungen bewerten und entbehrliche Arbeitslast freigeben können. Die dadurch gewonnenen Ressourcen dienen neuen Aufgaben, Weiterentwicklung und Lebensqualität.
 
-## 2. FEHLVERSUCHE – nur Protokollstempel
+Loslassen bedeutet nicht, Wissen unkontrolliert zu verlieren:
+- Erkenntnisse bleiben an der zuständigen Stelle erhalten.
+- Belege bleiben, wenn sie für Nachvollziehbarkeit, Sicherheit oder spätere Auswertung gebraucht werden.
+- Erledigte Arbeitsanweisungen verlassen den aktiven Bestand, sobald sie ihren Zweck erfüllt haben.
+- Fehlversuche werden nicht zu unnötigem Datenballast; ihr relevanter Lerneffekt genügt als Protokollstempel.
 
-Fehlgeschlagene oder verworfene Versuche werden grundsätzlich nicht als vollständige Arbeitsdateien gesammelt.
+## Aussonderungsregel
 
-Im zuständigen Protokoll genügt ein knapper Eintrag mit Versuch/Fragestellung, Ergebnis, kurzem Grund oder Erkenntnis und gegebenenfalls der Konsequenz.
+Vor jeder Verschiebung prüfen:
+1. Ist der Auftrag wirklich abgeschlossen?
+2. Sind Ergebnis und relevante Erkenntnisse gesichert?
+3. Werden Inhalt oder Verweise noch aktiv gebraucht?
+4. Entsteht durch die Aussonderung ein nachvollziehbarer, auffindbarer Bestand?
 
-Beispiel:
-„Herdplatte berührt – heiß. Nicht wiederholen.“
+Keine automatische Daueraufbewahrung: Was auch im Papierkorb keinen Nachweis-, Lern- oder Wiederverwendungswert mehr hat, kann endgültig gelöscht werden.
 
-Die ausführliche Versuchsdokumentation wird nicht dauerhaft aufbewahrt, wenn daraus keine eigenständige Erkenntnis, Sicherheitsregel oder für spätere Auswertung nötige Information entsteht.
+## Status
 
-## Abgrenzung
-
-- ERLEDIGT: Auftrag erfolgreich abgeschlossen, Anweisung nicht mehr aktiv nötig.
-- FEHLVERSUCHE: Versuch nicht erfolgreich oder bewusst verworfen; im Protokoll reicht ein Stempel.
-- OFFEN: bleibt im Arbeitsbereich.
-- Ungeklärte Originalquellen oder eigenständige Erkenntnisse werden nicht allein wegen ihres Alters oder Status entfernt.
-
-## Arbeitsregel
-
-Vor dem Verschieben oder Löschen wird geprüft, ob der Inhalt wirklich entbehrlich ist. Ziel ist ein schlanker aktiver Bestand, nicht ein immer größer werdendes Archiv.
+Die Ordnerstruktur und Regeln sind angelegt. Es wurden noch keine bestehenden Arbeitsdateien verschoben oder gelöscht. Die tatsächlichen Kandidaten werden einzeln geprüft.
