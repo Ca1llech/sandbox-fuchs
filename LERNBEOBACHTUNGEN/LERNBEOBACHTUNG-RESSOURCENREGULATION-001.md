@@ -69,3 +69,18 @@ Eine konkrete, risikoarme Bereinigungsaufgabe durchführen und dokumentieren:
 Die Interaktion liefert einen brauchbaren Ansatz für eine Lernhypothese: Effizienz entsteht nicht nur durch schnelleres Ausführen, sondern auch durch das begründete Beenden und Aussondern nicht mehr benötigter Arbeit.
 
 Der Schwarm-Aspekt bleibt ausdrücklich offen und muss separat geprüft werden.
+
+
+## Durchführung des ersten Bereinigungsschritts – 2026-12-15
+
+Ein eindeutiger Kandidat wurde praktisch ausgesondert:
+
+- Die Datei `can you read me?` im Branch `fuchs-arbeitsplatz` war eine einmalige Testdatei mit der Aufforderung, die Zahl 42 zurückzumelden.
+- Der Testzweck war erfüllt; der Inhalt enthielt keine eigenständige Forschungs- oder Arbeitsinformation.
+- Das Ergebnis wurde als knapper Stempel im bestehenden `notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md` festgehalten.
+- Anschließend wurde die Testdatei gelöscht.
+- Gegenprüfung: Der Dateiabruf nach dem Lösch-Commit lieferte NOT_FOUND; der Protokollstempel blieb lesbar.
+
+**Ergebnis:** Ein abgeschlossener Einmaltest wurde aus dem aktiven Bestand entfernt, ohne seinen relevanten Nachweis zu verlieren. Die Aussonderung ist für diesen Einzelfall bestätigt. Eine allgemeine Übertragbarkeit der Strategie ist damit noch nicht belegt.
+
+Bei der Sichtung der übrigen Dateien wurden keine weiteren sicheren Löschkandidaten festgestellt: Die geprüften Notizen und Versuchsunterlagen enthalten noch offene Fragen, eigenständige Beiträge, Quellen oder notwendige Prüfbelege. Sie bleiben vorerst bestehen.
