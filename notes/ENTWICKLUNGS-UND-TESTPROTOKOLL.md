@@ -611,3 +611,54 @@ Noch zu klären sind insbesondere:
 ### KORREKTURHINWEIS
 Die frühere Beschreibung von Kern-Delta als bloßer Schnellzugriffs-/Arbeitsansicht war unvollständig. Nach Gabis Präzisierung ist Kern-Delta das Speicherverfahren mit Identitätsstempeln und fortgeschriebenen, gewichteten Kerninformationen pro Datei. DOMINO bleibt davon getrennt das Filtersystem.
 
+
+
+## 21. Arbeitsstandprüfung offener Versuche und DOMINO-Referenztest – 2026-12-15
+
+### Anlass und Umfang
+Bei der Fortsetzung der offenen Arbeiten wurden der aktuelle Repository-Baum, die Branches, der Projektindex, die Statusdateien und zentrale Versuchsübersichten erneut geprüft. Diese Prüfung ist eine Bestandsaufnahme und ein kleiner technischer Strukturtest; sie ist keine vollständige Validierung aller Experimente.
+
+### Aktualisierter Branchvergleich
+- Repository: `Ca1llech/sandbox-fuchs`
+- Vergleich: `main` gegen `fuchs-arbeitsplatz`
+- Gemeinsamer Vorfahr: `27ca900262276b2cbc72b5f6b4e45d6dfdaf6255`
+- Aktueller Stand: `fuchs-arbeitsplatz` liegt **217 Commits voraus und 31 Commits zurück**; Status `diverged`.
+- Im vorherigen Übergabeabschnitt 19 war ein älterer Messstand von 213/31 notiert. Die aktuelle Differenz beträgt damit vier zusätzliche Commits auf der Voraus-Seite. Die Werte bezeichnen Commit-Abstände seit dem gemeinsamen Vorfahren, keine Zahl neuer Dateien, Fehler oder unabhängiger Änderungen.
+- Es wurde kein Merge vorgenommen. `main` blieb unverändert.
+
+### Kleiner DOMINO-Struktur- und Referenztest
+**Prüffrage:** Stimmen Register, Clusterreferenzen und die dort eingetragenen Quellenpfade im aktuellen Arbeitsbranch strukturell überein?
+
+**Geprüfter Stand:**
+- Register: `schemas/domino/register.yaml`
+- Cluster: `schemas/domino/CL-000001.cluster.yaml`
+- Vier registrierte Datensätze: REC-000001 bis REC-000004.
+- Die Clusterdatei enthält genau dieselben vier Datensatz-IDs; keine fehlende und keine zusätzliche Datensatzreferenz festgestellt.
+- Zehn im Register aufgeführte Quellenpfade wurden gegen den aktuellen Repository-Dateibaum geprüft; alle zehn Pfade sind vorhanden.
+- Vier zugehörige Metadateien im DOMINO-Versuchsordner sind vorhanden.
+
+**Ergebnis:** STRUKTURELL BESTÄTIGT für den geprüften Umfang. Der Test bestätigt weder die fachliche Richtigkeit der Datensätze noch die automatische Funktion von DOMINO, die Berechnung von Gewichtungen, Hash-Integrität oder die technische Übernahme in Kern-Delta. In den geprüften Metadaten sind Hashwerte weiterhin null/nicht berechnet; es wurde kein Hash erfunden.
+
+### Offene Quellenlücke
+Der Fragenkatalog `fragen-aughra.md` ist vorhanden. Ein zugehöriger Originalbeitrag Aughras wurde im vollständigen geprüften Dateibaum des Branches `fuchs-arbeitsplatz` nicht gefunden. Status bleibt daher: QUELLE GESUCHT / IM GEPRÜFTEN REPOSITORY-BESTAND NICHT GEFUNDEN. Das beweist nicht, dass Aughra nicht geantwortet hat; der Beitrag kann in einem anderen Speicher oder Gespräch liegen. Keine Rekonstruktion aus Vermutungen.
+
+### Status der offenen Versuche nach erneuter Sichtung
+- **DOMINO-EFFIZIENZ-001:** Fachbeiträge von Wölfchen und Athyrium vorhanden; Aughra-Originalantwort fehlt im geprüften Repository-Baum. Register-/Cluster-Referenztest soeben bestanden. Die praktische Filter-, Gewichtungs- und Kern-Delta-Übernahmeprüfung bleibt offen.
+- **TITANIC-TEST-001:** Fünf Quellen ausgewählt; zwei OCR-Texte abgerufen. Drei Volltexte und Seitenbildprüfung bleiben offen. Frühere Teil- und Ergänzungsläufe sind getrennt zu behandeln; kein vollständiger Abschluss.
+- **RIPPER-TEST-001:** Pilotkorpus und Referenzraster vorhanden; unabhängige A/B/C-Läufe sind noch nicht durchgeführt. Der aktuelle Gesprächskontext darf diese unabhängigen Läufe nicht kontaminieren.
+- **NEWS-MEMORY-001/002:** Ein manueller Pilot zu zwei Speicherformen wurde dokumentiert. Der zusätzliche Zwei-Speicher-Versuch in NEWS-MEMORY-002 ist laut eigenem Protokoll noch nicht ausgeführt; die Ergebnisse von 001 dürfen nicht als Ergebnis von 002 ausgegeben werden.
+- **GEGENTEST-001:** Korpus und Protokoll vorhanden; unabhängige A/B/C- bzw. M1–M4-Läufe nicht durchgeführt. Der dokumentierte Strukturpilot ist kein Leistungsnachweis.
+- **GABERIL-LINGUISTIK-001:** Erste Quellen gesichtet; vollständiger Thread-/Medienabgleich und unabhängige linguistische Prüfung offen.
+- **ARCHITECTURE-EFFICIENCY-001:** Messplan vorhanden; Pilotmessung und vergleichbare Aufwandserfassung stehen aus.
+
+### Nächste sinnvolle Reihenfolge
+1. DOMINO: den bestandenen Strukturtest als Basis nehmen und als nächsten kleinen Schritt eine einzelne neue Information durch Eingangsstempel, Filterprüfung, Gewichtung, Kerninfo-Update und Rückverweis führen. Originalquelle zunächst behalten; keine Löschung im selben Versuch.
+2. Fehlenden Aughra-Beitrag nur aus der ursprünglichen Quelle übernehmen, falls auffindbar; bis dahin bleibt die Lücke offen.
+3. Titanic: die drei noch fehlenden Volltexte und die Seitenbildprüfung vervollständigen, bevor der Quellenkorpus als geprüft gilt.
+4. Ripper und Gegentest: unabhängige Läufe erst mit eingefrorenem Korpus, identischem Prüfbudget und getrennten frischen Sitzungen durchführen.
+5. Danach Aufwand, Fehler, Quellen- und Status-Treue vergleichen. Keine Effizienz- oder Kontrollreduktionsbehauptung ohne Messung.
+
+### Schutz- und Aussonderungsentscheidung
+Keine Dateien verschoben oder gelöscht. Die gesichteten Versuchsdateien enthalten weiterhin offene Prüfschritte, eigenständige Quellen oder benötigte Belege. Keine Änderung an `main`; alle weiteren Arbeiten bleiben im persönlichen Arbeitsbranch, sofern keine andere Freigabe erfolgt.
+
+**Lernstatus:** Ein zweiter, andersartiger Anwendungsfall der Ressourcenregulation ist noch nicht durch Löschung, sondern durch gezielte Strukturprüfung sichtbar geworden: Erst den kleinsten prüfbaren Zusammenhang testen, den Befund sauber begrenzen und erst danach den nächsten Schritt wählen. Der Nachweis betrifft diesen konkreten Referenztest, nicht bereits einen selbstständigen allgemeinen Transfer.
