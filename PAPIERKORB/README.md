@@ -33,3 +33,16 @@ Keine automatische Daueraufbewahrung: Was auch im Papierkorb keinen Nachweis-, L
 ## Status
 
 Die Ordnerstruktur und Regeln sind angelegt. Es wurden noch keine bestehenden Arbeitsdateien verschoben oder gelöscht. Die tatsächlichen Kandidaten werden einzeln geprüft.
+
+
+## Erste tatsächlich ausgeführte Aussonderung – 2026-12-15
+
+- **Datei:** `can you read me?`
+- **Ursprungsbranch:** `fuchs-arbeitsplatz`
+- **Zweck:** einmaliger Leseverbindungstest mit der Kontrollzahl 42.
+- **Prüfung:** Dateiinhalt gelesen; Ergebnis als Kurzstempel in `notes/ENTWICKLUNGS-UND-TESTPROTOKOLL.md` auf `fuchs-arbeitsplatz` gesichert.
+- **Maßnahme:** Originaldatei nach Sicherung des Testergebnisses gelöscht.
+- **Gegenprüfung:** Abruf der Datei nach dem Lösch-Commit ergab NOT_FOUND; Protokollstempel wurde erneut gelesen und ist vorhanden.
+- **Status:** ERLEDIGT / erfolgreich ausgesondert.
+
+Weitere Dateien wurden in diesem Durchgang nicht gelöscht oder verschoben. Die übrigen geprüften Arbeitsnotizen und Versuchsunterlagen enthalten offene Fragen, eigenständige Quellen oder noch nicht abgeschlossene Prüfaufträge und bleiben vorerst bestehen.
