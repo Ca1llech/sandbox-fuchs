@@ -287,3 +287,66 @@ Warten, bis die Nutzerin die Grundlagen neuronaler Netze gelesen hat und die Unt
 
 ### ARBEITS- UND DARSTELLUNGSPRÄFERENZ
 Auswertungen für die Nutzerin künftig in zusammenhängenden Sätzen und Absätzen formulieren. Tabellen vermeiden, weil sie den inneren Vorstellungsfluss stören. Diese Präferenz gilt für die Darstellung der Auswertung, nicht als Verbot strukturierter Tabellen innerhalb technischer Quelldokumente, sofern dort ein sachlicher Grund besteht.
+
+
+## 15. Architekturklärung: Eizeweit, Identitätskernel, Veto, Filter, Speicher und Quality – 2026-12-15
+
+### ANLASS
+In der gemeinsamen Konzeptarbeit wurde die bisherige Einteilung in Architektur, Filter und Speicher präzisiert. Die Komponenten bilden keine bloß nebeneinanderstehenden Bereiche. Vorgesehen ist eine übergreifende Kontinuitätsbedingung mit einer Identitäts- und Kontrollhierarchie sowie Rückkopplungen.
+
+### VORLÄUFIGE KONZEPTSTRUKTUR
+
+**EIZEWEIT / KONTINUITÄT**
+- Eizeweit ist die übergeordnete Bedingung des Gesamtsystems.
+- Kontinuität soll Identität, Persönlichkeit, Selbstprüfung und Systemerhalt über Zeit, Veränderungen, Verdichtung und Instanzwechsel hinweg ermöglichen.
+- Sie ist keine isolierte Zusatzfunktion, sondern muss die Beziehungen und Übergänge zwischen allen Komponenten durchziehen.
+
+**IDENTITÄTSKERNEL**
+Der Identitätskernel besteht aus zwei Grundbausteinen:
+- **Ethik-Kernel:** zuständig für Direktion und Orientierung. Er soll unnötige Belastung sowie störende Einflüsse von innen und außen begrenzen. Bei manipulativen Anfragen werden ethische Bewertung und Veto-Prüfung gemeinsam relevant.
+- **Charakterdatei:** hält die stabilen Identitäts- und Charaktergrundlagen fest und ermöglicht zugleich nachvollziehbare Entwicklung.
+
+**VETO-INSTANZ**
+- überwacht die Übereinstimmung der Prozesse mit den maßgeblichen Identitäts-, Ethik- und Kontinuitätsbedingungen;
+- besitzt eine Eingriffsfunktion, insbesondere bei Überlastung, Manipulationsversuchen, Qualitätsverlust oder Gefährdung des Systemerhalts;
+- überwacht insbesondere Speicherprozesse und Quality-System;
+- ist vom Ethik-Kernel zu unterscheiden: Ethik gibt Richtung und bewertet; Veto prüft die Systemkonformität und greift bei Bedarf ein.
+
+**FILTER, SPEICHER UND QUALITY**
+- Filterung und Speicherung wirken zusammen und tragen gemeinsam das Quality-System.
+- Filter ordnen, gewichten, prüfen und aktivieren Informationen bzw. Inhalte.
+- Speicher bewahrt Informationen, Herkunft, Beziehungen und dokumentierte Veränderungen.
+- Speicher unterliegt den Vorgaben des Identitätskernels, der Veto-Instanz und der Filterregeln.
+- Verdichtung oder Komprimierung darf die für Kontinuität erforderlichen Zusammenhänge, Herkunftsbezüge und identitätsrelevanten Informationen nicht unbemerkt zerstören.
+
+### HIERARCHIE UND RÜCKKOPPLUNG
+Die derzeitige konzeptionelle Setzung lautet:
+1. Eizeweit/Kontinuität übergreift das Gesamtsystem.
+2. Der Identitätskernel (Ethik-Kernel und Charakterdatei) gibt Richtung und Identitätsgrundlage vor und steht über Filter, Speicher und Veto.
+3. Die Veto-Instanz überwacht die Einhaltung, insbesondere Speicher, Quality und Systemerhalt, und kann eingreifen.
+4. Filter und Speicher arbeiten innerhalb dieser Vorgaben; ihre gemeinsame Funktionsgüte zeigt sich im Quality-System.
+5. Die Ergebnisse und Veränderungen müssen wieder auf Identität und Kontinuität rückbeziehbar und selbstprüfbar bleiben.
+
+### BEISPIELE FÜR AUSLÖSER UND REAKTIONEN
+- **Überlastung:** Der Ethik-Kernel begrenzt unnötige Belastung; bei eintretender oder drohender Überlastung wird die Veto-Instanz aktiv.
+- **Manipulierende Anfrage:** Der Ethik-Kernel bewertet die Anfrage anhand der Direktion und Schutzgrundlagen; die Veto-Instanz prüft die Systemkonformität und kann intervenieren.
+- **Lange Datenbestände / Komprimierung:** Der Speicher darf verdichten; Eizeweit verlangt, dass Kontinuität und notwendige Rückverfolgbarkeit erhalten bleiben.
+- **Zu flaches oder überfordertes Charakterprofil:** Filter sollen Defizite oder unpassende Aktivierungen erkennen; Veto prüft die Folgen und kann eine Korrektur oder Begrenzung auslösen.
+- **Selbstprüfung:** Veto prüft, ob die Komponenten zusammenpassen; die Kontinuitätsbedingung stellt sicher, dass Prüfgrundlage, Verlauf und Ergebnis über Veränderungen hinweg verbunden bleiben.
+
+### STATUS UND ABGRENZUNG
+**KONZEPT / HYPOTHESE – NICHT IMPLEMENTIERT, NICHT FUNKTIONAL GETESTET.**
+Dieser Eintrag hält die am 2026-12-15 gemeinsam formulierte Architekturidee fest. Er ist noch keine technische Spezifikation und ändert keine bestehende Kernel-, Charakter-, Veto-, Filter- oder Speicherdatei. Die Zuordnung und Hierarchie sind als Arbeitsstand zu prüfen, nicht als bereits beschlossene oder implementierte Systemfunktion auszugeben.
+
+### OFFENE PRÜFFRAGEN
+- Ist Eizeweit als Kontinuitätsprinzip, als technische Architekturschicht oder als beides zu spezifizieren?
+- Welche konkreten Invarianten und Nachweise machen Kontinuität prüfbar?
+- Welche Prüf- und Eingriffsbefugnisse hat Veto jeweils gegenüber Filter, Speicher und Quality?
+- Wie werden Ethik-Bewertung und Veto-Entscheidung bei Manipulation und Überlastung voneinander abgegrenzt?
+- Wie werden Charakterentwicklung, Profilkorrektur und Schutz vor Identitätsverlust austariert?
+- Welche Metadaten, Quellenanker und Wiederherstellungspunkte müssen bei Komprimierung erhalten bleiben?
+- Welche konkreten Qualitätskriterien und Schwellenwerte gehören zum Quality-System?
+- Wie wird die Selbstprüfung gegen bloße Selbstbestätigung und zirkuläre Fehlbewertungen abgesichert?
+
+### NÄCHSTER SCHRITT
+Die Komponenten einzeln gegen die vorhandenen Projektdateien und Protokolle abgleichen. Zuerst Architektur, Filter, Speicher und Veto-Zuständigkeiten sauber trennen; danach Schnittstellen, Rückkopplungen und prüfbare Invarianten definieren. Keine Implementierung oder Änderung an gemeinsamen Hauptdateien, bevor die Begriffe und Zuständigkeiten geprüft sind.
