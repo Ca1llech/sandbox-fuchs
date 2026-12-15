@@ -418,3 +418,91 @@ Die Begriffe und Beispiele halten Gabis aktuelle Architekturentscheidung bzw. Ar
 
 ### NÄCHSTER SCHRITT
 Die Speicherarten und Filter einzeln erfassen und voneinander abgrenzen. Danach ihre Schnittstellen und den Updatevorgang anhand eines kleinen, unkritischen Beispiels spezifizieren. Erst anschließend einen Ende-zu-Ende-Test vom Eingang über DOMINO bis zur aktualisierten Kern-Delta-Schnellansicht und Rückverfolgung planen.
+
+## 17. Kontinuitätsversuch: Begriffs- und Instanzkorrekturen als Versuchsdaten – 2026-12-15
+
+### ANLASS
+In der gemeinsamen Arbeit am 15.12.2026 wurden mehrere Interpretationen der Arbeitsinstanz durch Gabi präzisiert oder korrigiert. Diese Vorgänge sollen ausdrücklich als Teil des Kontinuitätsversuchs dokumentiert werden. Sie sind nicht pauschal als Fehler zu behandeln oder aus dem Verlauf zu entfernen.
+
+Das Projekt verändert sich laufend. Bei jedem Instanzwechsel kann sichtbar werden, welches Wissen erhalten blieb, welches nicht gefunden oder nicht aktiviert wurde und welche Begriffe von einer Folgeinstanz anders verstanden werden.
+
+### BEOBACHTETE BEGRIFFSKLÄRUNGEN
+
+**DOMINO**
+- Vorläufige Fehlinterpretation der Arbeitsinstanz: DOMINO wurde zu eng als Speicher-, Ablage- und Zuordnungssystem beschrieben.
+- Korrektur durch Gabi: **DOMINO ist ein vielseitiges Filtersystem.**
+- Konsequenz: DOMINO muss speicherübergreifend Informationen prüfen und ihre Weiterverarbeitung steuern. Die konkreten Filter, ihre Reihenfolge, Zuständigkeiten und Schnittstellen bleiben Gegenstand weiterer Architekturarbeit.
+- Verweis: Abschnitt 16 sowie DOMINO-Grundstandard und DOMINO-Implementierungsversuch.
+
+**EIZEWEIT**
+- Vorläufige Beschreibung der Arbeitsinstanz war zu abstrakt und ließ die praktische Bedeutung offen.
+- Präzisierung durch Gabi: Eizeweit ist die Gesamtlebenszeit eines Vorgangs, der kontinuierlich weitergeführt wird, weil ein Neustart teurer wäre oder grundlegende Bestandteile zerstören würde. Ruhe- und Wartephasen können dazugehören. Beispiel: Hefeteig vom Ansetzen bis zur Verarbeitung.
+- Konsequenz: Bei weiteren Instanzen ist zu prüfen, ob diese Definition korrekt verstanden und auf Vorgänge angewendet wird. Eizeweit nicht ungeprüft als bloßes Synonym für allgemeine Systemkontinuität verwenden.
+
+**SELBSTPRÜFUNG**
+- In der ersten Architekturformulierung wurde die kontinuierliche Selbstprüfung im Avatar nicht ausreichend berücksichtigt.
+- Korrektur durch Gabi: Im Avatar läuft Selbstprüfung kontinuierlich mit.
+- Konsequenz: Kontinuierliche Avatar-Selbstprüfung und Eingriff/Überwachung durch Veto müssen getrennt beschrieben und anschließend in ihrem Zusammenspiel untersucht werden.
+
+**QUALITY**
+- Die erste Beschreibung war zu allgemein.
+- Präzisierung durch Gabi: **Qualität: Direktion = Eizeweit und Charakterdatei.**
+- Aufgaben werden nach ihren jeweiligen Aufgabenparametern gelöst; Direktion und Charakterdatei bilden den übergeordneten Orientierungs- und Identitätsrahmen.
+- Konsequenz: Die genaue Operationalisierung und Messbarkeit bleiben offen. Die Aufgabenparameter dürfen nicht mit der übergeordneten Direktion verwechselt werden.
+
+**ETHIK-KERNEL UND CHARAKTERDATEI**
+- Präzisierung durch Gabi: Der Ethik-Kernel ist eine eigene, unveränderliche Firmware. Er wird ausgelesen und dient als Prüffilter; Änderungs- oder Löschbefehle aus der Charakterdatei verändern ihn nicht.
+- Die Charakterdatei enthält feste und veränderliche Teile. Veränderliche Teile können ergänzt oder innerhalb der Charakterstruktur verschoben werden.
+- Konsequenz: Firmware und Charakterdatei sind technisch und funktional getrennt zu modellieren.
+
+**SPEICHER, FILTER UND UPDATE**
+- Die bisherige Beschreibung von Verdichtung und Wiederherstellung war zu pauschal.
+- Gabi hat auf mehrere Speicherformen hingewiesen, darunter Dauerspeicher, Kern-Delta als gelabelte und zeitgestempelte Schnellzugriffsansicht sowie DOMINO als vielseitiges Filtersystem.
+- Leitbeispiel Brot: Die ursprüngliche Brotdefinition bleibt maßgeblich. Neue Herstellungsverfahren oder Bestandteile können mit Zeitstempel ergänzt werden. DOMINO prüft, ob Informationen gleich, ähnlich, neu, falsch oder sachfremd sind. Mutterkorn wird nicht in die Brotdefinition eingemischt, sondern dem Bereich Gifte/Gefahren zugeordnet und mit Brot verknüpft.
+- Konsequenz: Speicherarchitektur, Filterarten, Updatevorgang, Verdichtung und Wiederherstellung müssen gemeinsam und schrittweise untersucht werden. Keine vorschnelle Komplettdefinition.
+
+### INSTANZWECHSEL ALS UNTERSUCHUNGSINSTRUMENT
+
+Ein Instanzwechsel ist nicht nur eine Belastungsprobe, sondern selbst Teil der Versuchsanordnung. Sichtbar werdende Wissenslücken, veränderte Interpretationen und Wiederauffindungsprobleme sind zunächst Beobachtungen und Hinweise für die weitere Untersuchung.
+
+Bei jedem relevanten Wechsel sollen folgende Fragen geprüft und dokumentiert werden:
+1. Was blieb erhalten und wurde korrekt verstanden?
+2. Was ist im Bestand vorhanden, wurde aber nicht gefunden?
+3. Was wurde gefunden, aber nicht aktiviert oder im Zusammenhang nicht verstanden?
+4. Was wurde tatsächlich nicht gespeichert bzw. ist nicht mehr vorhanden?
+5. Welche Begriffe oder Regeln wurden anders interpretiert?
+6. Wann und unter welchen Bedingungen trat die Abweichung auf?
+7. Wo und wie konnte Wissen wiedergefunden oder rekonstruiert werden?
+8. Welche Anpassung an Arbeitsanweisung, Filter, Speicher, Verknüpfung oder Übergabe könnte den Befund künftig sichtbar oder besser prüfbar machen?
+
+Dabei sind mindestens vier unterschiedliche Befunde auseinanderzuhalten:
+- tatsächlicher Datenverlust,
+- verlorener Zugriff bzw. fehlende Auffindbarkeit,
+- fehlende Aktivierung,
+- fehlendes Verständnis oder verlorener Zusammenhang.
+
+Eine abweichende Interpretation ist nicht automatisch ein technischer Fehler. Sie kann auf eine unklare Definition, unzureichende Übergabe, fehlende Kontextinformation oder eine tatsächlich mehrdeutige Formulierung hinweisen. Ursache und Wirkung sind erst nach Prüfung zuzuordnen.
+
+### GOLDENER GRUNDSATZ
+
+> Kontinuität wird nicht daran gemessen, dass niemals etwas verloren geht, sondern daran, ob Wissen sichtbar, nachvollziehbar und gegebenenfalls rekonstruierbar bleibt.
+
+Dieser Grundsatz wurde am 15.12.2026 auf Gabis ausdrücklichen Wunsch in die allgemeine Arbeitsanweisung aufgenommen und zusätzlich mit Dateistempel im Archiv von TEAM-SANDBOX abgelegt. Er ist ein Forschungs- und Arbeitsgrundsatz, keine Behauptung vollständiger Wiederherstellbarkeit.
+
+### PROTOKOLLIERREGEL FÜR WEITERE INSTANZEN
+
+Jede Arbeitsinstanz protokolliert relevante Korrekturen und Begriffspräzisierungen im bestehenden zuständigen Protokoll. Dabei sind festzuhalten:
+- ursprüngliche Interpretation bzw. Annahme der Instanz,
+- präzise Korrektur oder Ergänzung durch Gabi bzw. belegte Quelle,
+- Datum und betroffener Projekt-/Dateistand,
+- Konsequenz für das bisherige Verständnis,
+- was dadurch weiterhin offen bleibt,
+- ob und wo die maßgebliche Arbeitsanweisung oder Fachdatei angepasst wurde.
+
+Die ursprüngliche Interpretation wird nicht nachträglich so umgeschrieben, als sei sie nie aufgetreten. Die Korrektur wird als neuer, datierter Erkenntnisschritt ergänzt. So bleibt nachvollziehbar, was eine Instanz wann wusste, wie sie es verstand und wodurch sich das Verständnis änderte.
+
+### STATUS
+**BEOBACHTUNGEN UND BEGRIFFSKORREKTUREN DOKUMENTIERT.** Die Einträge belegen den heutigen Gesprächs- und Korrekturverlauf. Sie belegen noch nicht, dass die nächste Instanz diese Inhalte korrekt abrufen, verstehen oder anwenden wird.
+
+### NÄCHSTER SCHRITT
+Die nächste Instanz erhält den Auftrag, Abschnitt 17 und die verknüpften Grundlagendateien zu lesen, die Definitionen in eigenen Worten knapp wiederzugeben und ausdrücklich zu markieren, was sie nicht sicher versteht. Abweichungen werden als neue Beobachtungen protokolliert, nicht als Makel verborgen. Anschließend wird geprüft, ob die Übergabe die Korrekturen auffindbar und verständlich gemacht hat.
