@@ -14,7 +14,9 @@
 
 ## 1. Zweck und Leitprinzipien
 
-Der Standard soll Informationen so kennzeichnen und verknüpfen, dass unterschiedliche Systeme sie lesen, zuordnen, prüfen, weitergeben und später rekonstruieren können.
+DOMINO ist ein vielseitiges Filtersystem für eingehende und bereits gespeicherte Informationen. Es prüft, vergleicht, erkennt, ordnet, gewichtet, verknüpft und leitet Informationen je nach Ergebnis weiter. Dazu gehören insbesondere Wiedererkennen und Dublettenprüfung, Gleichheit und Ähnlichkeit, Neuheit, Widerspruch und Korrekturbedarf, Relevanz, Kontextpassung, Herkunft, Status sowie mögliche Fehlzuordnung oder Störung. DOMINO wirkt damit über mehrere Speicher und Arbeitsansichten hinweg; es ist selbst nicht mit einem einzelnen Speicher oder dem Kern-Delta gleichzusetzen.
+
+Der Standard soll die dafür benötigten Informationen so kennzeichnen und verknüpfen, dass unterschiedliche Systeme sie lesen, prüfen, weitergeben und später rekonstruieren können.
 
 Verbindliche Leitprinzipien:
 
@@ -38,7 +40,7 @@ Verbindliche Leitprinzipien:
 | Datenlink (`link`) | Gerichtete oder ausdrücklich ungerichtete Beziehung zwischen zwei identifizierten Objekten |
 | Handlungsempfehlung (`action`) | Eigenständige, wiederverwendbare Handlungsregel mit Bedingungen, Grenzen und möglichen Ausführungen |
 | Stammdatei (`concept`) | Dauerhafter Anker für ein Konzept; enthält oder referenziert den maßgeblichen Ursprung |
-| Domino-Sicht (`derived_view`) | Regenerierbare, abgeleitete Auswahl-/Verdichtungssicht; niemals Originalquelle |
+| DOMINO-Sicht (`derived_view`) | Regenerierbare, durch DOMINO-Filter erzeugte Auswahl-, Prüf- oder Verdichtungssicht; niemals Originalquelle. DOMINO selbst ist das vielseitige Filtersystem, nicht diese einzelne Sicht. |
 | Gruppe (`group`) | Herkunfts- oder Zugehörigkeitsraum, z. B. ein beitragendes System oder eine Forschungsgruppe |
 | Pfad (`path`) | Nachvollziehbare Folge von Links, über die ein System zu einem Objekt gelangt ist |
 
@@ -278,13 +280,32 @@ Ein Cluster kann auf mehrere Handlungsempfehlungen verweisen. Die Auswahl erfolg
 - Tote, gesperrte oder nicht vertrauenswürdige Ziele werden markiert, nicht stillschweigend übersprungen.
 - Unbekannte Linktypen dürfen erhalten bleiben, aber ein älterer Reader darf ihnen keine erfundene Semantik geben.
 
-### 8.4 Rolle von DOMINO
+### 8.4 Rolle von DOMINO als vielseitiges Filtersystem
 
-DOMINO filtert, verknüpft, prüft und ordnet Kandidaten. Es darf Informationen zurückstellen, aber nicht still löschen. Jede Eingangs-ID bleibt nach dem Durchlauf als aktiv, übersetzt oder zurückgestellt repräsentiert:
+DOMINO ist kein einzelner Ablageort und keine bloße Dublettenprüfung. Es ist ein vielseitiges Filtersystem, das auf neue Eingänge ebenso wie auf bereits gespeicherte Informationen angewendet werden kann. Es arbeitet mit unterschiedlichen Prüf- und Auswahlfiltern, unter anderem:
+
+- **Wiedererkennung:** Ist der Gegenstand oder die Information bereits vorhanden?
+- **Gleichheit und Dubletten:** Ist es dieselbe Information oder eine echte Wiederholung?
+- **Ähnlichkeit und Überschneidung:** Gibt es inhaltliche Nähe, ohne dass die Datensätze identisch sind?
+- **Neuheit und Ergänzung:** Welche Erkenntnis ist tatsächlich neu und an welcher bestehenden Grundinformation kann sie sinnvoll ergänzt werden?
+- **Widerspruch und Korrektur:** Steht der Eingang im Konflikt mit vorhandenem Wissen, und ist eine frühere Aussage zu korrigieren oder neu zu bewerten?
+- **Relevanz und Kontext:** Gehört die Information in den gerade bearbeiteten Zusammenhang oder ist sie nur damit verbunden?
+- **Fehlzuordnung und Störung:** Ist etwas zwar im Eingang enthalten, gehört aber fachlich an eine andere Stelle oder muss als Risiko bzw. Störung gesondert behandelt werden?
+- **Herkunft und Status:** Welche Quelle, welcher Zeitbezug und welcher Erkenntnisstatus müssen erhalten bleiben?
+
+DOMINO kann Informationen aktivieren, ergänzen, verknüpfen, zur Prüfung zurückstellen oder einem anderen Wissensbereich zuordnen. Es darf dabei keine Information still löschen, keine Unsicherheit einebnen und keine fremde oder sachfremde Information in eine Grunddefinition hineinmischen.
+
+DOMINO arbeitet speicherübergreifend. Es kann beispielsweise einen dauerhaft gespeicherten Grundbestand mit einer schnellen Kern-Delta-Ansicht abgleichen und neue Eingänge gegen beide prüfen. Die konkrete Aufteilung der Speicher und Filter sowie ihre Schnittstellen sind noch weiter zu spezifizieren.
+
+Jede Eingangs-ID bleibt nach einem Filterdurchlauf nachvollziehbar repräsentiert, zum Beispiel als übernommen/ergänzt, verknüpft/umgeordnet, zur Prüfung zurückgestellt oder als Dublette erkannt. Die bisherige Bilanzformel
 
 `Eingang = aktiv + übersetzt + zurückgestellt; Rest = 0`
 
-Die Bilanzprüfung allein genügt nicht: Zusätzlich müssen Inhaltstreue, Status, Herkunft, Beziehungen und Wirkungen geprüft werden.
+kann als Kontrollidee dienen, reicht aber allein nicht als Qualitätsnachweis. Zusätzlich müssen Inhaltstreue, Status, Herkunft, Beziehungen und die fachliche Wirkung der Zuordnung geprüft werden.
+
+**Beispiel Brot:** Die ursprüngliche Brotdefinition bleibt als Grundinformation erhalten. Ein neuer Eingang zu einem Herstellungsverfahren wird darauf geprüft, ob er bereits bekannt, ähnlich oder tatsächlich neu ist. Neue Verfahren oder mögliche Bestandteile können mit Zeitbezug ergänzt werden, ohne die ursprüngliche Definition zu ersetzen. Taucht Mutterkorn auf, wird es nicht in die Brotdefinition aufgenommen: DOMINO erkennt die sachfremde bzw. störungsrelevante Information, ordnet sie dem Wissensbereich Gifte zu und stellt eine nachvollziehbare Beziehung zu Brot her. Die Information bleibt erhalten, aber an der fachlich passenden Stelle.
+
+DOMINO ist in diesem Dokument als Architektur- und Funktionskonzept beschrieben. Die tatsächliche automatische Ausführung dieser Filter ist durch die vorhandenen Vorlagen und Dokumente noch nicht nachgewiesen.
 
 ## 9. Diagramme
 
