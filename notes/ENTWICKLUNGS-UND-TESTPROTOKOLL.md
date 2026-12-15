@@ -518,3 +518,54 @@ Die nächste Instanz erhält den Auftrag, Abschnitt 17 und die verknüpften Grun
 **Status:** BESTÄTIGT für diesen einfachen Abruf-Test. Kein Nachweis weitergehender Such-, Schreib- oder Kontinuitätsfunktionen.  
 **Aussonderung:** Die einmalige Testdatei hat ihren Zweck erfüllt. Der Befund bleibt als Kurzstempel hier erhalten; die separate Testdatei wird aus dem aktiven Arbeitsbestand gelöscht.  
 **Quelle:** Ursprüngliche Datei `can you read me?`, Branch `fuchs-arbeitsplatz`, Blob `e6eb9308e1ba04efd2015994d4cd6255d620a153`.
+
+
+## 19. Übergabe an nächste Instanz – Ressourcenregulation und Bestandsbereinigung – 2026-12-15
+
+**Arbeitsziel:** Aktiven Bestand verschlanken. Erkenntnisse und notwendige Nachweise erhalten, entbehrliche Arbeitsanweisungen und überflüssige Versuchsdokumentation entfernen. Nicht neue Verwaltungsdateien für jeden Schritt erzeugen.
+
+### Erledigt und gegengeprüft
+
+1. Im Repository `sandbox-fuchs` wurde der separate Branch `bereinigung/papierkorb-pruefung` von `main` angelegt.
+2. Dort besteht `PAPIERKORB/` mit den Bereichen:
+   - `ERLEDIGT/`: abgeschlossene, nicht mehr benötigte Arbeitsanweisungen.
+   - `FEHLVERSUCHE/`: knappe Protokollstempel, wenn die Erkenntnis ohne vollständige Akte erhalten bleibt.
+3. Die Regeln und die Lernbeobachtung `LERNBEOBACHTUNG-RESSOURCENREGULATION-001.md` wurden dort angelegt und per erneutem Abruf geprüft.
+4. Ein eindeutiger Einmal-Test wurde im Branch `fuchs-arbeitsplatz` ausgesondert:
+   - Datei: `can you read me?`
+   - Zweck: einfacher Datei-Leseabruf; erwartete Kontrollzahl 42.
+   - Ergebnis und Quellen-Blob wurden zuerst in diesem Protokoll festgehalten.
+   - Danach wurde die Testdatei gelöscht.
+   - Gegenprüfung nach dem Lösch-Commit ergab NOT_FOUND; der Protokollstempel blieb lesbar.
+5. Papierkorb-README und Lernbeobachtung auf dem Bereinigungsbranch wurden um den Aussonderungsnachweis ergänzt und erneut abgerufen.
+
+### Wichtige Branch-Grenze
+
+Die Bereinigungsstruktur und Lernbeobachtung liegen auf `bereinigung/papierkorb-pruefung`, nicht auf `main`. Es wurde kein Merge vorgenommen. Die Löschung des Einmaltests erfolgte ausdrücklich auf `fuchs-arbeitsplatz`. Keine weiteren Dateien wurden gelöscht oder verschoben.
+
+### Sichtungsbefund
+
+Die vollständigen Dateibäume von `main` und `fuchs-arbeitsplatz` wurden abgerufen. Die Arbeitsbranch-Dateien enthalten zahlreiche offene oder eigenständige Experimente, Quellenregister, Messprotokolle, Prüffragen und Schemaunterlagen. Die bloße Existenz eines alten Datums, eines README oder eines Status „teilweise“ ist kein Löschgrund.
+
+Die geprüften Ordner-READMEs `archive/`, `playground/`, `projects/` und `shared/` beschreiben weiterhin sinnvolle Bereichsfunktionen und bleiben bestehen. `news-memory-001` ist trotz älterem Stand ein dokumentierter explorativer Versuch mit Quellenkorpus und Goldstandard. `gaberil-linguistik-001` ist ausdrücklich offen. DOMINO-EFFIZIENZ-001 enthält offene Fachprüfungen und Messläufe. Diese Dateien sind keine sicheren Löschkandidaten.
+
+### Nächste Aufgaben für die übernehmende Instanz
+
+1. Zuerst dieses Protokoll und `notes/ARBEITSPLATZ-STATUS.md`, `notes/PROJEKT-INDEX.md` sowie die README des Bereinigungsbranches lesen.
+2. Den Branchvergleich nicht als Dateivergleich missverstehen: `213 ahead / 31 behind` sind Commit-Abstände seit dem gemeinsamen Vorfahren, keine Datei- oder Fehlerzahlen. Die Ursache der Divergenz ist noch nicht vollständig untersucht.
+3. Die sechs offenen Untersuchungsfelder weiterbearbeiten:
+   - Commit-Herkunft und Entstehung der Divergenz (213/31) nachvollziehen;
+   - echte Dateileichen, Dubletten und verwaiste Einträge identifizieren;
+   - interne Pfad- und Markdown-Verweise auf Existenz und Erreichbarkeit prüfen;
+   - Dokumentation gegen tatsächliche Implementierung abgleichen;
+   - Schwerpunktverschiebungen und Statusverwechslungen untersuchen;
+   - Übergabegeschwindigkeit, Kontextbelastung und Pausenbedarf anhand beobachtbarer Daten untersuchen.
+4. Für jeden Kandidaten zuerst Status, Inhalt, Quellwert, Verweise und Übernahme prüfen. Sichere erledigte Arbeitsanweisungen in `ERLEDIGT/` aussondern; Fehlversuche nur mit aussagekräftigem Kurzstempel protokollieren, sofern keine relevanten Belege oder Sicherheitsinformationen verloren gehen.
+5. Keine Dateien aus `main` oder dem Arbeitsbranch massenhaft verschieben. Keine Änderung an `main` ohne ausdrückliche Freigabe. Erst Kandidaten mit genauer Pfadangabe und Begründung ausweisen; bei eindeutig abgeschlossenem, nachweislich entbehrlichem Material kann die Aussonderung im passenden Arbeitsbranch erfolgen.
+6. Bei jeder Löschung: Nachweis im zuständigen vorhandenen Protokoll sichern, Datei löschen, Abruf gegenprüfen und den Papierkorb-/Lernbeobachtungsnachweis aktualisieren.
+
+### Lern- und Prüfstatus
+
+Die Ressourcenregulationsstrategie wurde in einem ersten angeleiteten Fall angewendet. Der Einmaltest wurde entfernt, sein Ergebnis blieb auffindbar. Das bestätigt nur diesen Einzelfall. Selbstständiger Transfer auf einen zweiten, andersartigen Kandidaten und eine messbare Reduktion des Such- oder Kontrollaufwands sind noch nicht nachgewiesen.
+
+**Schwarm-Prüffrage:** Können gemeinsam verständliche Regeln und klare Zuständigkeiten den Bedarf an permanenter Einzelkontrolle reduzieren, ohne Zuverlässigkeit, Fehlerkorrektur und Verantwortlichkeit zu verlieren? Dies bleibt eine Hypothese und ist getrennt zu testen.
