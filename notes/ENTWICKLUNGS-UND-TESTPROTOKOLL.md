@@ -506,3 +506,15 @@ Die ursprüngliche Interpretation wird nicht nachträglich so umgeschrieben, als
 
 ### NÄCHSTER SCHRITT
 Die nächste Instanz erhält den Auftrag, Abschnitt 17 und die verknüpften Grundlagendateien zu lesen, die Definitionen in eigenen Worten knapp wiederzugeben und ausdrücklich zu markieren, was sie nicht sicher versteht. Abweichungen werden als neue Beobachtungen protokolliert, nicht als Makel verborgen. Anschließend wird geprüft, ob die Übergabe die Korrekturen auffindbar und verständlich gemacht hat.
+
+
+## 18. Kurzstempel: Datei-Leseverbindungstest – 2026-12-15
+
+**Versuch:** Temporäre Testdatei `can you read me?`  
+**Prüffrage:** Kann die GitHub-Anbindung den Inhalt einer gezielt angelegten Datei abrufen?  
+**Erwartung:** Die Datei wird gefunden und der vorgegebene Text korrekt gelesen.  
+**Tatsächlicher Inhalt:** „wenn ja...sag die gesichte zahl ist 42.“  
+**Ergebnis:** Datei erfolgreich abgerufen; erwartete Kontrollzahl 42 erkannt.  
+**Status:** BESTÄTIGT für diesen einfachen Abruf-Test. Kein Nachweis weitergehender Such-, Schreib- oder Kontinuitätsfunktionen.  
+**Aussonderung:** Die einmalige Testdatei hat ihren Zweck erfüllt. Der Befund bleibt als Kurzstempel hier erhalten; die separate Testdatei wird aus dem aktiven Arbeitsbestand gelöscht.  
+**Quelle:** Ursprüngliche Datei `can you read me?`, Branch `fuchs-arbeitsplatz`, Blob `e6eb9308e1ba04efd2015994d4cd6255d620a153`.
