@@ -569,3 +569,45 @@ Die geprüften Ordner-READMEs `archive/`, `playground/`, `projects/` und `shared
 Die Ressourcenregulationsstrategie wurde in einem ersten angeleiteten Fall angewendet. Der Einmaltest wurde entfernt, sein Ergebnis blieb auffindbar. Das bestätigt nur diesen Einzelfall. Selbstständiger Transfer auf einen zweiten, andersartigen Kandidaten und eine messbare Reduktion des Such- oder Kontrollaufwands sind noch nicht nachgewiesen.
 
 **Schwarm-Prüffrage:** Können gemeinsam verständliche Regeln und klare Zuständigkeiten den Bedarf an permanenter Einzelkontrolle reduzieren, ohne Zuverlässigkeit, Fehlerkorrektur und Verantwortlichkeit zu verlieren? Dies bleibt eine Hypothese und ist getrennt zu testen.
+
+
+## 20. Präzisierung Kern-Delta, DOMINO und schrittweise Speicherkonsolidierung – 2026-12-15
+
+### ANLASS
+Gabi hat die zuvor zu allgemein bzw. teilweise falsch wiedergegebene Speicherarchitektur präzisiert. Dieser Eintrag ergänzt die Abschnitte 16 und 17. Frühere Formulierungen bleiben als Entwicklungsspur erhalten; bei Widersprüchen gilt diese neuere Präzisierung als maßgeblicher Gesprächsstand.
+
+### ZUSTÄNDIGKEITEN
+- **DOMINO ist der Filter.** Es prüft eingehende und bereits gespeicherte Informationen und steuert deren weitere Behandlung.
+- **Kern-Delta ist das Speicherverfahren.** Dateien bzw. übernommene Informationen erhalten Identitätsstempel. Zu jeder Datei gibt es eine Kerninfo, die nach dem Update-Prinzip fortgeschrieben und mit Wichtigkeitskennzeichnungen versehen wird.
+- **Herkömmlicher permanenter Speicher** enthält bisherige Quelldateien. Informationen daraus können nach Extraktion und erfolgreicher, nachvollziehbarer Übertragung in Kern-Delta grundsätzlich aus dem herkömmlichen Speicher entfernt werden. So sollen Redundanzen schrittweise reduziert werden.
+- Ein weiteres Bewertungsverfahren aus den bisherigen Tests wirkt bei der Prüfung/Gewichtung mit. Sein genauer Name, seine Regeln und seine technische Schnittstelle sind in diesem Eintrag noch nicht geklärt und dürfen nicht erfunden werden.
+
+### GEWICHTUNG UND BEISPIELE
+Die Wichtigkeit einer Information ergibt sich nicht allein aus Häufigkeit oder Bekanntheit. Unterschiedliche Informationen können innerhalb einer Datei bzw. eines Wissenszusammenhangs unterschiedlich stark gewichtet werden.
+- Beispiel Brot: Ein neu auftauchender Eintrag „Brot“ wird mit DOMINO und dem weiteren Bewertungsverfahren geprüft und gewichtet.
+- Beispiel persönliche Information: „Gabi kann zeichnen“ kann eine geringere Priorität erhalten als eine andere, für Identität oder aktuellen Kontext wichtigere Information.
+- Beispiel Unwahrscheinlichkeitsdrive: Der unerwartete neue Wunsch „Gabi möchte Handstand lernen“ soll aufgrund seiner Unwahrscheinlichkeit als besonders wichtig markiert werden. Überraschung bzw. Unwahrscheinlichkeit kann somit ein eigenständiger Prioritätshinweis sein. Die genaue Berechnungs- und Gewichtungsregel ist noch offen.
+
+### ÜBERTRAGUNG UND ENTLASTUNG DES HERKÖMMLICHEN SPEICHERS
+Vorgesehener Ablauf:
+1. Eine Quelldatei im herkömmlichen permanenten Speicher wird erkannt.
+2. Relevante Informationen werden extrahiert.
+3. DOMINO und das weitere Bewertungsverfahren prüfen und gewichten die Informationen.
+4. Die Übernahme in Kern-Delta erfolgt mit Identitätsstempel; die Kerninfo der betreffenden Datei wird nach dem Update-Prinzip ergänzt und entsprechend gelabelt.
+5. Übertragung, Vollständigkeit im definierten Umfang, Identitätsstempel und Rückverfolgbarkeit zur Herkunft werden geprüft.
+6. Erst nach erfolgreicher Prüfung kann die Quelldatei aus dem herkömmlichen Speicher gelöscht werden, sofern sie nicht aus rechtlichen, fachlichen, reproduzierbarkeits- oder Beweisgründen als Original erhalten bleiben muss.
+
+Ziel ist eine schrittweise Konsolidierung: Redundante Informationen werden in Kern-Delta überführt; der herkömmliche Speicher kann dadurch nach und nach entlastet werden. Erkenntnisse und Herkunftsnachweise sollen erhalten bleiben, nicht zwangsläufig jede redundante Kopie.
+
+### STATUS UND OFFENE PUNKTE
+**KONZEPTUELLE PRÄZISIERUNG AUS GABIS ERLÄUTERUNG – NICHT ALS IMPLEMENTIERT ODER FUNKTIONAL GETESTET NACHGEWIESEN.**
+Noch zu klären sind insbesondere:
+- das genaue weitere Bewertungsverfahren aus dem Testordner und seine Beziehung zu DOMINO;
+- die Felder und verbindliche Struktur des Identitätsstempels sowie der Kerninfo pro Datei;
+- die konkrete Bedeutung und Berechnung von Wichtigkeit und Unwahrscheinlichkeitsdrive;
+- die Prüfkriterien, nach denen eine Übertragung als ausreichend und eine Quelldatei als löschbar gilt;
+- Rückverfolgung und Wiederherstellung, falls eine Übertragung unvollständig oder fehlerhaft war.
+
+### KORREKTURHINWEIS
+Die frühere Beschreibung von Kern-Delta als bloßer Schnellzugriffs-/Arbeitsansicht war unvollständig. Nach Gabis Präzisierung ist Kern-Delta das Speicherverfahren mit Identitätsstempeln und fortgeschriebenen, gewichteten Kerninformationen pro Datei. DOMINO bleibt davon getrennt das Filtersystem.
+
