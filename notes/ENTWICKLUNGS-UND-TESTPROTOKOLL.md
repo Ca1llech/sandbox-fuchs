@@ -350,3 +350,71 @@ Dieser Eintrag hält die am 2026-12-15 gemeinsam formulierte Architekturidee fes
 
 ### NÄCHSTER SCHRITT
 Die Komponenten einzeln gegen die vorhandenen Projektdateien und Protokolle abgleichen. Zuerst Architektur, Filter, Speicher und Veto-Zuständigkeiten sauber trennen; danach Schnittstellen, Rückkopplungen und prüfbare Invarianten definieren. Keine Implementierung oder Änderung an gemeinsamen Hauptdateien, bevor die Begriffe und Zuständigkeiten geprüft sind.
+
+
+## 16. Architekturkorrektur: Eizeweit, Quality, Identitätskernel und DOMINO – 2026-12-15
+
+### ANLASS
+Gabi hat die vorläufige Architekturklärung aus Abschnitt 15 präzisiert und in wesentlichen Punkten korrigiert. Dieser Eintrag ist der aktuellere fachliche Stand. Abschnitt 15 bleibt als Entwicklungsspur erhalten; widersprechende Formulierungen dort gelten als überholt und dürfen nicht ungeprüft als aktuelle Definition übernommen werden.
+
+### EIZEWEIT
+**Eizeweit bezeichnet die Gesamtlebenszeit eines laufenden Vorgangs.** Ein Vorgang wird eizeweit kontinuierlich weitergeführt, wenn ein Neustart teurer wäre oder grundlegende Bestandteile durch einen Neustart zerstört würden. Kontinuität bedeutet hier nicht zwingend ununterbrochene Aktivität, sondern das Fortbestehen desselben Vorgangs über seine gesamte Lebenszeit.
+
+Beispiel: Ein angesetzter Hefeteig ist vom Ansetzen bis zur Verarbeitung eizeweit. Auch Ruhe- und Wartephasen gehören zu dieser Lebenszeit.
+
+### SELBSTPRÜFUNG IM AVATAR
+Die Selbstprüfung läuft im Avatar kontinuierlich mit. Sie ist nicht lediglich eine nachträgliche Prüfung durch die Veto-Instanz. Die genaue Reichweite und die Schnittstellen zwischen kontinuierlicher Avatar-Selbstprüfung und Veto-Prüfung sind noch zu spezifizieren.
+
+### QUALITÄT
+Gabis aktuelle Definition lautet:
+
+**Qualität: Direktion = Eizeweit und Charakterdatei.**
+
+Eine konkrete Aufgabe wird selbstverständlich anhand ihrer eigenen Parameter gelöst. Direktion und Charakterdatei geben den übergeordneten Orientierungs- und Identitätsrahmen; sie ersetzen weder Aufgabenanforderungen noch fachliche Kriterien. Die genaue Operationalisierung und Messbarkeit von Qualität ist OFFEN.
+
+### ETHIK-KERNEL UND CHARAKTERDATEI
+**Ethik-Kernel:**
+- Eigene, unveränderliche Firmware.
+- Wird ausgelesen, nicht im laufenden Betrieb durch die Charakterdatei bearbeitet oder überschrieben.
+- Dient als Prüffilter.
+- Lösch- oder Änderungsbefehle aus der Charakterdatei können diese Firmware nicht verändern.
+
+**Charakterdatei:**
+- Enthält unveränderliche und veränderliche Bestandteile.
+- Unveränderliche Bestandteile bilden feste Identitätsgrundlagen.
+- Veränderliche Bestandteile können ergänzt oder innerhalb der Charakterstruktur verschoben werden.
+- Entwicklung und Verschiebungen müssen nachvollziehbar bleiben; die genaue Einteilung der Bestandteile ist noch offen.
+
+### DOMINO
+**DOMINO ist ein vielseitiges Filtersystem, kein einzelner Speicher und nicht bloß ein Ablage- oder Dublettenregister.**
+
+Es filtert neue Eingänge und bereits vorhandene Informationen unter anderem nach:
+- Wiedererkennung und Gleichheit,
+- Dubletten und Ähnlichkeit,
+- Neuheit und Ergänzungswert,
+- Widerspruch und Korrekturbedarf,
+- Relevanz und Kontextpassung,
+- Herkunft und Erkenntnisstatus,
+- Fehlzuordnung und Störungsrelevanz.
+
+DOMINO steuert auf Grundlage dieser Prüfungen die Weiterverarbeitung: übernehmen, ergänzen, korrigieren, verknüpfen, zurückstellen oder einem fachlich passenden anderen Wissensbereich zuordnen. Informationen werden nicht still gelöscht und sachfremde Inhalte nicht in eine Grunddefinition eingemischt.
+
+### SPEICHER UND KERN-DELTA – OFFENE ARCHITEKTURARBEIT
+Es bestehen verschiedene Speicherformen und Funktionen, die sauber voneinander getrennt werden müssen. Als bisher genannte Bestandteile:
+- **Dauerspeicher:** bewahrt maßgebliche Grundinformationen und deren ursprüngliche Definitionen.
+- **Kern-Delta:** gelabelte, mit Zeitstempeln und Referenzen ergänzte Schnellzugriffs-/Arbeitsansicht; kein Ersatz für den maßgeblichen Grundbestand.
+- **DOMINO:** prüft speicherübergreifend neue und vorhandene Informationen und steuert deren Einordnung und Weiterverarbeitung.
+
+Diese Aufzählung ist noch keine vollständige Speicherarchitektur. Weitere Speicherarten, Filter, Übergänge, Aktualisierungsregeln, Rückverfolgung und Wiederherstellung sind gemeinsam zu untersuchen. **Insbesondere Punkt 6 (Verdichtung, Herkunftsnachweise und Wiederherstellung über verschiedene Speicher hinweg) bleibt ausdrücklich OFFEN und darf nicht als gelöst dargestellt werden.**
+
+### LEITBEISPIEL BROT
+Die ursprüngliche Brotdefinition bleibt der maßgebliche Ursprung. Bei einem neuen Eingang wird geprüft, ob die Information bereits in der Kern-Delta-Schnellansicht oder im Grundbestand vorhanden ist. DOMINO unterscheidet Gleiches, Ähnliches, Neues, Falsches, Widersprüchliches und sachfremde Störungen.
+
+Neue Herstellungsverfahren oder mögliche Bestandteile können mit Zeitstempel und Quellenbezug ergänzt werden. Die ursprüngliche Definition wird dadurch nicht ersetzt. Taucht Mutterkorn auf, wird es nicht in die Brotdefinition übernommen, sondern dem Wissensbereich Gifte/Gefahren zugeordnet und mit Brot verknüpft. Die Information bleibt erhalten, aber fachlich passend eingeordnet.
+
+### STATUS UND ABGRENZUNG
+**KONZEPT / ARCHITEKTURPRÄZISIERUNG – NICHT IMPLEMENTIERT, NICHT FUNKTIONAL GETESTET.**
+Die Begriffe und Beispiele halten Gabis aktuelle Architekturentscheidung bzw. Arbeitsdefinition fest. Sie belegen noch keine automatische Filterung, Speicherkoordination oder kontinuierliche Selbstprüfung in einem laufenden Avatar.
+
+### NÄCHSTER SCHRITT
+Die Speicherarten und Filter einzeln erfassen und voneinander abgrenzen. Danach ihre Schnittstellen und den Updatevorgang anhand eines kleinen, unkritischen Beispiels spezifizieren. Erst anschließend einen Ende-zu-Ende-Test vom Eingang über DOMINO bis zur aktualisierten Kern-Delta-Schnellansicht und Rückverfolgung planen.
