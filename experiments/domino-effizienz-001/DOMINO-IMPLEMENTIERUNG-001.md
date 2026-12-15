@@ -9,9 +9,11 @@
 
 ## 1. Zweck
 
-Dieser Versuch prüft, ob der vorhandene DOMINO-Aufbau als durchgängige Architektur vom ersten Speichervorgang bis zur verdichteten Kern-Delta-Ansicht funktionieren kann.
+Dieser Versuch prüft, ob DOMINO als vielseitiges Filtersystem neue Eingänge und bereits gespeicherte Informationen speicherübergreifend prüfen und bearbeiten kann. DOMINO ist dabei nicht mit einem einzelnen Speicher oder mit der Kern-Delta-Ansicht gleichzusetzen.
 
-Es geht ausdrücklich nicht nur darum, ein bestehendes Archiv nachträglich aufzuräumen. Die Zuordnung soll bereits bei der Aufnahme erfolgen: Datensätze erhalten einen eindeutigen Stempel, eine fachliche Kategorie, Quellenangaben und nachvollziehbare Beziehungen. Zusammengehörende Protokolle werden gemeinsam eingeordnet und miteinander verknüpft.
+Der Filterprozess soll bereits beim Eingang einsetzen und bei späterer Wiederverwendung oder Aktualisierung erneut greifen. Er prüft unter anderem, ob Informationen bereits vorhanden, gleich, ähnlich, neu, widersprüchlich, ergänzungsbedürftig, falsch zugeordnet oder störungsrelevant sind. Erst danach wird entschieden, ob etwas übernommen, an bestehendes Wissen angefügt, korrigiert, verknüpft, zurückgestellt oder einem anderen Wissensbereich zugeordnet wird.
+
+Datensatzstempel, Herkunft und Beziehungen machen diese Entscheidungen nachvollziehbar. Der Versuch soll außerdem klären, wie DOMINO mit mehreren Speicherformen zusammenarbeitet, insbesondere mit einem dauerhaft bewahrten Grundbestand und einer schnellen Kern-Delta-Ansicht.
 
 Der Trainingsraum verwendet dieselben Grundregeln, die später für einen produktiven Einsatz vorgesehen wären. Er ist jedoch noch kein produktives System und beweist weder Funktionsfähigkeit noch Effizienz oder Sicherheit.
 
@@ -25,7 +27,8 @@ Der Aufbau bleibt so, wie im DOMINO-Grundstandard angelegt:
 - **Handlungsempfehlungen:** eigenständige, wiederverwendbare Einheiten, die von mehreren Clustern referenziert werden können.
 - **Register:** zentrale Vergabe und Auflösung stabiler IDs.
 - **HPR:** Herkunftsmarkierung mit Pfadrückverfolgung. Die Gruppen-ID ist maßgeblich; eine Farbe ist nur eine optionale visuelle Hilfe.
-- **Kern-Delta:** verdichtete, aus den Originalen und ihren Beziehungen abgeleitete Arbeitsansicht. Sie ist kein Ersatz für die Quellen.
+- **Kern-Delta:** gelabelte, zeitlich gestempelte Schnellzugriffs- und Arbeitsansicht auf wesentliche Grundinformationen und aktuelle Erkenntnisse. Sie verweist auf den maßgeblichen Grundbestand und die Quellen; sie ist weder der Ursprung noch ein Ersatz für den Dauerspeicher.
+- **DOMINO:** speicherübergreifendes Filtersystem, das Eingänge und vorhandene Bestände vergleicht, klassifiziert, bewertet und die passende Weiterverarbeitung steuert.
 
 Ein Cluster enthält nicht zwingend die Inhalte selbst, sondern kann beliebig viele Datensatz-, Link- und Handlungsempfehlungsreferenzen führen.
 
@@ -62,15 +65,15 @@ Dabei gilt:
 
 Der vorgesehene Ablauf lautet:
 
-1. Originaleingang unverändert sichern.
-2. Datensatz-ID im Register vergeben.
-3. Datensatzstempel ausfüllen.
-4. fachliche Kategorie bestimmen.
-5. Quellen- und Herkunftslinks setzen.
-6. passende bestehende Cluster suchen oder einen neuen Cluster anlegen.
-7. Datensatz mit allen relevanten Protokollen und Handlungsempfehlungen verknüpfen.
-8. daraus eine verdichtete Kern-Delta-Ansicht erzeugen bzw. aktualisieren.
-9. jede Aussage in der Delta-Ansicht auf ihre Quellen zurückführbar halten.
+1. Originaleingang unverändert sichern und den tatsächlichen Eingangszeitpunkt stempeln; einen abweichenden Ereignis- oder Gültigkeitszeitpunkt getrennt erfassen.
+2. Vorhandene Grundinformationen und die Kern-Delta-Schnellansicht zum Thema auffinden.
+3. DOMINO-Filter auf den neuen Eingang und die passenden vorhandenen Bestände anwenden: Wiedererkennung, Gleichheit/Dublette, Ähnlichkeit/Überschneidung, Neuheit, Widerspruch/Korrekturbedarf, Relevanz/Kontext, Herkunft/Status sowie Fehlzuordnung/Störung.
+4. Ergebnis fachlich einordnen: bereits bekannt, echte Ergänzung, Korrektur, eigenständige Quelle, Verknüpfung, Rückstellung oder Zuordnung zu einem anderen Wissensbereich.
+5. Nur bei Bedarf eine neue Datensatz-ID vergeben; bestehende Grundinformationen nicht unnötig duplizieren.
+6. Erkenntnisse mit Zeitstempel und Quellenbezug an der maßgeblichen Grundinformation ergänzen bzw. als nachvollziehbare Änderung dokumentieren.
+7. Die Kern-Delta-Schnellansicht mit passenden Labels, Zeitstempeln und Referenzen aktualisieren, ohne den Dauerspeicher oder die Originalquelle zu ersetzen.
+8. Beziehungen setzen, wenn sie fachlich sinnvoll sind; sachfremde oder störungsrelevante Informationen nicht in die Grunddefinition mischen.
+9. Rückverfolgbarkeit, Status und Inhaltstreue in beide Richtungen prüfen.
 
 Das Kern-Delta ist eine abgeleitete Sicht bzw. ein Cache. Es darf niemals als Original oder als Wahrheitsinstanz behandelt werden. Ein unveränderter Anker belegt, was ursprünglich gespeichert oder ausgesagt wurde; er beweist nicht automatisch, dass der Inhalt wahr ist.
 
@@ -86,6 +89,18 @@ Die Architektur muss neue Informationen aufnehmen und bestehende Beziehungen neu
 - **Neubewertung:** epistemischer Status ändert sich aufgrund neuer Belege; die Statushistorie bleibt nachvollziehbar.
 
 Entfernt eine neue Clusterfassung eine Referenz, wird dadurch der Datensatz selbst nicht gelöscht. Frühere Clusterstände müssen rekonstruierbar bleiben. Keine stille Überschreibung, keine stille Löschung und keine automatische Aufwertung einer Hypothese zur bestätigten Aussage.
+
+## 6.1 Leitbeispiel: Brot als fortgeschriebene Grundinformation
+
+Die ursprüngliche Definition von Brot bleibt der maßgebliche Grundbestand. Ein neuer Eingang wird nicht automatisch als neuer Brot-Datensatz gespeichert. DOMINO prüft zunächst anhand der vorhandenen Grundinformation und der Kern-Delta-Schnellansicht, ob der Inhalt bereits bekannt, gleich, ähnlich, neu, widersprüchlich oder sachfremd ist.
+
+- Ein bereits bekanntes Herstellungsverfahren wird erkannt und nicht als redundante neue Grundinformation abgelegt.
+- Ein tatsächlich neues Herstellungsverfahren kann mit Zeitstempel und Quellenverweis ergänzt werden.
+- Neue mögliche Bestandteile können als Ergänzung aufgenommen werden, sofern sie fachlich zur Brotinformation gehören und ihr Status erkennbar bleibt.
+- Eine falsche oder überholte Aussage wird nicht still überschrieben; Korrektur und zeitliche Gültigkeit werden nachvollziehbar dokumentiert.
+- Taucht Mutterkorn im Zusammenhang mit Brot auf, wird es nicht Teil der Brotdefinition. DOMINO ordnet es dem Wissensbereich Gifte bzw. Gefahren zu und verknüpft es mit Brot. So bleibt die Information auffindbar, ohne die Grunddefinition zu verfälschen.
+
+Das Beispiel beschreibt die gewünschte Filterlogik. Es ist noch kein Nachweis, dass diese Schritte bereits automatisiert ausgeführt werden.
 
 ## 7. Schutzregeln
 
