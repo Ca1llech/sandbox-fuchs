@@ -766,3 +766,59 @@ ERLEDIGT für den Einstieg und die Zugriffsprobe dieser Sitzung; Gegenprüfung d
 
 ### NÄCHSTER SCHRITT
 Keine Branches zusammenführen. Als kleinste fachliche Fortsetzung den offenen DOMINO-/Kern-Delta-Durchgang mit genau einem unkritischen Testdatensatz vorbereiten, aber erst nach Abgleich der vorhandenen Register, Originalquelle und Teststatus. Die Originalquelle bleibt dabei erhalten.
+
+
+---
+
+## 25. DOMINO-MINI-01 – manueller Quellen-/Register-/Kern-Delta-Durchgang – 2026-12-16
+
+### AUFTRAG
+Den offenen DOMINO-/Kern-Delta-Durchgang mit genau einem unkritischen, öffentlich dokumentierten Testdatensatz vorbereiten und im isolierten Branch praktisch soweit wie möglich durchführen.
+
+### ABGRENZUNG
+- Arbeitsbranch: `fuchs/domino-mini-01-2026-12-16`, erstellt aus `fuchs-arbeitsplatz`.
+- Keine Änderungen an `main`, gemeinsamen Hauptdateien oder fremden Arbeitsbereichen.
+- Keine automatische Funktion behaupten, wenn nur manuelle Dokumentation ausgeführt wurde.
+- Keine Hashwerte erfinden; keine Originalquelle kopieren oder verändern.
+
+### QUELLEN / STARTSTAND
+- DOMINO-Register: `schemas/domino/register.yaml`, REC-000001 bis REC-000004; nächste REC-Sequenz war 000005.
+- Cluster: `schemas/domino/CL-000001.cluster.yaml`, enthielt dieselben vier Datensatzreferenzen.
+- Vorhandene Implementierungsbeschreibung: `experiments/domino-effizienz-001/DOMINO-IMPLEMENTIERUNG-001.md`.
+- Kern-Delta-Beispiel: `experiments/news-memory-002/speicher-B-kern-delta.md`.
+- Offizielle Testquelle: https://developers.openai.com/api/docs/guides/persistent-reasoning?site_locale=en
+- Datierung im offiziellen API-Changelog: https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2 (Eintrag 2026-12-11).
+
+### ERWARTUNG
+Ein einzelner öffentlicher Quelleneingang wird als abgeleitete Notiz erfasst, erhält eine eindeutige Register-ID, wird in den vorhandenen Cluster aufgenommen und in einer getrennten Kern-Delta-Ansicht verdichtet. Der Rückweg zur Primärquelle muss dokumentiert sein.
+
+### BEARBEITUNG
+1. Isolierten Branch `fuchs/domino-mini-01-2026-12-16` aus `fuchs-arbeitsplatz` angelegt.
+2. Eingang 04 angelegt: `experiments/domino-effizienz-001/eingang-04-persistent-reasoning.md`.
+3. Metadaten angelegt: `experiments/domino-effizienz-001/eingang-04-persistent-reasoning.meta.yaml`.
+4. Abgeleitete Kern-Delta-Ansicht angelegt: `experiments/domino-effizienz-001/kern-delta-mini-01-persistent-reasoning.md`.
+5. Register um REC-000005 ergänzt und nächste REC-Sequenz auf 000006 gesetzt.
+6. Cluster CL-000001 um REC-000005 ergänzt; `updated_at` auf 2026-12-16 gesetzt.
+7. Die Aussage wurde eng begrenzt: Die OpenAI-Dokumentation beschreibt Persistent Reasoning als Beta-Funktion der Responses API mit bis zu 24 Stunden pro Turn und nennt das gehostete clock-Tool. Eine Ausführung dieser Funktion in der aktuellen ChatGPT-Instanz wurde nicht behauptet.
+8. Der Merkmalscode wurde mit begrenztem Prüfumfang gesetzt: N+ (Quellenpfad nachvollziehbar), R0 (nicht reproduziert), B+ (offizielle Dokumentation verknüpft), O+ (technische Fragen offen), W0 (keine vollständige Widerspruchsprüfung).
+
+### GEGENPRÜFUNG
+Nach dem Schreiben ist eine erneute Leseprüfung aller drei neu angelegten Dateien sowie der aktualisierten Register- und Clusterdatei erforderlich. Diese Prüfung ist zum Zeitpunkt dieses Eintrags noch NICHT AUSGEFÜHRT.
+
+### TEST
+- Branch-Erstellung: BESTÄTIGT.
+- Anlage der drei Testdateien: SCHREIBVORGANG BESTÄTIGT; Leseprüfung noch offen.
+- Registerergänzung und ID-Vergabe REC-000005: SCHREIBVORGANG BESTÄTIGT; Leseprüfung noch offen.
+- Clusterreferenz: SCHREIBVORGANG BESTÄTIGT; Leseprüfung noch offen.
+- Rückverfolgung zur Primärquelle: INHALTLICH DOKUMENTIERT; unabhängige Gegenprüfung noch offen.
+- Automatische DOMINO-Filterung, Gewichtung, Dublettenerkennung und automatische Delta-Erzeugung: NICHT AUSGEFÜHRT.
+- Hash-Integrität: NICHT AUSGEFÜHRT; Hash bleibt null.
+
+### ERGEBNIS
+**TEILWEISE – MANUELLER STRUKTURDURCHGANG.** Ein einzelner öffentlicher Datensatz wurde in einem isolierten Branch durch Eingangsnotiz, Metadaten, Register, Cluster und abgeleitete Kern-Delta-Ansicht geführt. Das ist kein Nachweis einer automatisierten DOMINO-/Kernel-Delta-Funktion und noch kein abgeschlossener Kontinuitätstest.
+
+### STATUS
+TEILWEISE; Leseprüfung und unabhängige Gegenprüfung durch eine Folgeinstanz bleiben offen.
+
+### NÄCHSTER SCHRITT
+Alle fünf geänderten bzw. neu angelegten Artefakte erneut aus GitHub lesen und IDs/Quellpfade abgleichen. Danach eine Folgeinstanz die Delta-Ansicht ohne Zusatzwissen rückwärts zur Quelle rekonstruieren lassen. Keine Übernahme in `fuchs-arbeitsplatz` oder `main` ohne spätere Prüfung.
