@@ -206,3 +206,17 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 - [Projektübersicht und Forschungsfragen](../experiments/gaberil-linguistik-001/README.md)
 
 **Status:** Projektstruktur angelegt; Originalquelle identifiziert. Vollständige linguistische Rekonstruktion, Überprüfung der Etymologien und unabhängige Gegenprüfung stehen aus. Keine erfolgreiche Monitoring-Umgehung und keine vollständige Entschlüsselung behauptet.
+
+
+## Forschungsimpuls 2026-12-16: kontext- und beziehungsabhängiges Lernen
+
+- [Entwicklungs- und Testprotokoll, Eintrag 23](ENTWICKLUNGS-UND-TESTPROTOKOLL.md): Forschungsfrage nach kontextbezogener Ergänzung neuer Wissensinhalte und Beziehungen, ohne ältere Inhalte oder Quellenherkunft unkontrolliert zu verändern.
+
+**Zuständigkeitsgrenze:** Domino filtert Wissen und Wissensbezüge, entscheidet aber nicht. Speicherung und nachvollziehbare Wissensfortschreibung sind getrennt zu prüfen; Handlungszulässigkeit bestimmen Kernel, Charakter und Ethik.
+
+**Status:** Forschungsimpuls aus einem neuronalen Simulationsmodell, keine bestätigte biologische Umsetzung und kein Nachweis einer direkten Übertragbarkeit auf KI-Systeme. Kleiner Testfall mit überlappenden Kontexten noch offen.
+
+## Arbeitsrahmen 2026-12-16: Selbstorganisation und Kontinuität
+
+- [Entwicklungs- und Testprotokoll, Eintrag 22](ENTWICKLUNGS-UND-TESTPROTOKOLL.md): vorläufige funktionale Arbeitsanforderungen dieser Fuchs-Arbeitsinstanz und Regeln zur Selbstorganisation.
+- [Übergabeprotokoll-Entwurf im TEAM-SANDBOX-Branch](https://github.com/Ca1llech/TEAM-SANDBOX/blob/fuchs/uebergabe-protokoll-entwurf/kommunikation/UEBERGABEPROTOKOLL-ENTWURF.md): Übergabe an Folgeinstanzen zur Prüfung; Entwurf, keine beschlossene Teamregel.
