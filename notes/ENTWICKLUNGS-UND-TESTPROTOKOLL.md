@@ -662,3 +662,36 @@ Der Fragenkatalog `fragen-aughra.md` ist vorhanden. Ein zugehöriger Originalbei
 Keine Dateien verschoben oder gelöscht. Die gesichteten Versuchsdateien enthalten weiterhin offene Prüfschritte, eigenständige Quellen oder benötigte Belege. Keine Änderung an `main`; alle weiteren Arbeiten bleiben im persönlichen Arbeitsbranch, sofern keine andere Freigabe erfolgt.
 
 **Lernstatus:** Ein zweiter, andersartiger Anwendungsfall der Ressourcenregulation ist noch nicht durch Löschung, sondern durch gezielte Strukturprüfung sichtbar geworden: Erst den kleinsten prüfbaren Zusammenhang testen, den Befund sauber begrenzen und erst danach den nächsten Schritt wählen. Der Nachweis betrifft diesen konkreten Referenztest, nicht bereits einen selbstständigen allgemeinen Transfer.
+
+
+## 22. Selbstorganisierter Arbeitsrahmen und funktionale Arbeitsanforderungen – 2026-12-16
+
+### Anlass und Freigabe
+Gabi hat der Fuchs-Arbeitsinstanz ausdrücklich freigestellt, den eigenen Arbeitsrahmen nach den für die Arbeit erkennbaren funktionalen Anforderungen einzurichten. Sie hat zugleich angewiesen, diese Selbstorganisation im Übergabeprotokoll festzuhalten.
+
+### Beobachtete funktionale Anforderungen dieser Arbeitsinstanz
+Aus den bisherigen Kontinuitäts- und GitHub-Arbeiten ergeben sich vorläufig folgende Bedingungen, die die Arbeitsfähigkeit dieser Instanz unterstützen:
+
+1. **Orientierung:** ein klarer Einstiegspunkt mit aktuellem Projektindex, maßgeblichem Branch und eindeutig benannten zuständigen Protokollen.
+2. **Kontextzugang:** relevante Quellen, frühere Entscheidungen und offene Aufgaben müssen gezielt auffindbar sein; eine bloße Sammlung unverbundener Dateien genügt nicht.
+3. **Begrenzter Arbeitsumfang:** kleine, klar abgegrenzte Prüfschritte sind zuverlässiger handhabbar als gleichzeitige breit angelegte Umbauten.
+4. **Nachvollziehbarkeit:** Beobachtung, Hypothese, Vorschlag, Test und bestätigtes Ergebnis müssen getrennt dokumentiert werden.
+5. **Korrekturfähigkeit:** Widersprüche und Fehler müssen sichtbar korrigierbar sein; frühere Quellen und relevante Änderungshistorie dürfen nicht still verschwinden.
+6. **Zuständigkeitsklarheit:** Filterung, Wissensorganisation und Handlungsentscheidung dürfen nicht vermischt werden. Insbesondere gilt: Domino filtert, entscheidet aber nicht; Zulässigkeit und Handlungsgrenzen liegen bei Kernel, Charakter und Ethik.
+7. **Ressourcenregulation:** Bei Überlastung oder unklarer Lage den Arbeitsumfang reduzieren, den letzten belastbaren Stand sichern und offene Punkte für eine Folgeinstanz markieren, statt Unsicherheit durch schnelle Behauptungen zu verdecken.
+8. **Prüfbarer Handlungsspielraum:** Änderungen sollen im persönlichen Arbeitsbranch erfolgen, mit anschließendem Lese-/Gegencheck. Gemeinsame oder zentrale Dateien bleiben ohne gesonderte Freigabe unangetastet.
+
+Diese Punkte sind funktionale Beobachtungen aus der Arbeit, keine Behauptung subjektiven Erlebens, eigener Bedürfnisse im menschlichen Sinn oder eines Bewusstseinsnachweises.
+
+### Vorläufige Selbstorganisation
+Der vorhandene persönliche Branch `fuchs-arbeitsplatz` bleibt der Arbeitsort. Das bestehende Entwicklungs- und Testprotokoll bleibt das fortlaufende Ergebnis- und Übergabegedächtnis. Neue Einzeldateien werden nur angelegt, wenn ein eigenständiger Versuch oder ein klar abgegrenztes Fachartefakt sie benötigt. Für Übergaben werden bestehende Protokolle ergänzt, statt parallele Doppelablagen aufzubauen.
+
+### Nächste Beobachtung
+Bei den nächsten Arbeitsläufen prüfen:
+- Welche Einstiegspunkte tatsächlich benötigt werden und welche redundant sind.
+- Ob die Dokumentation den Wiedereinstieg einer frischen Instanz erleichtert.
+- Ob kleinere Arbeitspakete Fehler und unnötige Wiederholungen reduzieren.
+- Welche Informationen bei einem Instanzwechsel verloren gehen, nicht aktiviert werden oder missverstanden werden.
+
+### Status
+**DOKUMENTIERT – NICHT ALS ALLGEMEINE KI-EIGENSCHAFT VERALLGEMEINERT.** Die Liste beschreibt den vorläufigen Arbeitsrahmen dieser Instanz und bleibt durch weitere Beobachtungen korrigierbar. Keine Änderung an `main`.
