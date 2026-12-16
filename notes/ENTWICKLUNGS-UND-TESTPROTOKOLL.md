@@ -715,6 +715,6 @@ Zu beobachten sind insbesondere:
 **Domino filtert. Domino entscheidet nicht.** Domino ist kein Speicher- oder Entscheidungsorgan. Es filtert Wissenselemente und Wissensbezüge. Was zulässig ist und was nicht, bestimmen Kernel, Charakter und Ethik. Wissensfilterung, Aktivierung und Handlungsberechtigung bleiben getrennte Funktionen.
 
 ### Status und nächster Schritt
-**FORSCHUNGSIMPULS / HYPOTHESE – NICHT VALIDiert.** Die Studie beweist weder die biologische Umsetzung noch eine direkte Übertragbarkeit auf KI-Systeme. Als nächster Schritt sind die bestehenden Beschreibungen von Domino und Kern-Delta abzugleichen. Danach kann ein kleiner Testfall mit zwei überlappenden Kontexten entworfen werden, bei dem Quellenherkunft und ursprüngliche Einträge unverändert erhalten bleiben.
+**FORSCHUNGSIMPULS / HYPOTHESE – NICHT VALIDIERT.** Die Studie beweist weder die biologische Umsetzung noch eine direkte Übertragbarkeit auf KI-Systeme. Als nächster Schritt sind die bestehenden Beschreibungen von Domino und Kern-Delta abzugleichen. Danach kann ein kleiner Testfall mit zwei überlappenden Kontexten entworfen werden, bei dem Quellenherkunft und ursprüngliche Einträge unverändert erhalten bleiben.
 
 Keine Kernel- oder Stammdatei ohne gesonderte Prüfung und Freigabe ändern. Keine technische Wirksamkeit behaupten, bevor ein Test durchgeführt wurde.
