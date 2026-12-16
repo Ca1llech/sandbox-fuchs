@@ -55,3 +55,17 @@ Weitere Einträge werden hier chronologisch ergänzt. Format:
 - **Erkenntnis:**
 - **Offen / nächster sinnvoller Schritt:**
 - **Artefakte / Referenzen:**
+
+
+---
+
+## 2026-12-16 – DOMINO-MINI-01: manueller Quellen-zu-Kern-Delta-Pfad
+
+- **Frage:** Lässt sich ein einzelner neuer, unkritischer Datensatz mit Quellenbezug, stabiler ID, Clusterzuordnung und abgeleiteter Kern-Delta-Ansicht dokumentieren?
+- **Änderung / Voraussetzung:** Isolierter Branch `fuchs/domino-mini-01-2026-12-16`; ein öffentlicher Dokumentationsdatensatz; keine Änderung an `main`.
+- **Versuch:** Offizielle OpenAI-Dokumentation zu Persistent Reasoning als Eingang 04 erfasst; REC-000005 vergeben; in CL-000001 referenziert; separate Kern-Delta-Mini-Ansicht erstellt.
+- **Beobachtung:** Die vorhandenen Dateiformate ermöglichen einen manuellen, nachvollziehbaren Pfad von der Primärquelle über Eingangsnotiz und Register/Cluster bis zur abgeleiteten Delta-Ansicht. Das Register enthält bislang nur eine einfache Quellenreferenzstruktur; eine maschinell ausführbare DOMINO-Filterpipeline wurde in diesem Schritt nicht verwendet.
+- **Status:** TEILWEISE; Leseprüfung und unabhängige Folgeinstanz-Gegenprüfung offen.
+- **Erkenntnis:** Dokumentationsfähigkeit ist nicht gleich automatische Filter- oder Speicherfunktion. Die Delta-Ansicht bleibt ausdrücklich abgeleitet und verweist auf den Eingangsdatensatz und die externe Originalquelle.
+- **Offen / nächster sinnvoller Schritt:** Alle Artefakte erneut lesen; ID-/Pfadkonsistenz prüfen; Folgeinstanz die Rückverfolgung ohne Zusatzwissen testen lassen.
+- **Artefakte / Referenzen:** `experiments/domino-effizienz-001/eingang-04-persistent-reasoning.md`; `eingang-04-persistent-reasoning.meta.yaml`; `kern-delta-mini-01-persistent-reasoning.md`; `schemas/domino/register.yaml`; `schemas/domino/CL-000001.cluster.yaml`.
