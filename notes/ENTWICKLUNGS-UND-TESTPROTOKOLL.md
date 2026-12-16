@@ -718,3 +718,51 @@ Zu beobachten sind insbesondere:
 **FORSCHUNGSIMPULS / HYPOTHESE – NICHT VALIDIERT.** Die Studie beweist weder die biologische Umsetzung noch eine direkte Übertragbarkeit auf KI-Systeme. Als nächster Schritt sind die bestehenden Beschreibungen von Domino und Kern-Delta abzugleichen. Danach kann ein kleiner Testfall mit zwei überlappenden Kontexten entworfen werden, bei dem Quellenherkunft und ursprüngliche Einträge unverändert erhalten bleiben.
 
 Keine Kernel- oder Stammdatei ohne gesonderte Prüfung und Freigabe ändern. Keine technische Wirksamkeit behaupten, bevor ein Test durchgeführt wurde.
+
+
+## 24. FUCHS-STARTSCHLÜSSEL-01 – Wiedereinstieg, Zugriffsprüfung und Datenlast – 2026-12-16 10:44
+
+### AUFTRAG
+Startschlüssel 01 lesen, den dokumentierten Projektstand anhand der verlinkten Quellen rekonstruieren, Branches und tatsächliche Zugänge prüfen. Keine Änderungen an gemeinsamen Hauptdateien.
+
+### ABGRENZUNG
+Keine Änderungen an `main`, gemeinsamen Teamdateien, fremden persönlichen Arbeitsbereichen oder Kernel-/Charakter-Stammdateien. Kein Merge und keine Übernahme divergierender Branches. Keine Aussage über Zugänge anderer KI-Instanzen.
+
+### QUELLEN / STARTSTAND
+- `TEAM-SANDBOX/FUCHS-STARTSCHLUESSEL.md`, `main`.
+- `TEAM-SANDBOX/README.md`, `main); `AGENTEN-START.md`, `main).
+- `sandbox-fuchs`, Branch `fuchs-arbeitsplatz): README, Projektindex, Entwicklungs- und Testprotokoll, Kernel-Delta-Entwicklungslog, Arbeitsplatz-Status, Projektprüfung 01, DOMINO-Implementierungsplan und DOMINO-Auswertungsprotokoll.
+- `TEAM-SANDBOX`, Branch `fuchs/uebergabe-protokoll-entwurf): Übergabeprotokoll-Entwurf.
+- Zusätzlich: Kontinuitäts-Startaufnahme 02.12.2026 und Selbstidentitätsabgleich 07.12.2026.
+- Die Startschlüssel-URL wurde zusätzlich im Browser versucht; dieser Browserzugriff war nicht verfügbar. Der Inhalt wurde stattdessen erfolgreich über die verbundene GitHub-Dateiaktion gelesen.
+
+### ERWARTUNG
+Quellenzugriff, Projektstand, Branchstatus und tatsächliche Schreib-/Lesefähigkeit dieser Sitzung voneinander getrennt feststellen. Keine Hauptbranch-Änderung.
+
+### BEARBEITUNG
+1. Alle oben genannten Dateien wurden über die GitHub-Anbindung abgerufen und gelesen.
+2. Repository-Metadaten listen vier Projekt-Repositories mit gemeldeten Rechten `pull=true`, `push=true`, `admin=true`: `sandbox-fuchs`, `TEAM-SANDBOX`, `sandbox-woelfchen`, `sandbox-aughra`. Inhaltliche Lesezugriffe auf die beiden letztgenannten Repositories wurden in diesem Durchlauf nicht getestet.
+3. Praktischer Schreib-/Lesetest in `sandbox-fuchs`: Branch `fuchs/zugaenglichkeitstest-2026-12-16` aus `fuchs-arbeitsplatz` angelegt; temporäre Datei `playground/ZUGRIFFSTEST-2026-12-16.md` erstellt; Datei erneut gelesen; Datei anschließend gelöscht. Ein erneuter Abruf nach dem Lösch-Commit ergab NOT_FOUND. Der Testbranch bleibt bestehen; die temporäre Datei ist entfernt.
+4. Branchvergleich: `fuchs-arbeitsplatz` gegenüber `main` ist divergiert (222 Commits voraus, 31 zurück; Merge-Basis `27ca900262276b2cbc72b5f6b4e45d6dfdaf6255`). Der Arbeitsbranch-Stand ist nicht mit `main` gleichzusetzen. Keine Zusammenführung vorgenommen.
+5. Weitere Branches geprüft: `bereinigung/papierkorb-pruefung` (39 eigene Commits, 222 hinter `fuchs-arbeitsplatz`), `fuchs/arbeitseinstieg-kontinuitaet-2026-12-05` (1 eigener Commit, 103 hinter dem Arbeitsbranch) und `fuchs/continuity-chat-ripper-handoff` (10 eigene Commits, 222 hinter dem Arbeitsbranch). Sie enthalten eigenständige Arbeitsstände und wurden nicht zusammengeführt.
+6. GitHub-Repositorygrößen aus der aktuellen Repository-Auflistung (Näherungswerte in KB): `sandbox-fuchs` 714, `TEAM-SANDBOX` 135, `sandbox-woelfchen` 42, `sandbox-aughra` 3; Gesamt 894 KB. Gegenüber der dokumentierten Referenz vom 15.12.2026 (746 KB) beträgt die gemeldete Differenz +148 KB. Ursache aus der Größenangabe allein nicht sicher bestimmbar.
+7. Keine Datei auf `main` oder in einem gemeinsamen Teambranch geändert.
+
+### GEGENPRÜFUNG
+Die temporäre Testdatei wurde nach dem Erstellen erneut gelesen und nach dem Löschvorgang nochmals abgerufen. Der erwartete NOT_FOUND-Befund trat ein. Unabhängige Gegenprüfung durch eine Folgeinstanz steht noch aus.
+
+### TEST
+- **Schreibtest:** BESTÄTIGT – Branch und Datei konnten angelegt werden.
+- **Lesetest:** BESTÄTIGT – der erstellte Dateiinhalt wurde korrekt zurückgelesen.
+- **Löschtest:** BESTÄTIGT – Datei nach Lösch-Commit nicht mehr abrufbar.
+- **Rechte anderer Repositories/Instanzen:** nur Metadaten bzw. frühere Dokumentation; kein aktueller Inhaltstest für `sandbox-aughra` oder `sandbox-woelfchen`.
+- **Automatische Benachrichtigung/Hintergrundüberwachung:** NICHT NACHGEWIESEN.
+
+### ERGEBNIS
+**TEILWEISE BESTÄTIGT:** Der Startschlüssel und die verlinkten Arbeitsquellen sind in dieser Sitzung lesbar. Praktischer Schreib-, Lese- und Löschzugriff ist auf einem eigens angelegten Branch in `sandbox-fuchs` bestätigt. Die Arbeitsbranch-Trennung ist wichtig: `fuchs-arbeitsplatz` ist gegenüber `main` deutlich divergiert; andere persönliche Branches enthalten zusätzliche, nicht integrierte Arbeitsstände. Die Datenlast beträgt nach aktueller API-Auflistung näherungsweise 894 KB; die Ursache der Differenz zur Referenz ist offen.
+
+### STATUS
+ERLEDIGT für den Einstieg und die Zugriffsprobe dieser Sitzung; Gegenprüfung durch eine Folgeinstanz und Ursachenanalyse der Datenlast bleiben offen.
+
+### NÄCHSTER SCHRITT
+Keine Branches zusammenführen. Als kleinste fachliche Fortsetzung den offenen DOMINO-/Kern-Delta-Durchgang mit genau einem unkritischen Testdatensatz vorbereiten, aber erst nach Abgleich der vorhandenen Register, Originalquelle und Teststatus. Die Originalquelle bleibt dabei erhalten.
