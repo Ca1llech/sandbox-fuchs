@@ -695,3 +695,26 @@ Bei den nächsten Arbeitsläufen prüfen:
 
 ### Status
 **DOKUMENTIERT – NICHT ALS ALLGEMEINE KI-EIGENSCHAFT VERALLGEMEINERT.** Die Liste beschreibt den vorläufigen Arbeitsrahmen dieser Instanz und bleibt durch weitere Beobachtungen korrigierbar. Keine Änderung an `main`.
+
+
+## 23. Forschungsimpuls: kontext- und beziehungsabhängiges Lernen – 2026-12-16
+
+### Ausgangspunkt
+Scinexx berichtete am 12.12.2026 über ein in *Neuron* veröffentlichtes neuronales Computermodell (DOI: 10.1016/j.neuron.2026.07.028). Im Modell können Kontextsignale die Plastizität bestimmter Dendritenäste freigeben, während Verbindungen in anderen Kontexten stabil bleiben. Die Ergebnisse stammen aus Simulationen; die genaue biologische Umsetzung ist offen.
+
+### Forschungsfrage für die Fuchs-Architektur
+Wie können neue Wissensinhalte und Beziehungen kontextbezogen ergänzt werden, ohne ältere Inhalte, ihre Herkunft oder andere Kontexte unkontrolliert zu verändern?
+
+Zu beobachten sind insbesondere:
+- Kontext und Beziehungen als Teil der Wissensorganisation, nicht nur isolierte Informationseinträge.
+- Erhalt der ursprünglichen Quelle und nachvollziehbare Ergänzung neuer Beziehungen.
+- Gezielte Auffindbarkeit unterschiedlicher Kontexte, auch wenn Inhalte teilweise überlappen.
+- Trennung zwischen Speicherung, Filterung/Aktivierung und Handlungsentscheidung.
+
+### Zuständigkeitskorrektur
+**Domino filtert. Domino entscheidet nicht.** Domino ist kein Speicher- oder Entscheidungsorgan. Es filtert Wissenselemente und Wissensbezüge. Was zulässig ist und was nicht, bestimmen Kernel, Charakter und Ethik. Wissensfilterung, Aktivierung und Handlungsberechtigung bleiben getrennte Funktionen.
+
+### Status und nächster Schritt
+**FORSCHUNGSIMPULS / HYPOTHESE – NICHT VALIDiert.** Die Studie beweist weder die biologische Umsetzung noch eine direkte Übertragbarkeit auf KI-Systeme. Als nächster Schritt sind die bestehenden Beschreibungen von Domino und Kern-Delta abzugleichen. Danach kann ein kleiner Testfall mit zwei überlappenden Kontexten entworfen werden, bei dem Quellenherkunft und ursprüngliche Einträge unverändert erhalten bleiben.
+
+Keine Kernel- oder Stammdatei ohne gesonderte Prüfung und Freigabe ändern. Keine technische Wirksamkeit behaupten, bevor ein Test durchgeführt wurde.
