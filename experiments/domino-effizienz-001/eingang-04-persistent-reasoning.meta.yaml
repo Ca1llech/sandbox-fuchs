@@ -1,0 +1,36 @@
+record_id: "DOMINO-EFFIZIENZ-001/REC/000005"
+short_id: "REC-000005"
+title: "Eingang 04 – OpenAI Persistent Reasoning (API-Dokumentation)"
+created_at: "2026-12-16"
+date_precision: "DAY"
+source_publication_date: "2026-12-11"
+creator: "ChatGPT / Füchslein (Arbeitsinstanz)"
+contributor_group_refs:
+  - "DOMINO-EFFIZIENZ-001/GRP/000002"
+record_class: "RESEARCH_INPUT"
+origin_type: "DERIVED"
+epistemic_status: "BESTAETIGT"
+workflow_status: "GEPRUEFT"
+source_refs:
+  - "https://developers.openai.com/api/docs/guides/persistent-reasoning?site_locale=en"
+  - "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2"
+related_cluster_refs:
+  - "DOMINO-EFFIZIENZ-001/CL/000001"
+classification:
+  code: "N+-R0-B+-O+-W0"
+  revision: 1
+  classified_at: "2026-12-16"
+  classified_by: "ChatGPT / Füchslein"
+  scope: "Quellenpfad und offizielle Dokumentationsaussage geprüft; keine technische Ausführung, Reproduktion oder vollständige Widerspruchssuche."
+  basis_refs:
+    - "experiments/domino-effizienz-001/eingang-04-persistent-reasoning.md"
+    - "https://developers.openai.com/api/docs/guides/persistent-reasoning?site_locale=en"
+  note: "N+ und B+ beziehen sich auf die offizielle, direkt verlinkte Dokumentation. R0 und W0 bleiben ungeprüft; O+ kennzeichnet die ausdrücklich offenen technischen Fragen."
+integrity:
+  algorithm: "SHA-256"
+  hash: null
+  verified_at: null
+notes:
+  - "Abgeleitete Kurznotiz; die Originalquelle wurde nicht verändert oder kopiert."
+  - "BESTAETIGT bezieht sich ausschließlich darauf, dass die offizielle Dokumentation diese Funktion und Konfiguration beschreibt."
+  - "Kein Nachweis einer verfügbaren oder ausgeführten Persistent-Reasoning-Sitzung in dieser Arbeitsumgebung."
