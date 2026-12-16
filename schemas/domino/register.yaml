@@ -3,7 +3,7 @@ project: "DOMINO-EFFIZIENZ-001"
 last_updated: "2026-12-06"
 next_sequence:
   CL: 2
-  REC: 5
+  REC: 6
   LNK: 1
   ACT: 1
   GRP: 6
@@ -113,6 +113,33 @@ records:
         - "experiments/domino-effizienz-001/DOMINO-IMPLEMENTIERUNG-001.md"
         - "experiments/domino-effizienz-001/eingang-03-implementierung.meta.yaml"
       note: "Plan und Quellen sind verknüpft; keine Aussage über erfolgreiche Umsetzung oder Effizienz."
+
+  - record_id: "DOMINO-EFFIZIENZ-001/REC/000005"
+    title: "Eingang 04 – OpenAI Persistent Reasoning (API-Dokumentation)"
+    creator: "ChatGPT / Füchslein (Arbeitsinstanz)"
+    created_at: "2026-12-16"
+    date_precision: "DAY"
+    record_class: "RESEARCH_INPUT"
+    origin_type: "DERIVED"
+    epistemic_status: "BESTAETIGT"
+    workflow_status: "GEPRUEFT"
+    source_refs:
+      - "experiments/domino-effizienz-001/eingang-04-persistent-reasoning.md"
+      - "experiments/domino-effizienz-001/eingang-04-persistent-reasoning.meta.yaml"
+      - "https://developers.openai.com/api/docs/guides/persistent-reasoning?site_locale=en"
+      - "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2"
+    note: "Abgeleitete Kurznotiz zur offiziellen Dokumentation; kein technischer Ausführungsnachweis."
+    display_name: "REC-000005 | N+ R0 B+ O+ W0"
+    classification:
+      code: "N+-R0-B+-O+-W0"
+      revision: 1
+      classified_at: "2026-12-16"
+      classified_by: "ChatGPT / Füchslein"
+      scope: "Quellenpfad und offizielle Dokumentationsaussage geprüft; technische Ausführung und Reproduzierbarkeit nicht getestet."
+      basis_refs:
+        - "experiments/domino-effizienz-001/eingang-04-persistent-reasoning.md"
+        - "https://developers.openai.com/api/docs/guides/persistent-reasoning?site_locale=en"
+      note: "N+ und B+ beziehen sich auf die offizielle Dokumentation; R0 und W0 ungeprüft; O+ kennzeichnet offene technische Fragen."
 
 clusters:
   - cluster_id: "DOMINO-EFFIZIENZ-001/CL/000001"
