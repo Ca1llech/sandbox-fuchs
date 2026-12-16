@@ -16,11 +16,12 @@ cluster:
     - "DOMINO-EFFIZIENZ-001/REC/000002"
     - "DOMINO-EFFIZIENZ-001/REC/000003"
     - "DOMINO-EFFIZIENZ-001/REC/000004"
+    - "DOMINO-EFFIZIENZ-001/REC/000005"
   data_link_refs: []
   action_refs: []
   cluster_link_refs: []
   version: "1.0.0"
   status: "ACTIVE"
   created_at: "2026-12-06"
-  updated_at: "2026-12-06"
+  updated_at: "2026-12-16"
   extensions: {}
