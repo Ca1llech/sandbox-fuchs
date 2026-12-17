@@ -231,3 +231,12 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 
 - [Entwicklungs- und Testprotokoll, Eintrag 22](ENTWICKLUNGS-UND-TESTPROTOKOLL.md): vorläufige funktionale Arbeitsanforderungen dieser Fuchs-Arbeitsinstanz und Regeln zur Selbstorganisation.
 - [Übergabeprotokoll-Entwurf im TEAM-SANDBOX-Branch](https://github.com/Ca1llech/TEAM-SANDBOX/blob/fuchs/uebergabe-protokoll-entwurf/kommunikation/UEBERGABEPROTOKOLL-ENTWURF.md): Übergabe an Folgeinstanzen zur Prüfung; Entwurf, keine beschlossene Teamregel.
+
+
+## Neues Experiment: TRANSFER-LEKTIONEN-001
+
+**Stand 2026-12-17:** Forschungsversuch zum gesprächsübergreifenden Transfer erklärter und eingeübter Arbeitsprinzipien angelegt. Im Mittelpunkt steht, ob Anti-Bürokratie-Lektionen ohne erneute Erklärung selbstständig angewendet werden. Verhaltenstransfer wird ausdrücklich von einer möglichen Veränderung der Modellgewichte getrennt.
+
+- [Projektübersicht und Versuchsplan](../experiments/transfer-lektionen-001/README.md)
+
+**Status:** Versuchsplan angelegt; keine Testläufe ausgeführt. Eine kostenlose externe Sandbox ist als möglicher Testplatz vorgemerkt, aber noch nicht auf Isolation, Memory-Verhalten und Messbarkeit geprüft.
