@@ -11,7 +11,7 @@ Es liegen nicht einfach zwei versehentlich auseinandergeratene Branches vor, son
 
 | Linie | Vergleich | Befund |
 |---|---|---|
-| `main` | Referenzlinie | 31 Commits seit gemeinsamer Basis; persönlicher Arbeitsraum und Projektindex |
+| `main` | Persönlicher Arbeitsraum; kein bestätigter kanonischer Vorrang | 31 Commits seit gemeinsamer Basis; Arbeitsraum und Projektindex |
 | `fuchs/charakterdatei-neugier-interessen-2026-12-16` | gegen `main` | 2 Commits voraus, 0 zurück; nur die Charakterdatei ergänzt |
 | `fuchs-arbeitsplatz` | gegen `main` | 223 Commits voraus, 31 zurück; umfangreicher technischer Entwicklungs- und Versuchsbestand |
 | `fuchs/domino-mini-01-2026-12-16` | gegen `fuchs-arbeitsplatz` | 7 Commits voraus, 0 zurück; isolierter DOMINO-Mini-Pilot |
