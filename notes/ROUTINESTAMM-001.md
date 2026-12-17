@@ -22,7 +22,8 @@ Jeder Routinedatensatz wird nach demselben Herkunfts-, Prüf-, Ableitungs- und R
 | 4 | Status und Nachweise prüfen | Vor Fortsetzung eines Auftrags | P1_HIGH | BESTÄTIGT / TEILWEISE / HYPOTHESE / NICHT AUSGEFÜHRT / OFFEN sauber trennen |
 | 5 | Nächsten sinnvollen Auftrag bestimmen | Nach den Prüfungen 1–4 | P1_HIGH | Nur einen begründeten nächsten Arbeitsschritt auswählen |
 | 6 | Änderungen rücklesen und abgleichen | Nach jeder Speicherung/Änderung | P0_CRITICAL | Datei, Links, Register/Cluster und Abgleichprotokoll kontrollieren |
-| 7 | Repository-Datenlast beobachten | Bei täglicher Projektarbeit | P2_NORMAL | Gesamtgröße und Änderung aller Projekt-Repositories sowie Ursachen dokumentieren |\n| 8 | DOMINO-Dubletten- und Redundanzprüfung | Jeder neue Eingang, jede Umstrukturierung, neue Protokolle/Auswertungen, turnusmäßiger Bestandslauf oder konkreter Verdacht | P1_HIGH | D1/D2/Ü/V/W/B unterscheiden; Originale, eigenständige Quellen, Widersprüche und Backups schützen |
+| 7 | Repository-Datenlast beobachten | Bei täglicher Projektarbeit | P2_NORMAL | Gesamtgröße und Änderung aller Projekt-Repositories sowie Ursachen dokumentieren |
+| 8 | DOMINO-Dubletten- und Redundanzprüfung | Jeder neue Eingang, jede Umstrukturierung, neue Protokolle/Auswertungen, turnusmäßiger Bestandslauf oder konkreter Verdacht | P1_HIGH | D1/D2/Ü/V/W/B unterscheiden; Originale, eigenständige Quellen, Widersprüche und Backups schützen |
 
 **Quellenbeleg:** Der verbindliche Startschlüssel beschreibt den Instanzeinstieg, die Prüfung neuer Einträge/Branches und das Rücklesen neu angelegter/geänderter Dateien. Er enthält außerdem den Auftrag zur täglichen Beobachtung der gesamten Repository-Datenlast. Diese Aufgaben werden hier als Routineübersicht zusammengeführt, nicht als neue Erfindung ausgegeben.
 
@@ -37,6 +38,14 @@ Jeder Routinedatensatz wird nach demselben Herkunfts-, Prüf-, Ableitungs- und R
 7. **Rücklesen:** Geänderte Dateien und Verknüpfungen erneut abrufen.
 8. **Abgleichen:** Ergebnis im zuständigen fortlaufenden Protokoll dokumentieren; keine parallelen Einzelprotokolle erzeugen.
 9. **Fälligkeit setzen:** Nächsten Auslöser oder Prüftermin festhalten.
+
+## 3a. Bereits dokumentierte Fachroutine: DOMINO-Dublettenprüfung
+
+Die vorhandene `DOMINO-ROUTINE-001` ist eine eigenständige, ausdrücklich vorläufige Arbeitsroutine im DOMINO-Trainingsraum. Sie wird hier nicht neu erfunden, sondern in den Gesamt-Routine-Stamm eingehängt. Ihr Geltungsbereich umfasst jeden neuen Datensatz, jede Umstrukturierung, wiederholende Protokolle/Auswertungen, turnusmäßige Bestandsprüfungen und konkrete Dublettenverdachte.
+
+Sie unterscheidet exakte Dubletten (D1), inhaltliche Dubletten (D2), Überschneidungen (Ü), Versionen (V), Widersprüche (W) und bewusste Redundanz/Backups (B). Ähnlichkeit allein ist kein Löschgrund. Originale und unabhängige Belege bleiben nachvollziehbar.
+
+Quelle: [DOMINO-ROUTINE-001 – Dubletten- und Redundanzprüfung](../schemas/domino/DOMINO-ROUTINE-001-DUBLETTENPRUEFUNG.md) auf `fuchs-arbeitsplatz`, Blob `97df773df294b2e32aeeada47bfd48af2774c93d`. Status dort: VORLÄUFIG, verbindliche Arbeitsroutine im DOMINO-Trainingsraum. Nicht als global automatisierten Hintergrundprozess missverstehen.
 
 ## 4. Gewichtungsmodell
 
