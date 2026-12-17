@@ -786,3 +786,23 @@ Die Gewichtungs-/Stempelregeln werden in genau einer zentralen Instruktionsdatei
 
 ### STATUS
 **ALS ARCHITEKTURGRUNDSATZ UND SPEICHERABGRENZUNG DOKUMENTIERT.** Die zentrale Routinen-Datei ist damit noch nicht erstellt oder technisch geprüft. Dieser Eintrag behauptet keine bereits implementierte Automatisierung.
+
+
+## 26. TRANSFER-LEKTIONEN-001 – Gesprächsübergreifender Transfer von Arbeitsprinzipien – 2026-12-17
+
+### FRAGE
+Wirken erklärte und eingeübte Anti-Bürokratie-Lektionen später im Verhalten einer neuen Instanz weiter, obwohl diese die ursprüngliche Erklärung und das Gespräch nicht kennt?
+
+### ABGRENZUNG
+Gesprächsübergreifender Verhaltenstransfer und eine tatsächliche Veränderung der Modellgewichte sind zwei verschiedene Erkenntnisziele. Ein Verhaltenstest allein kann keine Gewichtsänderung nachweisen. Mögliche Einflüsse durch Memory, Kontext, Systemanweisungen und Projektdateien müssen kontrolliert werden.
+
+### BEARBEITUNG
+- Eigenständigen Versuchsordner `experiments/transfer-lektionen-001/` mit Forschungsfrage, Vergleichsarmen, Blindtransfer, Auswertungskriterien und methodischen Grenzen angelegt.
+- Drei Vergleichsbedingungen vorgesehen: Blind-Baseline, Erklärung ohne Übung sowie Erklärung mit Übung; anschließend gesonderter Blindtransfer.
+- AgentSynth als möglicher Sandbox-Testplatz vorgemerkt, noch nicht validiert.
+
+### ERGEBNIS / STATUS
+**NICHT AUSGEFÜHRT:** Es wurden keine Instanzen getestet und keine Ergebnisse erhoben. Der Versuchsplan ist angelegt, nicht die Versuchsumgebung.
+
+### NÄCHSTER SCHRITT
+Kostenlose Sandbox auf tatsächliche Sitzungsisolation, Memory-Ausschluss, Modellzugang und Messmöglichkeiten prüfen. Erst danach neutrale Aufgaben und Blindbedingungen festlegen.
