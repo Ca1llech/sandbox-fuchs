@@ -255,3 +255,24 @@ Das ist mehr als ein einzelner fehlender Verweis. Es gibt Anzeichen für eine ni
 **Empfehlung, nicht umgesetzt:** Im nächsten isolierten Korrekturschritt eine explizite Beziehung zwischen REC-000005 und der Kern-Delta-Datei ergänzen sowie lesbare relative Links in die Delta-Ansicht aufnehmen. Vorher klären, welches Metadatenfeld bzw. Linkobjekt dafür maßgeblich sein soll. Keine stillen Änderungen am bestehenden Register, Cluster oder an Quellen.
 
 **Status:** TEILWEISE BESTÄTIGT; externe und interne Ziele geprüft, bidirektionale maschinenlesbare Verknüpfung als Lücke nachgewiesen. Keine Änderungen an `main` oder am DOMINO-Mini-Branch.
+
+
+### 2026-12-17 – Isolierter bidirektionaler Linktest für REC-000005
+
+**Testzweig:** `fuchs/linktest-rec000005-2026-12-17`  
+**Basis:** `fuchs/domino-mini-01-2026-12-16`  
+**Schutz:** ausschließlich neue Testkopien im Unterordner `experiments/domino-effizienz-001/linktest-rec000005/`; Originaleingang, Originalmetadaten, Register, Cluster und ursprüngliche Kern-Delta-Datei nicht verändert.
+
+**Testartefakte:**
+- `REC-000005-test.meta.yaml`: enthält unter `derived_artifacts[]` einen expliziten Rückverweis auf `kern-delta-test.md`, mit Artefakt-ID, Typ, Pfad, Beziehung, Datensatz-ID und Cluster-ID.
+- `kern-delta-test.md`: enthält direkte relative Links zur Eingangsnotiz, zu den Metadaten, zum Register und zur Clusterdatei.
+
+**Rückleseprüfung:** Beide Testdateien wurden nach dem Schreiben erneut über GitHub gelesen. Alle vier verlinkten Originalziele sowie Register und Cluster wurden im Testzweig ebenfalls direkt abgerufen. Die Zielpfade existieren; die relativen Pfade der Delta-Testkopie führen auf die vorgesehenen Dateien. Datensatz-ID REC-000005 und Cluster-ID CL-000001 stimmen in den Testartefakten überein.
+
+**Wichtige Restabweichung:** Im Register ist REC-000005 als Datensatz vorhanden; in der eingebetteten `clusters[].record_refs`-Liste des Registers fehlt REC-000005 weiterhin. Die separate Datei `CL-000001.cluster.yaml` enthält REC-000005. Der Linktest löst diese Register-/Cluster-Differenz ausdrücklich nicht.
+
+**Ergebnis:** BIDIREKTIONALE AUFFINDBARKEIT IM MANUELLEN TEST BESTÄTIGT. Der Rückverweis lässt sich mit einem strukturierten `derived_artifacts`-Eintrag am Datensatz und lesbaren relativen Links in der Delta-Ansicht abbilden. Nicht geprüft: YAML-Schema-Validierung, automatische Linkauflösung, automatischer Validator oder Verhalten einer unabhängigen Folgeinstanz.
+
+**Korrektur zur Branch-Zuordnung:** Der Test musste auf einem eigenen Zweig basierend auf `fuchs/domino-mini-01-2026-12-16` erfolgen, weil der Diagnosezweig auf `fuchs-arbeitsplatz` basiert und die REC-000005-Testartefakte dort nicht liegen. Die beiden Arbeitslinien bleiben getrennt; es wurde nichts zusammengeführt.
+
+**Nächster Schritt:** Bei Freigabe das Linkmodell als Schema-Vorschlag formulieren und getrennt davon die fehlende REC-000005-Referenz in der Register-Clusterliste untersuchen. Keine Originaldatei geändert.
