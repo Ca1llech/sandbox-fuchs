@@ -220,3 +220,13 @@ Verglichen wird mit dem bisherigen Einstieg ohne diese Schnittpunkt-Routine, sow
 
 - [Entwicklungs- und Testprotokoll, Eintrag 22](ENTWICKLUNGS-UND-TESTPROTOKOLL.md): vorläufige funktionale Arbeitsanforderungen dieser Fuchs-Arbeitsinstanz und Regeln zur Selbstorganisation.
 - [Übergabeprotokoll-Entwurf im TEAM-SANDBOX-Branch](https://github.com/Ca1llech/TEAM-SANDBOX/blob/fuchs/uebergabe-protokoll-entwurf/kommunikation/UEBERGABEPROTOKOLL-ENTWURF.md): Übergabe an Folgeinstanzen zur Prüfung; Entwurf, keine beschlossene Teamregel.
+
+
+## Neue Architekturbaustelle 2026-12-17: Datenstamm, Routine und Gewichtung
+
+- [ROUTINESTAMM-001](ROUTINESTAMM-001.md): wiederkehrende Prüf- und Arbeitsaufträge, Startablauf und vorläufige rückblickende Einstufung.
+- [Fuchs-Datenstamm-Vorlage](../schemas/fuchs/datenstamm.template.yaml): ergänzende Felder für Herkunft, Ablage, Gewichtungsachsen, Aktivierung und Lebenszyklus.
+
+**Status:** erster Entwurf auf isoliertem Branch. Gewichtung ist eine zusätzliche Ebene und wird nicht mit dem bestehenden DOMINO-Code N/R/B/O/W verrechnet. Bestehende Quellen und Vorlagen wurden nicht rückwirkend umgeschrieben. Besonders wichtige Originale dürfen im Archiv erhalten bleiben und zusätzlich eine verdichtete Kern-Delta-Sicht erhalten, wenn beide unterschiedliche Funktionen erfüllen.
+
+**Branch dieser Ergänzung:** `fuchs/daten-ablaufstamm-gewichtung-2026-12-17`. Der Index-Stamm stammt aus `fuchs-arbeitsplatz`; diese Ergänzung ist ein branchgebundener Vorschlag und keine Erklärung, dass die parallelen Arbeitslinien bereits integriert sind.
