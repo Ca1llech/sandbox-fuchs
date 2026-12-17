@@ -153,3 +153,11 @@ Befund: zwei Darstellungen des Clusters sind nicht vollständig synchron. Das is
 Dieses Abgleichregister ist append-only: frühere Einträge werden nicht still überschrieben. Korrekturen und neue Erkenntnisse erhalten einen datierten Folgeeintrag mit Verweis auf den ursprünglichen Befund. Ein negativer oder unvollständiger Befund bleibt sichtbar.
 
 **Leitsatz:** Erst Delta speichern, dann sämtliche Beziehungen rücklesen und abgleichen, dann den Status vergeben. Kein neues Delta darf eine ungeprüfte Abweichung unsichtbar machen.
+
+
+### 2026-12-17 – Rückleseprüfung dieses Abgleichregisters
+
+- **Schreibvorgang:** Datei im isolierten Diagnosebranch angelegt.
+- **Rücklesen:** Datei unmittelbar danach erneut über GitHub abgerufen; vollständiger Inhalt mit 9.866 Zeichen und Blob-SHA `902f9bc7cbef5bd49b20cec1ac6fd61277e59aa2` zurückgegeben.
+- **Status:** SCHREIBEN UND RÜCKLESEN BESTÄTIGT.
+- **main:** unverändert; keine Zusammenführung vorgenommen.
