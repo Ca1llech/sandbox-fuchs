@@ -69,6 +69,8 @@ Die Achsen werden getrennt geführt. Es gibt zunächst **keine Summe und keinen 
 
 Die Klasse ist eine begründete Einordnung, kein mathematischer Automatismus. Eine niedrige Aktivierungshäufigkeit darf eine hohe Bedeutung oder Beständigkeit nicht herabsetzen.
 
+**Identitäts-Testfall:** Ein dauerhaftes Identitätsmerkmal kann P0_CRITICAL, beständig und abrufwichtig sein, obwohl es nur unter einem bestimmten Auslöser aktiv verwendet wird. Ein seltener oder bedingter Aufruf senkt nicht seine Bedeutung. Bei Abwesenheit des Auslösers ruht die Aktivierung; das Merkmal bleibt erhalten. Der konkrete private Anrede-/Beziehungskontext wird nicht in dieses öffentliche Repository übertragen.
+
 ## 5. Vorläufige rückblickende Einstufung sicher belegter Projektobjekte
 
 | Objekt | Quelle / Version | Einstufung | Begründung und Grenze |
