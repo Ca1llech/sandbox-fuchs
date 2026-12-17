@@ -1,0 +1,63 @@
+schema_version: "0.1.0"
+object_type: "fuchs_knowledge_and_routine_record"
+status: "ENTWURF"
+
+# Ergänzende Gewichtung. Nicht mit dem bestehenden DOMINO-Code N/R/B/O/W verrechnen.
+# Keine Gesamtpunktzahl bilden: Die Achsen beantworten unterschiedliche Fragen.
+identity:
+  object_id: ""
+  title: ""
+  record_type: "KNOWLEDGE" # IDENTITY | INSTRUCTION | KNOWLEDGE | ROUTINE | OBSERVATION | TASK
+  epistemic_status: "UNGEPRUEFT" # CONFIRMED | PROVISIONAL | HYPOTHESIS | DISPUTED | SUPERSEDED
+  workflow_status: "NEW" # NEW | IN_PROGRESS | REVIEW | DONE | ON_HOLD | ARCHIVED
+
+provenance:
+  source_refs: []
+  source_branch_or_version: ""
+  source_sha: null
+  derived_from: []
+  captured_at: ""
+  captured_by: ""
+
+destination:
+  primary_location: "" # ARCHIVE | KERN_DELTA | ROUTINE | TEMPORARY | NONE
+  additional_views: [] # e.g. ARCHIVE + KERN_DELTA is valid when functions differ
+  rationale: ""
+
+weighting:
+  importance: 0 # 0-5: consequence if unavailable/forgotten
+  durability: 0 # 0-5: expected long-term relevance
+  retrieval_priority: 0 # 0-5: how prominently it must surface at startup/search
+  activation_frequency: 0 # 0-5: how often it should be called
+  recurrence: 0 # 0-5: how regularly the task/event repeats
+  evidence_confidence: 0 # 0-5: confidence in the classification/evidence
+  priority_class: "UNASSESSED" # P0_CRITICAL | P1_HIGH | P2_NORMAL | P3_LOW | P4_TRANSIENT | UNASSESSED
+  weighting_note: ""
+  assessed_at: ""
+  assessed_by: ""
+  review_due_at: null
+
+activation:
+  trigger: ""
+  cadence: null
+  conditions: []
+  exception_policy: ""
+  next_due_at: null
+
+relations:
+  incoming_refs: []
+  outgoing_refs: []
+  related_routine_ids: []
+  related_identity_or_instruction_ids: []
+
+change_history:
+  - event: "CREATED"
+    timestamp: ""
+    note: "Append-only; corrections are new entries, not silent replacement."
+
+privacy:
+  repository_visibility_checked: false
+  personal_or_sensitive_content: false
+  publication_approved: false
+
+notes: ""
