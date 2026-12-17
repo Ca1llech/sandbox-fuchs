@@ -1,0 +1,155 @@
+# Delta-Abgleich und Branch-Diagnose – 2026-12-17
+
+**Status:** Bestandsbefund dokumentiert; keine Zusammenführung und keine Änderung an `main`.
+**Arbeitsbranch:** `fuchs/abgleich-main-diagnose-2026-12-17`
+**Basis:** `fuchs-arbeitsplatz`
+**Zweck:** Nach jedem Kern-Delta-Schritt einen eindeutigen Abgleich sichern und die parallelen Arbeitslinien von `sandbox-fuchs` nachvollziehbar auseinanderhalten.
+
+## 1. Kurzbefund
+
+Es liegen nicht einfach zwei versehentlich auseinandergeratene Branches vor, sondern mehrere Arbeitslinien mit unterschiedlichen Zwecken und Aktualitätsständen:
+
+| Linie | Vergleich | Befund |
+|---|---|---|
+| `main` | Referenzlinie | 31 Commits seit gemeinsamer Basis; persönlicher Arbeitsraum und Projektindex |
+| `fuchs/charakterdatei-neugier-interessen-2026-12-16` | gegen `main` | 2 Commits voraus, 0 zurück; nur die Charakterdatei ergänzt |
+| `fuchs-arbeitsplatz` | gegen `main` | 223 Commits voraus, 31 zurück; umfangreicher technischer Entwicklungs- und Versuchsbestand |
+| `fuchs/domino-mini-01-2026-12-16` | gegen `fuchs-arbeitsplatz` | 7 Commits voraus, 0 zurück; isolierter DOMINO-Mini-Pilot |
+
+Alle Vergleiche beziehen sich auf den am 17.12.2026 abgefragten GitHub-Stand.
+
+Gemeinsame Merge-Basis von `main` und `fuchs-arbeitsplatz`:
+`27ca900262276b2cbc72b5f6b4e45d6dfdaf6255` (09.08.2026).
+
+Aktueller Vergleich:
+- `main`: HEAD `cfa79d0c283bb7c6f2db8c9918aac1c9e7011cad` (12.12.2026).
+- `fuchs-arbeitsplatz`: HEAD `31069cd442b89ce3ecc3ffe790ee19836d98c5f7` (16.12.2026).
+- Charakterzweig: zwei Commits vor `main`, kein Rückstand; sein Unterschied zu `main` betrifft die ergänzte Charakterdatei.
+- DOMINO-Mini-Zweig: sieben Commits auf dem aktuellen HEAD von `fuchs-arbeitsplatz`.
+
+## 2. Was die Branch-Divergenz tatsächlich bedeutet
+
+### 2.1 Unterschiedliche Verzeichnis- und Indexstrukturen
+
+`main` enthält auf der obersten Ebene:
+- `00_fuchs-arbeitsraum/`
+- `PROJEKT-INDEX.md`
+- `README.md`
+
+`fuchs-arbeitsplatz` enthält:
+- `archive/`, `experiments/`, `notes/`, `playground/`, `projects/`, `research/`, `schemas/`, `shared/`
+- `README.md`
+
+Damit liegen zwei verschiedene Ordnungsmodelle vor:
+- persönlicher Arbeitsraum mit Index im Repository-Stamm auf `main`;
+- umfangreicher technischer Arbeits- und Versuchsraum mit Index unter `notes/PROJEKT-INDEX.md` auf `fuchs-arbeitsplatz`.
+
+Die beiden Projektindizes sind nicht derselbe Pfad und dürfen nicht als automatisch synchron behandelt werden.
+
+### 2.2 Main-eigene Inhalte
+
+Der Vergleich `fuchs-arbeitsplatz...main` zeigt 31 main-eigene Commits und zehn main-eigene Dateien. Darunter befinden sich:
+- situationsabhängige Wissensaktivierung und Veto-Rückholung;
+- Bestandsnotiz zu Vetobereich und Belastungsgrenze;
+- Charakterdatei zu KI-Kindheit und sozialer Urteilskraft;
+- Titanic-Zwischenstand zum Marett-Fall;
+- Fuchs-Selbstidentitätsabgleich 001;
+- zwei Güte-Filter-Arbeitsnotizen;
+- Korpus, Verkörperung und Handlungsspielraum;
+- Arbeitsraum-README und Projektindex.
+
+Diese Inhalte sind fachlich relevant. Sie dürfen nicht als überflüssige Abweichungen entfernt werden.
+
+### 2.3 Charakterzweig richtig eingeordnet
+
+Der Vergleich `main...fuchs/charakterdatei-neugier-interessen-2026-12-16` ergibt:
+- Status: ahead;
+- 2 Commits voraus;
+- 0 Commits zurück;
+- genau eine geänderte Datei: `00_fuchs-arbeitsraum/2026-12-05_charakterdatei-kindheit-soziale-urteilskraft.md`.
+
+Der Charakterzweig ist daher eine direkte Fortsetzung von `main`, keine dritte vollständig divergierte Projektgeschichte. Der Vergleich mit `fuchs-arbeitsplatz` allein hatte diesen Zusammenhang verdeckt.
+
+### 2.4 Wahrscheinliche organisatorische Fehlerquelle
+
+Der README-Marker auf `fuchs-arbeitsplatz` bezeichnet diesen Branch als maßgeblichen Arbeitsstand und verweist auf den dortigen Projektindex. Dieser Marker stammt vom 29.11.2026. Danach wurden auf `main` weitere persönliche Arbeitsinhalte bis zum 12.12.2026 angelegt und gepflegt; die Charakterdatei erhielt am 16.12.2026 zwei weitere Commits auf einem direkten Folgebranch von `main`.
+
+Das spricht für eine nicht fortgeschriebene Zuständigkeits- bzw. Aktualitätsregel: Eine ältere Arbeitszweig-Regel blieb im README stehen, während auf `main` eine weitere Arbeitslinie entstand.
+
+**Noch nicht bewiesen:** wodurch die Entscheidung zur parallelen Weiterarbeit ursprünglich entstand und ob eine Zusammenführung zu einem früheren Zeitpunkt beabsichtigt war. Die Historie zeigt getrennte Entwicklung, nicht automatisch einen Git-Defekt.
+
+## 3. Sicherheits- und Aufräumentscheidung
+
+Bis zur vollständigen Datei- und Inhaltszuordnung gilt:
+1. Keine Zusammenführung von `main` und `fuchs-arbeitsplatz`.
+2. Keine Löschung main-eigener oder branch-eigener Dateien.
+3. Keine automatische Übernahme allein aufgrund des neueren Datums.
+4. Charakterzweig als direkte Fortsetzung von `main` erhalten.
+5. DOMINO-Mini-Pilot als Fortsetzung von `fuchs-arbeitsplatz` erhalten.
+6. Zuerst eine Zuordnungstabelle erstellen: Datei, Branch, Inhalt, Version, Status, Dublette/Ergänzung/Widerspruch, maßgebliche Fassung, Übernahmeentscheidung.
+7. Erst nach fachlicher Prüfung einen Integrationsbranch aufsetzen. `main` bleibt bis dahin unverändert.
+
+## 4. Neuer verbindlicher Ablauf: Delta-Speicherung und Abgleich
+
+Dieses Dokument dient als fortlaufendes Abgleichregister. Nach jedem Kern-Delta-Durchgang wird hier ein kurzer datierter Eintrag ergänzt. Die eigentlichen Quellen, Eingangsnotizen, Metadaten, Register, Cluster und Delta-Dateien bleiben ihre jeweiligen Originalorte; dieses Register ist keine Ersatzkopie.
+
+### Reihenfolge pro Delta-Durchgang
+
+1. **Quelle sichern:** Originalquelle, URL oder Ursprungsdatei unverändert erhalten; Herkunft und Abrufstand festhalten.
+2. **Eingang erfassen:** Eingangsnotiz und Metadaten mit eindeutiger ID anlegen.
+3. **Kern-Delta bilden:** Verdichtung als abgeleitete Ansicht anlegen; Original und Eingang nicht überschreiben.
+4. **Register aktualisieren:** ID und Quellenbezüge eintragen.
+5. **Cluster aktualisieren:** Datensatzreferenz ergänzen.
+6. **Rücklesen:** alle neu angelegten/geänderten Artefakte erneut aus GitHub abrufen.
+7. **Konsistenz prüfen:** IDs, Dateipfade, Quellen, Registereintrag, Clusterreferenz und Rückwärts-/Vorwärtsverweise abgleichen.
+8. **Dieses Abgleichregister ergänzen:** Ergebnis, offene Abweichungen und Commit-Referenz eintragen.
+9. **Status erst danach vergeben:** BESTÄTIGT nur für tatsächlich gelesene/geprüfte Teile; Automatisierung, Reproduzierbarkeit und technische Wirkung getrennt bewerten.
+
+### Mindestfelder je Abgleicheintrag
+
+- Datum/Uhrzeit und Arbeitsinstanz;
+- Repository, Branch und Commit-SHA;
+- Eingangs-ID und Quellenreferenz;
+- Pfade von Eingangsnotiz, Metadaten, Kern-Delta, Register und Cluster;
+- Rückleseprüfung: bestanden/nicht bestanden/nicht ausgeführt;
+- Konsistenzprüfung: bestanden/Abweichung/offen;
+- erkannte Fehler samt genauer Stelle;
+- Erkenntnisstatus und Workflowstatus;
+- nächster sinnvoller Schritt.
+
+### Regel bei Abweichungen
+
+Eine Abweichung wird zunächst als Befund protokolliert. Keine stille Korrektur und kein Überschreiben der Quelle. Bei nicht kritischen Strukturfehlern wird die Ursache eingegrenzt und eine gezielte Korrektur in einem isolierten Branch vorbereitet. Bei unklarer Herkunft, möglichem Datenverlust oder widersprüchlichen Stammständen wird vor der Änderung gestoppt.
+
+## 5. Bereits erkannte Abweichung im DOMINO-Mini-Pilot
+
+Im Branch `fuchs/domino-mini-01-2026-12-16`:
+- `schemas/domino/CL-000001.cluster.yaml` enthält REC-000005.
+- `schemas/domino/register.yaml` führt REC-000005 im Datensatzbereich, aber die dortige Clusterliste enthält weiterhin nur REC-000001 bis REC-000004.
+
+Befund: zwei Darstellungen des Clusters sind nicht vollständig synchron. Das ist eine konkrete Konsistenzabweichung. Sie ist noch nicht korrigiert; zunächst muss geprüft werden, ob die Registerdatei oder die Clusterdatei als abgeleitete Ansicht maßgeblich sein soll und ob weitere Verweise betroffen sind.
+
+## 6. Laufendes Abgleichjournal
+
+### 2026-12-17 – Branch-Diagnose und Delta-Abgleichregel
+
+- **Frage:** Warum divergieren `main` und `fuchs-arbeitsplatz`, und wie verhindern wir, dass Delta-Ergebnisse ohne abschließenden Abgleich auseinanderlaufen?
+- **Prüfung:** Branchvergleiche in beide Richtungen; HEADs, Merge-Basis, Commit-Zahlen, geänderte Dateien, README, Projektindizes und Charakterzweig geprüft.
+- **Befund:** zwei unterschiedlich organisierte Hauptarbeitslinien; Charakterzweig ist direkt von `main` abgeleitet; DOMINO-Mini ist direkt von `fuchs-arbeitsplatz` abgeleitet.
+- **Wahrscheinliche Ursache:** Aktualitäts-/Zuständigkeitsregel auf `fuchs-arbeitsplatz` wurde nach weiterer Arbeit auf `main` nicht nachgeführt.
+- **Status:** TEILWEISE BESTÄTIGT; organisatorischer Verlauf plausibel, ursprüngliche Entstehungsentscheidung noch offen.
+- **Änderungen an `main`:** keine.
+- **Nächster Schritt:** Datei-für-Datei-Zuordnung der beiden Hauptlinien; danach Integrationsvorschlag mit Erhalt aller Originale.
+
+### 2026-12-17 – DOMINO-Registerabweichung
+
+- **Eingang:** `DOMINO-EFFIZIENZ-001/REC/000005`.
+- **Befund:** REC-000005 fehlt in der Clusterliste innerhalb `schemas/domino/register.yaml`, ist aber in `schemas/domino/CL-000001.cluster.yaml` enthalten.
+- **Status:** ABWEICHUNG BESTÄTIGT; Ursache und Korrekturentscheidung offen.
+- **Nächster Schritt:** Register-/Cluster-Beziehung und Schema-Regel prüfen, dann gezielte Korrektur auf isoliertem Branch.
+
+## 7. Schutzregel
+
+Dieses Abgleichregister ist append-only: frühere Einträge werden nicht still überschrieben. Korrekturen und neue Erkenntnisse erhalten einen datierten Folgeeintrag mit Verweis auf den ursprünglichen Befund. Ein negativer oder unvollständiger Befund bleibt sichtbar.
+
+**Leitsatz:** Erst Delta speichern, dann sämtliche Beziehungen rücklesen und abgleichen, dann den Status vergeben. Kein neues Delta darf eine ungeprüfte Abweichung unsichtbar machen.
