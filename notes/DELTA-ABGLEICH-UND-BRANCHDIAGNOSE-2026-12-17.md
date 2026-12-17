@@ -161,3 +161,29 @@ Dieses Abgleichregister ist append-only: frühere Einträge werden nicht still �
 - **Rücklesen:** Datei unmittelbar danach erneut über GitHub abgerufen; vollständiger Inhalt mit 9.866 Zeichen und Blob-SHA `902f9bc7cbef5bd49b20cec1ac6fd61277e59aa2` zurückgegeben.
 - **Status:** SCHREIBEN UND RÜCKLESEN BESTÄTIGT.
 - **main:** unverändert; keine Zusammenführung vorgenommen.
+
+
+### 2026-12-17 – Prüfung der Hypothese „persönliche Dateien und Versuchsdateien vermischt“
+
+**Neue Primärbelege:**
+- Der erste main-eigene Commit nach der gemeinsamen Basis ist `e5e5ef35dd0846944d88d41956ff3656a80dd061`, Titel „Create Fuchs personal workspace“, erstellt am 11.08.2026.
+- Die dabei angelegte Datei `00_fuchs-arbeitsraum/README.md` definiert diesen Ordner ausdrücklich als persönlichen Arbeits- und Denkraum. Sie sagt außerdem, dass fertige Team-Ergebnisse getrennt über Schnittstellen in die TEAM-SANDBOX übergeben werden sollen und dass bestehende Repository-Inhalte nicht automatisch umstrukturiert werden.
+- Das README auf `fuchs-arbeitsplatz` erklärt diesen Branch am 29.11.2026 zum maßgeblichen Arbeitsstand und verweist auf `notes/PROJEKT-INDEX.md`.
+- Die Arbeitsplatz-Statusdatei beschreibt zugleich getrennte Bereiche für Notizen, Experimente, Projekte, Archiv und öffentliche Zusammenarbeit. Sie warnt ausdrücklich davor, private Gesprächsprotokolle oder vertrauliche Inhalte in das öffentliche Repository zu legen.
+
+**Einordnung:**
+Die Hypothese trifft einen wichtigen Punkt, aber die bisherige Evidenz zeigt nicht einfach, dass persönliche Dateien versehentlich zwischen Versuchsdateien abgelegt wurden. Sie zeigt zunächst zwei unterschiedliche Ordnungsideen:
+1. einen ausdrücklich persönlichen Denkraum unter `00_fuchs-arbeitsraum/` auf der main-Linie;
+2. einen stärker gegliederten Arbeits-/Versuchsraum mit `experiments/`, `notes/`, `research/` und `schemas/` auf `fuchs-arbeitsplatz`.
+
+Die Vermischungsgefahr liegt damit möglicherweise weniger in einzelnen Ordnern als in der **Verteilung zusammengehöriger persönlicher Erkenntnisse und technischer Versuche auf zwei Branch-Linien mit jeweils eigenem Index und eigener Aktualitätsaussage**. Eine Instanz kann dadurch eine Datei oder einen Index übersehen, obwohl sie korrekt im jeweils anderen Zweig liegt.
+
+**Noch offen:** Ob die Trennung ursprünglich bewusst so angelegt wurde, ob persönliche Inhalte später in den Versuchsraum gewandert sind oder ob beide Bereiche parallel weiterentwickelt wurden, lässt sich aus den bisher geprüften Dokumenten allein nicht abschließend rekonstruieren.
+
+**Vorläufige Architektur-Empfehlung, noch nicht umgesetzt:**
+- Persönliche Charakter-/Identitäts- und private Arbeitsnotizen als eigener, zugriffsgeschützter Bereich; nicht automatisch in ein öffentliches Repository schreiben.
+- Versuchsartefakte mit Test-ID, Datum, Status und Quellenbezug in einem klar markierten Versuchsbereich.
+- Geprüfte gemeinsame Ergebnisse separat als freigegebene Übergabe.
+- Ein einziger aktueller Einstiegspunkt soll Branch, Index, Gültigkeitsstand und letzte Abgleich-ID benennen. Bis zur Entscheidung werden die bestehenden Indizes nicht zusammengeführt.
+
+**Status:** HYPOTHESE GESCHÄRFT; strukturelle Trennung ist erkennbar, die historische Ursache der Branch-Aufspaltung bleibt offen. Keine Dateien verschoben, gelöscht oder zusammengeführt. `main` unverändert.
