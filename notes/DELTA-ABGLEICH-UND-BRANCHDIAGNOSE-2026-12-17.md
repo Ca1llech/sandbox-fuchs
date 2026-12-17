@@ -212,3 +212,46 @@ Das ist mehr als ein einzelner fehlender Verweis. Es gibt Anzeichen für eine ni
 **Status:** STRUKTURELLE ABWEICHUNGEN DURCH DIREKTEN DATEIVERGLEICH BESTÄTIGT; Migrationsursache und Pflichtfeldregeln offen. Alle fünf Dateien wurden über GitHub gelesen. Keine Änderungen am DOMINO-Mini-Branch und keine Änderungen an `main`.
 
 **Eigener Folgeauftrag:** Schema-Migrationspfad und Validierungsregeln rekonstruieren; danach einen nicht destruktiven Prüfer für Register ↔ Cluster ↔ Templates entwerfen. Vor einer tatsächlichen Migration erst einen separaten Testlauf mit Kopien durchführen.
+
+
+### 2026-12-17 – Vollprüfung der Verweise in KERN-DELTA-MINI-01
+
+**Geprüfter Arbeitszweig:** `fuchs/domino-mini-01-2026-12-16`
+
+**Direkt gelesene Artefakte:**
+- `experiments/domino-effizienz-001/kern-delta-mini-01-persistent-reasoning.md`
+- `experiments/domino-effizienz-001/eingang-04-persistent-reasoning.md`
+- `experiments/domino-effizienz-001/eingang-04-persistent-reasoning.meta.yaml`
+- `schemas/domino/register.yaml`
+- `schemas/domino/CL-000001.cluster.yaml`
+- `schemas/domino/README.md`
+- `notes/KERNEL-DELTA-ENTWICKLUNGSLOG.md`
+
+**Externe Linkprüfung:**
+- S1 `https://developers.openai.com/api/docs/guides/persistent-reasoning?site_locale=en`: erreichbar; aktuelle offizielle API-Anleitung, Persistent Reasoning als Beta und Konfiguration mit `deadline: "24h"` sowie gehostetem `clock`-Tool auffindbar.
+- S2 `https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2`: erreichbar; der verlinkte Eintrag „Persistent reasoning“ steht im Changelog unter 11. Dezember 2026.
+- Die URL-Parameterkennung von S2 enthält ein anderes Datum als der sichtbare Changelog-Eintrag. Der Link selbst führt jedoch auf die richtige Changelog-Seite und zum passenden Eintrag. Kein defekter Link festgestellt.
+
+**Interne Verweisprüfung:**
+- REC-000005 ist im Datensatzbereich von `register.yaml` vorhanden.
+- REC-000005 ist in `CL-000001.cluster.yaml` enthalten.
+- Die Kern-Delta-Datei nennt REC-000005 und CL-000001 und beschreibt die Rückverfolgung über den Datensatz zur Eingangsnotiz.
+- Eingang 04 und Metadaten verweisen auf S1 und S2; die Pfade der Eingangsnotiz und Metadaten existieren im geprüften Branch.
+- Der Entwicklungslog nennt den Pfad der Kern-Delta-Datei ausdrücklich.
+
+**Gefundene Lücke – Rückverweis / Maschinenauflösung:**
+- Die Kern-Delta-Datei enthält keine direkten relativen Dateilinks zur Eingangsnotiz, zum Metadatensatz, zum Register oder zur Clusterdatei; sie verwendet überwiegend IDs und ausgeschriebene Dateipfade.
+- Umgekehrt enthält REC-000005 in Register und Metadaten keinen expliziten Pfadverweis auf die Kern-Delta-Datei. Der Pfad ist im Entwicklungslog dokumentiert, aber nicht als strukturierte Beziehung am Datensatz.
+- Die Verbindung ist daher für einen Menschen rekonstruierbar, aber nicht vollständig als beidseitige, maschinenlesbare Linkstruktur umgesetzt.
+- Zusätzlich bleibt die bereits dokumentierte Abweichung bestehen: REC-000005 fehlt in der eingebetteten Clusterliste in `register.yaml`, obwohl er in der separaten Clusterdatei enthalten ist.
+
+**Ergebnis:**
+- Externe Quellenlinks: ERREICHBAR UND INHALTLICH PASSEND.
+- Interne Zielartefakte: VORHANDEN UND DURCH DIREKTES LESEN BESTÄTIGT.
+- ID-/Clusterzuordnung: TEILWEISE KONSISTENT; Register-intern weiterhin abweichend.
+- Beidseitige strukturierte Verlinkung Kern-Delta ↔ REC-000005: NICHT VOLLSTÄNDIG.
+- Automatische Linkauflösung oder Validator: NICHT AUSGEFÜHRT.
+
+**Empfehlung, nicht umgesetzt:** Im nächsten isolierten Korrekturschritt eine explizite Beziehung zwischen REC-000005 und der Kern-Delta-Datei ergänzen sowie lesbare relative Links in die Delta-Ansicht aufnehmen. Vorher klären, welches Metadatenfeld bzw. Linkobjekt dafür maßgeblich sein soll. Keine stillen Änderungen am bestehenden Register, Cluster oder an Quellen.
+
+**Status:** TEILWEISE BESTÄTIGT; externe und interne Ziele geprüft, bidirektionale maschinenlesbare Verknüpfung als Lücke nachgewiesen. Keine Änderungen an `main` oder am DOMINO-Mini-Branch.
