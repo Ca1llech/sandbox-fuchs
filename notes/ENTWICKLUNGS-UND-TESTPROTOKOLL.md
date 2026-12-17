@@ -766,3 +766,23 @@ ERLEDIGT für den Einstieg und die Zugriffsprobe dieser Sitzung; Gegenprüfung d
 
 ### NÄCHSTER SCHRITT
 Keine Branches zusammenführen. Als kleinste fachliche Fortsetzung den offenen DOMINO-/Kern-Delta-Durchgang mit genau einem unkritischen Testdatensatz vorbereiten, aber erst nach Abgleich der vorhandenen Register, Originalquelle und Teststatus. Die Originalquelle bleibt dabei erhalten.
+
+
+## 25. Architekturentscheidung: Speicherökonomie und Rekonstruierbarkeit – 2026-12-17
+
+### ENTSCHEIDUNG
+Der Grundsatz wird im [Fuchs-Projektindex, Abschnitt „Speicherökonomie und Rekonstruierbarkeit“](PROJEKT-INDEX.md) als Architekturprinzip geführt:
+
+> Was jederzeit regelbasiert neu erzeugt werden kann, muss nicht als zusätzliche Wissenskopie aufbewahrt werden.
+
+### VERBINDLICHE SPEICHERABGRENZUNG
+- **Archiv:** enthält ausschließlich Originalquellen bzw. ursprüngliches Quellenmaterial. Archivkennzeichnung **A** und Datumsstempel bleiben erhalten.
+- **Aktuelles Kern-Delta:** ist die aktive, fortgeschriebene Arbeitsquelle, die während der Entwicklung aktualisiert wird. Es ist keine zusätzliche Archivkopie.
+- **Protokoll:** hält Entscheidungen, Bearbeitungsschritte, Prüfungen, Ergebnisse und offene Punkte chronologisch fest.
+- Es werden keine zusätzlichen parallelen Wissenskopien oder unnötigen Zwischenspeicher angelegt.
+
+### ROUTINEN UND GEWICHTUNGSSTEMPEL
+Die Gewichtungs-/Stempelregeln werden in genau einer zentralen Instruktionsdatei im Routinenbereich gepflegt. Andere Stellen verlinken diese Datei, statt die Regeln zu duplizieren. Die Routine selbst wird nicht zusätzlich archiviert, sofern sie vollständig regelbasiert rekonstruierbar ist. Sie verweist auf den übergeordneten Architekturgrundsatz im Projektindex.
+
+### STATUS
+**ALS ARCHITEKTURGRUNDSATZ UND SPEICHERABGRENZUNG DOKUMENTIERT.** Die zentrale Routinen-Datei ist damit noch nicht erstellt oder technisch geprüft. Dieser Eintrag behauptet keine bereits implementierte Automatisierung.
