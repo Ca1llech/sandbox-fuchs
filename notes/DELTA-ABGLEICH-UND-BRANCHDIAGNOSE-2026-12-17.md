@@ -336,3 +336,11 @@ Das ist mehr als ein einzelner fehlender Verweis. Es gibt Anzeichen für eine ni
 
 **Rückleseprüfung Routine-Stamm:** Blob `e272ec5e61071421127c5b114ccb66bdf6c2c25d`; erwarteter Abschnitt vorhanden, versehentliche literale `\\n`-Zeichen entfernt.  
 **Status:** SCHREIBEN UND RÜCKLESEN BESTÄTIGT. Automatische Ausführung und YAML-/Schema-Validierung bleiben ungeprüft.
+
+
+### 2026-12-17 – Gewichtungspräzisierung: Identität und bedingte Aktivierung
+
+Der Routine-Stamm wurde um einen abstrakten Identitäts-Testfall ergänzt: Ein dauerhaftes Identitätsmerkmal kann höchste Beständigkeit und Abrufpriorität haben, obwohl es nur bei einem bestimmten Auslöser aktiv verwendet wird. Wenn der Auslöser fehlt, ruht die Aktivierung; das Merkmal wird dadurch nicht unwichtig oder entbehrlich.
+
+**Rückleseprüfung:** `notes/ROUTINESTAMM-001.md` erneut gelesen; Blob `1b284ab09920fb6e0524d0f84ce0f22e39cb078f`. Abschnitt „Identitäts-Testfall“ und Datenschutzgrenze vorhanden.  
+**Status:** SCHREIBEN UND RÜCKLESEN BESTÄTIGT. Der konkrete private Anrede-/Beziehungskontext wurde nicht in das öffentliche Repository übertragen.
