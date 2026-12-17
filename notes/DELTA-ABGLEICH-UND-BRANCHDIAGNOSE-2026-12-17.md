@@ -187,3 +187,28 @@ Die Vermischungsgefahr liegt damit möglicherweise weniger in einzelnen Ordnern 
 - Ein einziger aktueller Einstiegspunkt soll Branch, Index, Gültigkeitsstand und letzte Abgleich-ID benennen. Bis zur Entscheidung werden die bestehenden Indizes nicht zusammengeführt.
 
 **Status:** HYPOTHESE GESCHÄRFT; strukturelle Trennung ist erkennbar, die historische Ursache der Branch-Aufspaltung bleibt offen. Keine Dateien verschoben, gelöscht oder zusammengeführt. `main` unverändert.
+
+
+### 2026-12-17 – Zusatzprüfung DOMINO-Schema-Konsistenz
+
+**Geprüfte Dateien im Branch `fuchs/domino-mini-01-2026-12-16`:**
+- `schemas/domino/register.yaml`
+- `schemas/domino/CL-000001.cluster.yaml`
+- `schemas/domino/cluster.template.yaml`
+- `schemas/domino/record.template.yaml`
+- `schemas/domino/README.md`
+
+**Befunde:**
+1. **REC-000005-Referenz:** Der Datensatz ist im Register vorhanden und in der separaten Clusterdatei referenziert. In der Clusterliste innerhalb des Registers fehlen die Referenz und damit die Synchronität zwischen beiden Darstellungen.
+2. **Schema-Versionen:** `register.yaml` deklariert `schema_version: 1.0.0`; die README nennt Schema-Version 1.2.0 und die Record-Vorlage deklariert ebenfalls 1.2.0.
+3. **Record-Struktur:** Die Record-Vorlage 1.2.0 verwendet strukturierte Felder (z. B. `creator.name`, `creator.system_id`, `category`, `derived_from`, `integrity`). Die fünf vorhandenen Registereinträge verwenden dagegen die ältere, flachere Struktur (z. B. `creator: "…"`) und enthalten mehrere Felder der Vorlage 1.2.0 nicht.
+4. **Cluster-Struktur:** Die Cluster-Vorlage 1.0.0 enthält `address` und `lifecycle`; die konkrete Clusterdatei enthält diese Felder nicht. Ob sie für diesen Bestand Pflichtfelder oder optionale Erweiterungen sind, ist in der README nicht eindeutig festgelegt.
+
+**Einordnung:**
+Das ist mehr als ein einzelner fehlender Verweis. Es gibt Anzeichen für eine nicht vollständig durchgezogene Schema-Migration bzw. für fehlende Kompatibilitätsregeln zwischen älteren Registereinträgen und neueren Vorlagen. Die Dokumentation sagt zwar, Schemaänderungen sollten versioniert und rückwärtskompatibel bleiben, legt aber nicht fest, wie ein gemischter Bestand konkret validiert oder migriert wird.
+
+**Nicht vorgenommen:** keine Schemaänderung, keine automatische Migration, keine Ergänzung der REC-000005-Referenz. Erst muss geklärt werden, ob das Register eine kanonische Datenquelle oder eine abgeleitete Übersicht ist und welche Schema-Version pro Objekt gilt.
+
+**Status:** STRUKTURELLE ABWEICHUNGEN DURCH DIREKTEN DATEIVERGLEICH BESTÄTIGT; Migrationsursache und Pflichtfeldregeln offen. Alle fünf Dateien wurden über GitHub gelesen. Keine Änderungen am DOMINO-Mini-Branch und keine Änderungen an `main`.
+
+**Eigener Folgeauftrag:** Schema-Migrationspfad und Validierungsregeln rekonstruieren; danach einen nicht destruktiven Prüfer für Register ↔ Cluster ↔ Templates entwerfen. Vor einer tatsächlichen Migration erst einen separaten Testlauf mit Kopien durchführen.
