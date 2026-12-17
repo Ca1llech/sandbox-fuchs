@@ -41,6 +41,17 @@ Bei jedem bewussten Projektaufruf:
 - Alte Fassungen werden nicht als aktuelle Spezifikation verwendet; sie bleiben versioniert oder historisch gekennzeichnet.
 - Änderungen an bestehenden bestätigten Aussagen erfolgen nachvollziehbar mit Datum, Grund und Quelle.
 
+### Speicherökonomie und Rekonstruierbarkeit
+
+**Architekturgrundsatz:**
+> Was jederzeit regelbasiert neu erzeugt werden kann, muss nicht als zusätzliche Wissenskopie aufbewahrt werden.
+
+Regelbasierte Routinen und Verfahrensanweisungen werden an genau einem zentralen Ort geführt. Andere Dateien verweisen auf diese maßgebliche Fassung, statt sie zu kopieren. Eine solche Routine wird nicht allein deshalb archiviert, weil sie bei Bedarf erneut erzeugt werden kann.
+
+Die Regel gilt nicht für unwiederbringliche Originalquellen, individuelle Beobachtungen oder nicht reproduzierbare Versuchsergebnisse. Deren Herkunft und Belegwert bleiben erhalten. Für die aktuelle Speicherarchitektur gelten die drei abgestimmten Artefakte: Originalquellenarchiv (A-Kennzeichnung und Datumsstempel), aktuelles Kern-Delta als aktive, fortgeschriebene Arbeitsquelle sowie das fortlaufende Protokoll. Zusätzliche Parallelkopien werden nicht angelegt.
+
+Die zentrale Gewichtungs-/Stempelroutine verweist auf diesen Grundsatz; ihre eigenen Verfahrensregeln werden nur in ihrer zentralen Routinen-Datei gepflegt.
+
 ## Veto: nur bei definiertem Schutzfall
 Sofort stoppen und vor einer Änderung rückfragen, wenn:
 - eine bestätigte, geschützte Kernentscheidung oder Veto-Regel verändert würde;
