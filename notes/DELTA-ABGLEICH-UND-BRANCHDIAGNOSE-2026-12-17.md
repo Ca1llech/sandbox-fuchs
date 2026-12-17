@@ -306,3 +306,21 @@ Das ist mehr als ein einzelner fehlender Verweis. Es gibt Anzeichen für eine ni
 **Schreibstatus:** zwei neue Dateien angelegt; Projektindex und dieses Abgleichregister ergänzt.  
 **Rückleseprüfung:** wird unmittelbar nach diesem Schreibschritt separat durchgeführt und anschließend hier mit Commit-/Blob-Referenzen ergänzt.  
 **Offene Punkte:** Startprüfungen für jeden Gesprächsbeginn oder nur Projektaufruf trennen; Rhythmus ohne Hintergrundüberwachung; Schwellen für Herabstufung; Kompatibilität mit DOMINO 1.2.0 und Dateiadresse 1.1.0.
+
+
+### 2026-12-17 – Rückleseprüfung Daten-/Routine-Stamm und Gewichtung
+
+**Branch:** `fuchs/daten-ablaufstamm-gewichtung-2026-12-17`
+
+| Artefakt | Rückgelesener Blob-SHA | Ergebnis |
+|---|---|---|
+| `notes/ROUTINESTAMM-001.md` | `0facc910e272366b4f4681b4a1ed553cfec9de49` | Datei vorhanden; erwarteter Inhalt gefunden |
+| `schemas/fuchs/datenstamm.template.yaml` | `b01340e82fdb33b87b2b96ead33579831a7e2e19` | Datei vorhanden; erwartete Schema-Kennung gefunden |
+| `notes/PROJEKT-INDEX.md` | `4ac9a5ceb5e96ce0e80d5a064d0ecddddb018859` | neue Verweise und Branch-Grenze vorhanden |
+| Dieses Abgleichregister | `64c7dd080a3f6914234161cff85e3206d6206218` | vorliegender Eintrag vorhanden; Rückleseprüfung erfolgreich |
+
+**Ergebnis:** SCHREIBEN UND RÜCKLESEN BESTÄTIGT. Alle vier Artefakte wurden nach den Schreibvorgängen erneut direkt aus GitHub abgerufen. Die Dateipfade und die erwarteten neu ergänzten Abschnitte sind vorhanden.
+
+**Nicht ausgeführt:** YAML-Parser-/Schema-Validierung, automatische Gewichtungsberechnung, automatische Routineauslösung und unabhängige Gegenprüfung durch eine zweite Instanz. Der Entwurf ist daher dokumentiert und rückgelesen, aber noch nicht technisch validiert oder als produktiver Standard freigegeben.
+
+**Schutz:** Keine Änderung an `main`, keine Änderung an TEAM-SANDBOX-Dateien, keine Änderung an historischen Charakterdateien oder bestehenden DOMINO-Templates. Keine privaten Gesprächsinhalte in das öffentliche Repository übertragen.
