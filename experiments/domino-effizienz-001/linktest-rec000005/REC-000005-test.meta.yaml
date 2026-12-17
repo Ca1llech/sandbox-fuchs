@@ -1,0 +1,16 @@
+record_id: "DOMINO-EFFIZIENZ-001/REC/000005"
+short_id: "REC-000005"
+test_only: true
+test_case: "LINK-BIDIRECTIONAL-001"
+title: "Linktest – Persistent Reasoning"
+source_record_path: "schemas/domino/register.yaml"
+input_note_path: "experiments/domino-effizienz-001/eingang-04-persistent-reasoning.md"
+input_metadata_path: "experiments/domino-effizienz-001/eingang-04-persistent-reasoning.meta.yaml"
+cluster_path: "schemas/domino/CL-000001.cluster.yaml"
+derived_artifacts:
+  - artifact_id: "KD-TEST-000005"
+    artifact_type: "KERN_DELTA"
+    path: "experiments/domino-effizienz-001/linktest-rec000005/kern-delta-test.md"
+    relation: "DERIVED_FROM"
+    record_id: "DOMINO-EFFIZIENZ-001/REC/000005"
+    cluster_id: "DOMINO-EFFIZIENZ-001/CL/000001"
