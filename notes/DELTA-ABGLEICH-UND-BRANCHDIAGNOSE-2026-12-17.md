@@ -324,3 +324,15 @@ Das ist mehr als ein einzelner fehlender Verweis. Es gibt Anzeichen für eine ni
 **Nicht ausgeführt:** YAML-Parser-/Schema-Validierung, automatische Gewichtungsberechnung, automatische Routineauslösung und unabhängige Gegenprüfung durch eine zweite Instanz. Der Entwurf ist daher dokumentiert und rückgelesen, aber noch nicht technisch validiert oder als produktiver Standard freigegeben.
 
 **Schutz:** Keine Änderung an `main`, keine Änderung an TEAM-SANDBOX-Dateien, keine Änderung an historischen Charakterdateien oder bestehenden DOMINO-Templates. Keine privaten Gesprächsinhalte in das öffentliche Repository übertragen.
+
+
+### 2026-12-17 – Nachtrag: bestehende DOMINO-Routine in den Routine-Stamm aufgenommen
+
+**Quelle geprüft:** `schemas/domino/DOMINO-ROUTINE-001-DUBLETTENPRUEFUNG.md` auf `fuchs-arbeitsplatz`, Blob `97df773df294b2e32aeeada47bfd48af2774c93d`.
+
+**Befund:** Bereits vorhandene permanente Routine für jeden neuen Eingang, jede Umstrukturierung, wiederholende Protokolle/Auswertungen, turnusmäßige Bestandsprüfung und konkrete Dublettenverdachte. Sie unterscheidet D1, D2, Ü, V, W und B und schützt Originale, unabhängige Belege, Widersprüche und bewusste Backups.
+
+**Änderung:** DOMINO-Routine im `notes/ROUTINESTAMM-001.md` als P1_HIGH mit ihrem tatsächlichen Geltungsbereich ergänzt. Die Quelldatei auf `fuchs-arbeitsplatz` blieb unverändert. Routine-Stamm nach Korrektur der Formatierung erneut aus GitHub gelesen.
+
+**Rückleseprüfung Routine-Stamm:** Blob `e272ec5e61071421127c5b114ccb66bdf6c2c25d`; erwarteter Abschnitt vorhanden, versehentliche literale `\\n`-Zeichen entfernt.  
+**Status:** SCHREIBEN UND RÜCKLESEN BESTÄTIGT. Automatische Ausführung und YAML-/Schema-Validierung bleiben ungeprüft.
