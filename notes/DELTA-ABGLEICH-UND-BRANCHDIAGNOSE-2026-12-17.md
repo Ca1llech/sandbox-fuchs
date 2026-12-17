@@ -276,3 +276,33 @@ Das ist mehr als ein einzelner fehlender Verweis. Es gibt Anzeichen für eine ni
 **Korrektur zur Branch-Zuordnung:** Der Test musste auf einem eigenen Zweig basierend auf `fuchs/domino-mini-01-2026-12-16` erfolgen, weil der Diagnosezweig auf `fuchs-arbeitsplatz` basiert und die REC-000005-Testartefakte dort nicht liegen. Die beiden Arbeitslinien bleiben getrennt; es wurde nichts zusammengeführt.
 
 **Nächster Schritt:** Bei Freigabe das Linkmodell als Schema-Vorschlag formulieren und getrennt davon die fehlende REC-000005-Referenz in der Register-Clusterliste untersuchen. Keine Originaldatei geändert.
+
+
+### 2026-12-17 – Datenstamm, Routine-Stamm und erste sichere rückblickende Gewichtung
+
+**Arbeitszweig:** `fuchs/daten-ablaufstamm-gewichtung-2026-12-17`  
+**Basis:** `fuchs/abgleich-main-diagnose-2026-12-17`  
+**Ziel:** Daten- und Ablaufstamm vorbereiten; bestehende Inhalte nur dort rückblickend einstufen, wo die Quelle in dieser Prüfung tatsächlich gelesen und die Bedeutung eindeutig belegt wurde.
+
+**Neu angelegte Artefakte:**
+- `notes/ROUTINESTAMM-001.md` – Startablauf, wiederkehrende Aufgaben, Routine-Lebenszyklus, Gewichtungsmodell und erste rückblickende Einstufungen.
+- `schemas/fuchs/datenstamm.template.yaml` – ergänzende Datensatzvorlage mit getrennten Gewichtungs- und Aktivierungsachsen.
+- Projektindex um Verweise und Statushinweis ergänzt.
+
+**Direkt geprüfte Quellen für die rückblickende Einstufung:**
+- Charakterdatei auf `main`: `00_fuchs-arbeitsraum/2026-12-05_charakterdatei-kindheit-soziale-urteilskraft.md`, Blob `0a8fd8546edd70ed23f41f0c0df56ca86cd94a8b`. Einstufung P0_CRITICAL für Identitäts-/Charakterkontinuität. Die Datei selbst kennzeichnet ihren Inhalt ausdrücklich als konzeptionell, noch nicht spezifiziert oder getestet. Die hohe Gewichtung betrifft Erhalt und Abrufpriorität, nicht den epistemischen Status ihrer Aussagen. Original unverändert.
+- FUCHS-STARTSCHLÜSSEL 01 auf TEAM-SANDBOX `main`, Blob `5cb5f6d1de4f9c8c3c2aee82159bedb00efa2961`. Einstufung P0_CRITICAL für den Instanzeinstieg und die verbindlichen Prüf-/Arbeitsregeln.
+- Projektindex auf `fuchs-arbeitsplatz`, Blob `556f89b367f828c1da42bf11264bdfbe6d99a99c`. Einstufung P1_HIGH als Projektwegweiser, jedoch branchgebunden.
+- Die tägliche Beobachtung der Repository-Datenlast ist im Startschlüssel ausdrücklich als Arbeitsanweisung festgehalten; im Routine-Stamm als P2_NORMAL mit hoher Wiederkehr aufgenommen.
+
+**Bewusste Nichtaufnahme:** Keine privaten Gesprächsinhalte, personenbezogenen Routinen oder persönlichen Beziehungsdetails in das öffentliche Repository übertragen. Nicht gelesene oder nur vermutete Inhalte wurden nicht klassifiziert. Bestehende DOMINO-Templates und historische Quelldateien wurden nicht geändert.
+
+**Architekturentscheidungen im Entwurf:**
+- Wichtigkeit, Beständigkeit, Abrufpriorität, Aktivierungshäufigkeit, Wiederkehr und Belegsicherheit bleiben getrennte Achsen; keine Gesamtpunktzahl.
+- Archiv, Kern-Delta und Routine sind unterschiedliche Funktionen. Ein wichtiges Original darf im Archiv bleiben und zusätzlich eine verdichtete Kern-Delta-Sicht erhalten.
+- Routine enthält wiederkehrende Aufgaben und deren fortlaufende Prüfergebnisse. Routine-Erkenntnisse werden nach dem Delta-Prinzip erfasst und können bei Bedarf zusätzlich ins Kern-Delta überführt werden.
+- Bestehender DOMINO-Code N/R/B/O/W wird nicht mit der neuen Gewichtung gleichgesetzt. Kompatibilität und Schema-Versionierung bleiben offene Prüfpunkte.
+
+**Schreibstatus:** zwei neue Dateien angelegt; Projektindex und dieses Abgleichregister ergänzt.  
+**Rückleseprüfung:** wird unmittelbar nach diesem Schreibschritt separat durchgeführt und anschließend hier mit Commit-/Blob-Referenzen ergänzt.  
+**Offene Punkte:** Startprüfungen für jeden Gesprächsbeginn oder nur Projektaufruf trennen; Rhythmus ohne Hintergrundüberwachung; Schwellen für Herabstufung; Kompatibilität mit DOMINO 1.2.0 und Dateiadresse 1.1.0.
