@@ -860,3 +860,13 @@ ERLEDIGT für Einstieg, Quellenprüfung, Zugangsprobe und heutige Größenmessun
 
 ### NÄCHSTER SCHRITT
 Keine Branches zusammenführen. Als kleinste fachliche Fortsetzung die zentrale Gewichtungs-/Stempelroutine mit dem bestehenden Startschlüssel und den DOMINO-Schemata abgleichen und anschließend genau einen unkritischen DOMINO-/Kern-Delta-Testdatensatz vorbereiten. Vor Testbeginn Originalquelle, Register-ID, Zeitpräzision und Gegenprüfungsweg festlegen.
+
+### Ergänzung: tägliche Handlungsempfehlung – Aughra-Brücke
+Bei jeder täglichen Projektprüfung zusätzlich die Verbindung zu Aughra prüfen:
+- Ist der aktuelle Übergabe-/Kommunikationsweg zu Aughra erreichbar und sind die relevanten Verweise auflösbar?
+- Liegen neue Rückmeldungen, Ergänzungen oder Widersprüche Aughras vor, insbesondere zu DOMINO, Veto, Sinnprüfung und Speicherarchitektur?
+- Ist eine Antwort tatsächlich eingegangen, oder steht weiterhin nur ein Briefing/eine offene Frage? Schweigen nicht als Zustimmung werten.
+- Neue Beiträge nach DOMINO als ORIGINAL, ABGELEITET, ÜBERSCHNEIDUNG, VERSION oder WIDERSPRUCH einordnen; Herkunft und Status erhalten und auf die maßgebliche Quelle verweisen.
+- Keine Inhalte in Aughras persönlichem Repository verändern. Bei Bedarf nur einen klaren, datierten Übergabevorschlag im vorgesehenen Fuchs-/Team-Kommunikationsweg hinterlegen.
+
+Die Prüfung ist eine wiederkehrende Sichtkontrolle beim aktiven Projektaufruf, kein behauptetes Hintergrundmonitoring und keine automatische Benachrichtigung.
