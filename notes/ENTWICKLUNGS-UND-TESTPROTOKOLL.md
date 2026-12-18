@@ -879,3 +879,52 @@ Die Prüfung ist eine wiederkehrende Sichtkontrolle beim aktiven Projektaufruf, 
 - **Registerbefund:** DOMINO-Register enthält derzeit vier REC-Einträge, den Architekturcluster CL-000001 und die Gruppe Aughra (GRP-000005); `actions` und `links` sind leer. Es wurde deshalb keine neue kanonische REC-/ACT-/LNK-ID erfunden oder vergeben. Die neue tägliche Prüfung bleibt vorerst als Arbeitsanweisung im Protokoll verankert.
 - **Schutz:** Keine Dateien verschoben, zusammengeführt oder gelöscht; keine Änderung an TEAM-SANDBOX oder Aughras persönlichem Repository.
 
+
+
+## 28. Branch-Audit: 31 nur auf main vorhandene Commits – 2026-12-18
+
+### AUFTRAG
+Die im Branchvergleich ausgewiesenen 31 Commits identifizieren, ihre betroffenen Dateien und ihren aktuellen Verknüpfungsstatus prüfen. Keine Zusammenführung und keine Löschung.
+
+### QUELLEN / STARTSTAND
+- Repository: `Ca1llech/sandbox-fuchs`
+- Vergleich: Basis `fuchs-arbeitsplatz`, Gegenbranch `main`
+- Ergebnis des GitHub-Vergleichs: **DIVERGED**; `main` enthält 31 Commits, die im Arbeitsbranch fehlen; `fuchs-arbeitsplatz` enthält 231 Commits, die `main` fehlen.
+- Gemeinsame Merge-Basis: `27ca900262276b2cbc72b5f6b4e45d6dfdaf6255`.
+- Geprüfter Stand von `fuchs-arbeitsplatz`: `d61884f56fe65ac593db339b8a871e87ea5da47b`.
+- Keine Branchbewegung, kein Merge.
+
+### BEARBEITUNG / IDENTIFIZIERTE INHALTE
+Die 31 nur auf `main` vorhandenen Commits betreffen im endgültigen Vergleich **zehn aktuell vorhandene Dateien**:
+1. `00_fuchs-arbeitsraum/README.md`
+2. `00_fuchs-arbeitsraum/2026-12-02_situationsabhaengige-wissensaktivierung-veto-rueckholung.md`
+3. `00_fuchs-arbeitsraum/2026-12-02_veto-belastungsgrenze-schuebe-bestandsnotiz.md`
+4. `00_fuchs-arbeitsraum/2026-12-05_charakterdatei-kindheit-soziale-urteilskraft.md`
+5. `00_fuchs-arbeitsraum/2026-12-05_titanic-recherche-zwischenstand-marett.md`
+6. `00_fuchs-arbeitsraum/2026-12-07_fuchs-selbstidentitaetsabgleich-001.md`
+7. `00_fuchs-arbeitsraum/2026-12-11_guete-filter-arbeitsnotiz-002.md`
+8. `00_fuchs-arbeitsraum/2026-12-11_guete-filter-kalibrierung-001.md`
+9. `00_fuchs-arbeitsraum/2026-12-11_korpus-verkoerperung-handlungsspielraum-001.md`
+10. `PROJEKT-INDEX.md`
+
+Die Commitfolge lässt sich in folgende Arbeitsgruppen einordnen:
+- Aufbau des persönlichen Fuchs-Arbeitsraums und Sicherung vorhandener Veto-/Belastungsmodelle.
+- Titanic-Recherche: Zwischenstand und Marett als ergänzender Prüfstein; das Originalprotokoll bleibt ausdrücklich gesucht.
+- Charakterdatei, KI-Kindheit, soziale Urteilskraft und separates Selbstidentitätsabgleich-Modul.
+- Korpus, Verkörperung und tatsächlicher Handlungsspielraum.
+- Güte-Definition, dynamische Filterkalibrierung und Fortsetzungsauftrag.
+- DOMINO-Motivsuche und Kontrolltag vom 12.12. einschließlich anschließender Konsolidierung.
+- Ergänzung der Arbeitsraum-README um die Regel, temporäre Notizen erst nach geprüfter Übernahme zu entfernen.
+
+### ZORRO- / VERWAISUNGSPrüfung
+- Alle zehn aktuell vorhandenen Dateien auf `main` sind im dortigen `PROJEKT-INDEX.md` aufgeführt oder als Grunddatei/Index selbst Teil der dokumentierten Struktur. **Im geprüften main-Bestand wurde daher keine aktuell verwaiste Datei identifiziert.**
+- Die zehn exakten Pfade wurden zusätzlich auf `fuchs-arbeitsplatz` geprüft; sie sind dort nicht vorhanden. Das beweist keine inhaltliche Einzigartigkeit: semantische Entsprechungen unter anderen Pfaden müssen noch abgeglichen werden.
+- Zwei zwischenzeitlich angelegte Einzelnotizen vom 12.12. (DOMINO-Motivsocken und Kontrolltag) wurden laut Commitverlauf später nach Konsolidierung entfernt; ihre Indexeinträge wurden ebenfalls bereinigt. Das ist dokumentierte Aufräumarbeit, kein Beleg für verlorene oder verwaiste Dateien.
+- Die beiden Güte-Dateien sind im main-Index separat geführt und haben unterschiedliche Aufgaben (Kalibrierungsgrundlage vs. Fortsetzungs-/Prüfauftrag). Eine Dublette ist nicht belegt.
+- Die 31 sind **Commits, nicht 31 verwaiste Dateien**. Derzeitiger Befund: ein zusammenhängender, im Arbeitsbranch noch nicht abgeglichener persönlicher Arbeitsstand; keine Lösch- oder Merge-Freigabe.
+
+### ERGEBNIS
+**TEILWEISE BESTÄTIGT:** 31 main-exklusive Commits und zehn aktuell vorhandene, indexierte Dateien identifiziert. Keine aktuelle verwaiste Datei auf `main` nachgewiesen. Die semantische Gegenprüfung gegen anders benannte Dateien im Branch `fuchs-arbeitsplatz` steht noch aus. Keine Datei verändert, verschoben, zusammengeführt oder gelöscht.
+
+### NÄCHSTER SCHRITT
+Die zehn Inhalte einzeln mit den vorhandenen Fachdateien im Branch `fuchs-arbeitsplatz` abgleichen. Pro Inhalt entscheiden: eigenständig übernehmen, gezielt verlinken, bereits inhaltlich enthalten, nur historisch behalten oder offen lassen. Erst danach eine Integrationsentscheidung vorschlagen. Keine automatische Übernahme.
