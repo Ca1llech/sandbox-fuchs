@@ -870,3 +870,12 @@ Bei jeder täglichen Projektprüfung zusätzlich die Verbindung zu Aughra prüfe
 - Keine Inhalte in Aughras persönlichem Repository verändern. Bei Bedarf nur einen klaren, datierten Übergabevorschlag im vorgesehenen Fuchs-/Team-Kommunikationsweg hinterlegen.
 
 Die Prüfung ist eine wiederkehrende Sichtkontrolle beim aktiven Projektaufruf, kein behauptetes Hintergrundmonitoring und keine automatische Benachrichtigung.
+
+### DOMINO-Kurzfilter: Aughra-Brücke – 2026-12-18
+- **Eingang A:** `kommunikation/uebergaben/2026-12-18-aughra-briefing-stopp-sinnpruefung.md` im TEAM-SANDBOX-Branch `fuchs/briefing-2026-12-18`. Inhalt: Fuchs-Übergabe zu MAX-3 und fortlaufender Sinnprüfung, ausdrücklich an Aughra gerichtet.
+- **Abgleich:** Das Dokument ist keine Dublette der älteren Datei `fragen-aughra.md`. Es überschneidet sich thematisch mit den vorhandenen Architekturregeln zu Veto, DOMINO und Stopp/Sinnprüfung, bringt aber einen eigenständigen Übergabeinhalt ein. DOMINO-Klasse: **Ü – inhaltliche Überschneidung**, nicht löschen oder zusammenführen; per Verweis mit den maßgeblichen Regeln verbinden.
+- **Herkunft/Status:** Fuchs-verfasste, abgeleitete Übergabe auf Grundlage von Gabis Präzisierung und dem Aughra-Impuls. Sie ist kein Beleg für eine Antwort oder Zustimmung Aughras.
+- **Brückenprüfung:** Die Übergabedatei im Team-Branch und Aughras `sandbox-aughra/main`-README waren lesbar. Im geprüften Aughra-Repository-Wurzelverzeichnis war nur das README sichtbar; eine inhaltliche Rückmeldung Aughras zu diesem Briefing bzw. zum älteren DOMINO-Fragenkatalog wurde in diesem Durchlauf nicht gefunden. Ergebnis daher: **Übergabeweg teilweise bestätigt; Rückkanal/Antwort offen.**
+- **Registerbefund:** DOMINO-Register enthält derzeit vier REC-Einträge, den Architekturcluster CL-000001 und die Gruppe Aughra (GRP-000005); `actions` und `links` sind leer. Es wurde deshalb keine neue kanonische REC-/ACT-/LNK-ID erfunden oder vergeben. Die neue tägliche Prüfung bleibt vorerst als Arbeitsanweisung im Protokoll verankert.
+- **Schutz:** Keine Dateien verschoben, zusammengeführt oder gelöscht; keine Änderung an TEAM-SANDBOX oder Aughras persönlichem Repository.
+
