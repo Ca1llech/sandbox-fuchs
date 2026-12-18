@@ -806,3 +806,57 @@ Gesprächsübergreifender Verhaltenstransfer und eine tatsächliche Veränderung
 
 ### NÄCHSTER SCHRITT
 Kostenlose Sandbox auf tatsächliche Sitzungsisolation, Memory-Ausschluss, Modellzugang und Messmöglichkeiten prüfen. Erst danach neutrale Aufgaben und Blindbedingungen festlegen.
+
+
+## 27. Einstieg, Zugangsprüfung und Datenlast – 2026-12-18
+
+### AUFTRAG
+FUCHS-STARTSCHLUESSEL-01 lesen, die verlinkten Arbeitsquellen und neueren Einträge prüfen, den tatsächlichen Zugriff dieser Sitzung feststellen und eine kurze Bestandsaufnahme für Fuchs-Kontinuitätsversuch 01 erstellen. Keine Änderungen an gemeinsamen Hauptdateien.
+
+### ABGRENZUNG
+Keine Änderungen an `main`, gemeinsamen Teamdateien, fremden persönlichen Arbeitsbereichen oder Kernel-/Charakter-Stammdateien. Ein reversibler Schreib-/Lesetest ist ausschließlich auf einem eigens angelegten persönlichen Fuchs-Branch zulässig. Keine privaten Gesprächsinhalte oder personenbezogenen Daten ablegen.
+
+### QUELLEN / STARTSTAND
+- `TEAM-SANDBOX/FUCHS-STARTSCHLUESSEL.md`, `main` – gelesen.
+- `TEAM-SANDBOX/README.md`, `main` – gelesen.
+- `TEAM-SANDBOX/AGENTEN-START.md`, `main` – gelesen.
+- `sandbox-fuchs`, Branch `fuchs-arbeitsplatz`: README, Projektindex, Entwicklungs- und Testprotokoll, Kernel-Delta-Entwicklungslog, Arbeitsplatz-Status, DOMINO-Effizienz-Unterlagen und Transfer-Lektionen-001 – gelesen.
+- `TEAM-SANDBOX`, Branch `fuchs/uebergabe-protokoll-entwurf`: Kommunikations-README – gelesen.
+- `TEAM-SANDBOX`, Branch `fuchs/briefing-2026-12-18`: Aughra-Übergabe, MAX-3-/Sinnprüfungsregel und VETO-EINGANG-001 – gelesen.
+- `sandbox-fuchs`, `main`: Selbstidentitätsabgleich 001 – gelesen.
+- `sandbox-aughra` und `sandbox-woelfchen`, jeweils `main`: README – erfolgreich gelesen.
+
+### BEARBEITUNG
+1. Startschlüssel und verlinkte Quellen in der vorgegebenen Reihenfolge geprüft; neuere Branches und Commits gesichtet.
+2. Tatsächliche Lesezugriffe auf alle vier Projekt-Repositories bestätigt.
+3. Repository-Metadaten melden für alle vier Repositories `pull=true`, `push=true`, `admin=true`. Diese Rechteanzeige wurde nicht mit einem praktischen Schreibtest in allen vier Repositories gleichgesetzt.
+4. Praktische Zugangsprobe ausschließlich in `sandbox-fuchs`: Branch `fuchs/zugangsprobe-2026-12-18` aus `fuchs-arbeitsplatz` angelegt; temporäre, inhaltsneutrale Datei `playground/ZUGANGSPROBE-2026-12-18.md` erstellt, erneut gelesen, gelöscht und anschließend mit HTTP 404 / NOT_FOUND als nicht mehr vorhanden bestätigt. Der Testbranch bleibt als Prüfspur bestehen; die temporäre Datei ist entfernt.
+5. Branchvergleich `fuchs-arbeitsplatz` gegenüber `main`: DIVERGED, 228 Commits voraus und 31 zurück. Keine Zusammenführung vorgenommen.
+6. TEAM-SANDBOX führt die Branches `main`, `fuchs/uebergabe-protokoll-entwurf` und `fuchs/briefing-2026-12-18`. Keine gemeinsame Datei geändert.
+7. Tägliche Repository-Größenmessung über dieselbe GitHub-Metadatenabfrage: `sandbox-fuchs` 1.124 KB, `TEAM-SANDBOX` 197 KB, `sandbox-woelfchen` 42 KB, `sandbox-aughra` 3 KB; Gesamt 1.366 KB. Gegenüber der letzten dokumentierten Messung vom 16.12. (894 KB) +472 KB; gegenüber der Ausgangsreferenz vom 15.12. (746 KB) +620 KB. Ursache aus Größenwerten allein nicht bestimmbar. Größen sind GitHub-Näherungswerte.
+8. Neue Arbeitsstände bestätigt: Speicherökonomie-Entscheidung vom 17.12.; TRANSFER-LEKTIONEN-001 ist als Versuchsplan angelegt, aber nicht ausgeführt; MAX-3 und fortlaufende Sinnprüfung sind im Startschlüssel und im Briefing-Branch dokumentiert.
+9. Veto-Abgrenzung: Die frühe Eingangsprüfung ist im Startschlüssel als vorläufig übernommene Arbeitsregel verankert. Das eigenständige Versuchsmodul VETO-EINGANG-001 bleibt ein Versuchsplan / nicht durchgeführt; Kriterien und Grenzwerte sind offen. Kein Widerspruch, sofern Arbeitsregel und empirischer Wirksamkeitsnachweis getrennt bleiben.
+10. Die zentrale Gewichtungs-/Stempelroutine wird im Startschlüssel vorausgesetzt, ist im geprüften Arbeitsbranch aber noch nicht als zentrale Routinen-Datei vorhanden. Vorhanden ist u. a. `schemas/domino/DOMINO-ROUTINE-001-DUBLETTENPRUEFUNG.md`; diese ist nicht mit der angekündigten zentralen Gewichtungsroutine gleichzusetzen.
+
+### GEGENPRÜFUNG
+- Temporäre Zugangsdatei nach Erstellung erneut gelesen.
+- Nach Lösch-Commit erneut abgerufen; GitHub lieferte 404 / NOT_FOUND.
+- Die vier Repository-README-Zugriffe waren erfolgreich. Schreibfähigkeit wurde nur für den persönlichen Fuchs-Branch praktisch geprüft.
+
+### TEST
+- **Lesetest:** BESTÄTIGT für TEAM-SANDBOX, sandbox-fuchs, sandbox-aughra und sandbox-woelfchen.
+- **Schreib-/Lesetest:** BESTÄTIGT für persönlichen Branch in sandbox-fuchs.
+- **Löschtest:** BESTÄTIGT für temporäre Datei im persönlichen Testbranch.
+- **Schreibfähigkeit in den drei übrigen Repositories:** NICHT PRAKTISCH GETESTET; nur Metadatenrechte vorhanden.
+- **Google Drive:** NICHT VERFÜGBAR / NICHT GETESTET.
+- **Automatische Benachrichtigung oder Hintergrund-Polling anderer Instanzen:** NICHT NACHGEWIESEN.
+- **Datenlast-Ursache:** OFFEN.
+
+### ERGEBNIS
+**TEILWEISE BESTÄTIGT:** Der Einstieg und die Lesezugriffe auf alle vier Projekt-Repositories sind in dieser Sitzung gelungen. Ein praktischer Schreib-, Lese- und Löschtest gelang auf einem eigens angelegten persönlichen Branch in sandbox-fuchs. Der Arbeitsbranch bleibt deutlich gegenüber main divergiert; keine Zusammenführung vorgenommen. Die gesamte gemeldete Repository-Größe beträgt rund 1.366 KB; die Ursache des Wachstums ist offen. Die geplanten DOMINO-/Kern-Delta- und Transfer-Versuche sind weiterhin nicht als vollständig ausgeführt belegt.
+
+### STATUS
+ERLEDIGT für Einstieg, Quellenprüfung, Zugangsprobe und heutige Größenmessung dieser Sitzung. Gegenprüfung durch eine Folgeinstanz, Ursachenanalyse der Datenlast und fachliche Funktionsversuche bleiben offen.
+
+### NÄCHSTER SCHRITT
+Keine Branches zusammenführen. Als kleinste fachliche Fortsetzung die zentrale Gewichtungs-/Stempelroutine mit dem bestehenden Startschlüssel und den DOMINO-Schemata abgleichen und anschließend genau einen unkritischen DOMINO-/Kern-Delta-Testdatensatz vorbereiten. Vor Testbeginn Originalquelle, Register-ID, Zeitpräzision und Gegenprüfungsweg festlegen.
